@@ -1,0 +1,1154 @@
+locName,locDescription,id,name,starLevel,affinity,lootValue,goldRatio,useTable,icon,modelIndex,materialIndex,allowUseCount,allowUseAll,sortIndex
+Character_1_to_3_star_soul_name,Character_1_to_3_star_soul_desc,50000001,Character 1 to 3 Star Soul,1,None,50,2,1 to 3 star character,sl_icon_common_soul,0,5,True,True,11
+Character_3_to_5_star_soul_name,Character_3_to_5_star_soul_desc,50000002,Character 3 to 5 Star Soul,3,None,666,1,3 to 5 Star character gacha,sl_icon_rare_soul,1,5,True,True,10
+Character_warrior_3_to_5_star_soul_name,Character_warrior_3_to_5_star_soul_desc,50000003,Character Warrior 3 to 5 Star Soul,3,Present,666,1,3 to 5 star fighters Gacha,sl_icon_rare_soul_warrior,1,2,True,True,10
+Character_mage_3_to_5_star_soul_name,Character_mage_3_to_5_star_soul_desc,50000004,Character Mage 3 to 5 Star Soul,3,Future,666,1,3 to 5 star mages Gacha,sl_icon_rare_soul_magus,1,0,True,True,10
+Character_tank_3_to_5_star_soul_name,Character_tank_3_to_5_star_soul_desc,50000005,Character Tank 3 to 5 Star Soul,3,Past,666,1,3 to 5 star tanks Gacha,sl_icon_rare_soul_sentinel,1,1,True,True,10
+Character_gunner_assassin_3_to_5_star_soul_name,Character_gunner_assassin_3_to_5_star_soul_desc,50000006,Character Gunner Assassin 3 to 5 Star Soul,3,Void,666,1,3 to 5 star gunner assassin gacha,sl_icon_rare_soul_gunassassin,1,4,True,True,10
+Character_4_to_5_star_soul_name,Character_4_to_5_star_soul_desc,50000007,Character 4 to 5 Star Soul,4,None,666,1,4 to 5 star character gacha,sl_icon_legendary_soul,2,6,True,True,8
+Friend_gacha_cheap_name,Friend_gacha_cheap_desc,50000015,Friend Gacha Cheap,1,Past,200,1,1 to 3 star character,sl_icon_common_soul,0,5,True,True,11
+Friend_gacha_medium_name,Friend_gacha_medium_desc,50000016,Friend Gacha Medium,2,Past,300,1,1 to 3 star character,sl_icon_rare_soul,0,5,True,True,3
+Friend_gacha_expensive_name,Friend_gacha_expensive_desc,50000017,Friend Gacha Expensive,3,Past,450,1,1 to 3 star character,sl_icon_rare_soul_gunassasin,1,1,True,True,3
+Tutorial_ally_soul_name,Tutorial_ally_soul_desc,50000018,Tutorial Ally Soul,1,None,500,1,tutorial gacha,sl_icon_common_soul,0,5,True,True,3
+Tutorial_ally_soul_3_star_name,Tutorial_ally_soul_3_star_desc,50000019,Tutorial Ally Soul 3 star,3,None,666,1,tutorial gacha 3 star,sl_icon_rare_soul,1,5,True,True,10
+character_gunner_assassin_1_to_3_star_soul_name,character_gunner_assassin_1_to_3_star_soul_desc,50000020,Common Gunner Assassin Soul,1,Void,150,5,1 to 3 star gunner or assassin,sl_icon_common_soul_gunassasin,0,7,True,True,11
+Brave_New_World_Event_Soul_name,Brave_New_World_Event_Soul_desc,50000021,Brave New World Event Soul,3,None,666,0.5,BNW Event,sl_icon_rare_soul_event,1,8,True,True,3
+Brave_New_World_Record_Soul_name,Brave_New_World_Record_Soul_desc,50000022,Brave New World Record Soul,3,None,666,0.5,BNW Event,sl_icon_rare_soul,1,8,True,True,3
+trooper_soul_name,trooper_soul_desc,50000023,Trooper Soul,5,None,666,0.5,Trooper Soul,sl_icon_trooper_soul,1,13,True,True,1
+Christmas_Event_Soul_name,Christmas_Event_Soul_desc,50000024,Christmas 2016 Soul,3,None,666,0.5,Christmas 2016 Event,sl_icon_rare_soul_event,1,8,True,True,3
+Nautical_Soul_name,Nautical_Soul_desc,50000025,Nautical Soul,3,None,666,0.5,Nautical Event,sl_icon_rare_soul_event,1,8,True,True,3
+wickerman_eddie_soul_name,wickerman_eddie_soul_desc,50000026,Wickerman Soul,2,Future,50,0.5,Wickerman Soul,sl_icon_rare_soul_magus,1,0,True,True,1
+mummy_eddie_soul_name,mummy_eddie_soul_desc,50000027,Mummy Soul,3,Past,666,0.5,Mummy Soul,sl_icon_rare_soul_sentinel,1,1,True,True,3
+soldier_eddie_soul_name,soldier_eddie_soul_desc,50000028,Soldier Soul,3,Space,666,1,Soldier Soul,sl_icon_gun_soul,1,3,True,True,3
+hills_eddie_soul_name,hills_eddie_soul_desc,50000029,Tomahawk Soul,3,Present,666,0.5,Tomahawk Soul,sl_icon_rare_soul_warrior,1,2,True,True,2
+Sacrificial_Soul_name,Sacrificial_Soul_desc,50000030,Sacrificial Soul,3,None,666,0.5,Sacrificial Event,sl_icon_rare_soul_event,1,8,True,True,3
+eternity_soul_name,eternity_soul_desc,50000031,Eternity Soul,5,None,666,0.5,Eternity Soul,sl_icon_eternity_soul,1,11,True,True,1
+fragment_soul_name,fragment_soul_desc,50000032,Fragment Soul,3,None,50,0.5,Fragment Soul,sl_icon_precious_soul,1,9,True,True,0
+immortal_soul_name,immortal_soul_desc,50000033,Immortal Soul,5,None,666,0.5,Immortal Soul,sl_icon_immortal_soul,1,10,True,True,1
+guardian_soul_name,guardian_soul_desc,50000034,Guardian Soul,3,Space,666,0.5,Guardian Soul,sl_icon_gun_soul,1,3,True,True,3
+warrior_newborn_soul_name,warrior_newborn_soul_desc,50000035,Warrior Newborn Soul,3,Present,666,0.5,Warrior Newborn Soul,sl_icon_rare_soul_warrior,1,2,True,True,3
+Seer_Soul_name,Seer_Soul_desc,50000036,Seer Soul,3,None,666,0.5,Seer Event,sl_icon_rare_soul_event,1,8,True,True,3
+Character_5_star_soul_name,Character_5_star_soul_desc,50000037,Character 5 Star Soul,5,None,666,1,5 star character gacha,sl_icon_mythic_immortal_soul,3,10,True,True,7
+magus_cotd_soul_name,magus_cotd_soul_desc,50000038,Magus CotD Soul,3,Future,666,0.5,Magus CotD Soul,sl_icon_rare_soul_magus,1,0,True,True,3
+Anniversary_Soul_name,Anniversary_Soul_desc,50000039,Anniversary 1 Soul,3,None,666,0.5,Anniversary 1 Soul,sl_icon_rare_soul_event,1,8,True,True,3
+sentinel_pyro_soul_name,sentinel_pyro_soul_desc,50000040,Sentinel Pyro Soul,3,Past,666,0.5,Sentinel Pyro Soul,sl_icon_rare_soul_sentinel,1,1,True,True,3
+magus_valkyrie_soul_name,magus_valkyrie_soul_desc,50000041,Magus Valkyrie Soul,3,Future,666,0.5,Magus Valkyrie Soul,sl_icon_rare_soul_magus,1,0,True,True,3
+magus_undead_resc_soul_name,magus_undead_resc_soul_desc,50000042,Magus Undead Resc Soul,3,Future,666,0.5,Magus Undead Resc Soul,sl_icon_rare_soul_magus,1,0,True,True,3
+gunner_golden_son_soul_name,gunner_golden_son_soul_desc,50000043,Gunner Golden Son Soul,3,Space,666,0.5,Gunner Golden Son Soul,sl_icon_gun_soul,1,3,True,True,3
+Killers_Soul_name,Killers_Soul_desc,50000044,Killers Soul,3,None,666,0.5,Killers Soul,sl_icon_rare_soul_event,1,8,True,True,3
+warrior_wraithchild_soul_name,warrior_wraithchild_soul_desc,50000045,Warrior Wrathchild Soul,3,Present,666,0.5,Warrior Wrathchild Soul,sl_icon_rare_soul_warrior,1,2,True,True,3
+gunner_chopper_soul_name,gunner_chopper_soul_desc,50000046,Gunner Chopper Soul,3,Space,666,0.5,Gunner Chopper Soul,sl_icon_gun_soul,1,3,True,True,3
+warrior_legendary_soul_name,warrior_legendary_soul_desc,50000047,Warrior Legendary Soul,4,None,666,1,4 to 5 star warrior gacha,sl_icon_legendary_warrior_soul,2,2,True,True,8
+magus_legendary_soul_name,magus_legendary_soul_desc,50000048,Magus Legendary Soul,4,None,666,1,4 to 5 star magus gacha,sl_icon_legendary_magus_soul,2,0,True,True,8
+sentinel_legendary_soul_name,sentinel_legendary_soul_desc,50000049,Sentinel Legendary Soul,4,None,666,1,4 to 5 star sentinel gacha,sl_icon_legendary_sentinel_soul,2,1,True,True,8
+gunner_legendary_soul_name,gunner_legendary_soul_desc,50000050,Gunner Legendary Soul,4,None,666,1,4 to 5 star gunner gacha,sl_icon_legendary_gun_soul,2,3,True,True,8
+assassin_legendary_soul_name,assassin_legendary_soul_desc,50000051,Assassin Legendary Soul,4,None,666,1,4 to 5 star assassin gacha,sl_icon_legendary_assassin_soul,2,7,True,True,8
+crimson_soul_name,crimson_soul_desc,50000052,Crimson Soul,3,Present,666,0.5,Crimson Soul,sl_icon_rare_soul_warrior,1,2,True,True,3
+Dog_Soul_name,Dog_Soul_desc,50000053,Dog Soul,3,None,666,0.5,Dog Soul,sl_icon_rare_soul_event,1,8,True,True,3
+pharaoh_soul_name,pharaoh_soul_desc,50000054,Pharaoh Soul,4,Past,666,0.5,Pharaoh Soul,sl_icon_rare_soul_sentinel,1,1,True,True,3
+shaman_soul_name,shaman_soul_desc,50000055,Shaman Soul,4,Present,666,0.5,Shaman Soul,sl_icon_rare_soul_warrior,1,2,True,True,3
+dog_king_soul_name,dog_king_soul_desc,50000056,Dog King Soul,4,Future,666,0.5,Dog King Soul,sl_icon_rare_soul_magus,1,0,True,True,3
+gunner_undead_resc_soul_name,gunner_undead_resc_soul_desc,50000057,Gunner Undead Resc Soul,3,Space,666,0.5,Gunner Undead Resc Soul,sl_icon_gun_soul,1,3,True,True,3
+assassin_corrupt_ox_soul_name,assassin_corrupt_ox_soul_desc,50000058,Assassin Corrupt Ox Soul,3,Void,666,0.5,Assassin Corrupt Ox Soul,sl_icon_assassin_soul,1,22,True,True,3
+sorcery_soul_name,sorcery_soul_desc,50000059,Sorcery Soul,3,None,666,0.5,Sorcery Soul,sl_icon_rare_soul_event,1,8,True,True,3
+sentinel_priestess_soul_name,sentinel_priestess_soul_desc,50000060,Priestess Soul,3,Past,666,0.5,Sentinel Priestess Soul,sl_icon_rare_soul_sentinel,1,1,True,True,3
+Halloween_Soul_name,Halloween_Soul_desc,50000061,Halloween Soul,3,None,666,0.5,Halloween 2017 Soul,sl_icon_hallow_soul,1,12,True,True,3
+Alchemist_Soul_name,Alchemist_Soul_desc,50000062,Alchemist Soul,5,Future,666,0.5,Alchemist Soul,sl_icon_sacrifice_soul,1,16,True,True,1
+trooper_eddie_soul_name,trooper_eddie_soul_desc,50000063,Trooper Eddie Soul,5,Present,666,0.5,Trooper Eddie Soul,sl_icon_rare_soul_warrior,1,2,True,True,1
+lady_azov_soul_name,lady_azov_soul_desc,50000064,Lady Azov Soul,5,Future,666,0.5,Lady Azov Soul,sl_icon_rare_soul_magus,1,0,True,True,1
+bastion_soul_name,bastion_soul_desc,50000065,Bastion Soul,5,Past,666,0.5,Bastion Soul,sl_icon_rare_soul_sentinel,1,1,True,True,1
+warlord_soul_name,warlord_soul_desc,50000066,Warlord Soul,5,Void,666,0.5,Warlord Soul,sl_icon_assassin_soul,1,22,True,True,1
+baroness_redan_soul_name,baroness_redan_soul_desc,50000067,Baroness Redan Soul,5,Space,666,0.5,Baroness Redan Soul,sl_icon_gun_soul,1,3,True,True,1
+eternity_eddie_soul_name,eternity_eddie_soul_desc,50000068,Eternity Eddie Soul,5,Void,666,0.5,Eternity Eddie Soul,sl_icon_assassin_soul,1,22,True,True,1
+clairvoyant_soul_name,clairvoyant_soul_desc,50000069,Clairvoyant Soul,5,Future,666,0.5,Clairvoyant Soul,sl_icon_rare_soul_magus,1,0,True,True,1
+wrath_soul_name,wrath_soul_desc,50000070,Wrath Soul,5,Void,666,0.5,Wrath Soul,sl_icon_assassin_soul,1,22,True,True,1
+beelzebub_soul_name,beelzebub_soul_desc,50000071,Beelzebub Soul,5,Present,666,0.5,Beelzebub Soul,sl_icon_rare_soul_warrior,1,2,True,True,1
+warrior_thewickerman_soul_name,warrior_thewickerman_soul_desc,50000072,Warrior Wicker Man Soul,3,Present,666,0.5,Warrior Wicker Man Soul,sl_icon_rare_soul_warrior,1,2,True,True,3
+SUMMONERSSOUL_STOREITEM_1_NAME,SUMMONERSSOUL_STOREITEM_1_DESC,50000073,Summoners Soul,3,None,666,0.5,Summoners Soul,sl_icon_rare_soul_event,1,8,True,True,3
+assassin_undeadcrimean_soul_name,assassin_undeadcrimean_soul_desc,50000074,Assassin Undead Crimean Soul,3,Void,666,0.5,Assassin Undead Crimean Soul,sl_icon_assassin_soul,1,22,True,True,3
+rare_gunner_soul_name,rare_gunner_soul_desc,50000075,Rare Gunner Soul,3,Space,666,1,3 to 5 star gunner gacha,sl_icon_gun_soul,1,3,True,True,10
+rare_assassin_soul_name,rare_assassin_soul_desc,50000076,Rare Assassin Soul,3,Void,666,1,3 to 5 star assassin gacha,sl_icon_assassin_soul,1,22,True,True,10
+Character_5_star_warrior_soul_name,Character_5_star_warrior_soul_desc,50000077,Warrior Mythical Soul,5,Present,666,1,5 star fighter gacha,sl_icon_mythic_warrior_soul,3,2,True,True,7
+Character_5_star_magus_soul_name,Character_5_star_magus_soul_desc,50000078,Magus Mythical Soul,5,Future,666,1,5 star mage gacha,sl_icon_mythic_magus_soul,3,0,True,True,7
+Character_5_star_sentinel_soul_name,Character_5_star_sentinel_soul_desc,50000079,Sentinel Mythical Soul,5,Past,666,1,5 star tank gacha,sl_icon_mythic_sentinel_soul,3,1,True,True,7
+Character_5_star_gunner_soul_name,Character_5_star_gunner_soul_desc,50000080,Gunner Mythical Soul,5,Space,666,1,5 star gunner gacha,sl_icon_mythic_gunner_soul,3,3,True,True,7
+Character_5_star_assassin_soul_name,Character_5_star_assassin_soul_desc,50000081,Assassin Mythical Soul,5,Void,666,1,5 star assassin gacha,sl_icon_mythic_assassin_soul,3,22,True,True,7
+Character_5_star_gunassassin_soul_name,Character_5_star_gunassassin_soul_desc,50000082,Assassin Gunner Mythical Soul,5,Void,666,1,5 star character gacha,sl_icon_mythic_assassin_soul,3,4,True,True,7
+stalwart_soul_name,stalwart_soul_desc,50000083,Stalwart Soul,3,None,666,0.5,Stalwart Soul,sl_icon_rare_soul_event,1,8,True,True,3
+magusdroid_soul_name,magusdroid_soul_desc,50000084,Magus Corrupt Droid Soul,3,Future,666,0.5,Magus Corrupt Droid Soul,sl_icon_rare_soul_magus,1,0,True,True,3
+sentinel_corruptrescuer_soul_name,sentinel_corruptrescuer_soul_desc,50000085,Sentinel Corrupt Rescuer Soul,3,Past,666,0.5,Sentinel Corrupt Rescuer Soul,sl_icon_rare_soul_sentinel,1,1,True,True,3
+RAIDERSSOUL_STOREITEM_1_NAME,RAIDERSSOUL_STOREITEM_1_DESC,50000086,Raiders Soul,3,None,666,0.5,Raiders Soul,sl_icon_rare_soul_event,1,8,True,True,3
+XMAS2017_STOREITEM_1_NAME,XMAS2017_STOREITEM_1_DESC,50000087,Christmas 2017 Soul,3,None,666,0.5,Christmas 2017 Event,sl_icon_xmas_soul,1,14,True,True,3
+warriorsnowman_soul_name,warriorsnowman_soul_desc,50000088,Warrior Snowman Soul,3,Present,666,0.5,Warrior Snowman Soul,sl_icon_rare_soul_warrior,1,2,True,True,3
+king_soul_name,king_soul_desc,50000089,King Soul,5,Future,666,0.5,King Soul,sl_icon_rare_soul_magus,1,0,True,True,1
+666SOUL_AHE_NOM_AOS_STOREITEM_1_NAME,666SOUL_AHE_NOM_AOS_STOREITEM_1_DESC,50000090,666 AHE Soul,3,None,666,0.5,666 AHE Soul,sl_icon_rare_soul_event,1,8,True,True,3
+MAKER_STOREITEM_1_NAME,MAKER_STOREITEM_1_DESC,50000091,Maker Soul,3,None,666,0.5,Maker Soul,sl_icon_rare_soul_event,1,8,True,True,3
+PHARAOHBIRD_SOUL_STOREITEM_NAME,PHARAOHBIRD_SOUL_STOREITEM_DESC,50000092,Pharaoh Bird Soul,3,Past,666,0.5,Pharaoh Bird Soul,sl_icon_rare_soul_sentinel,1,1,True,True,3
+KILLERSBIRD_SOUL_STOREITEM_NAME,KILLERSBIRD_SOUL_STOREITEM_DESC,50000093,Killer Bird Soul,3,Void,666,0.5,Killer Bird Soul,sl_icon_assassin_soul,1,22,True,True,3
+SHAMANBIRD_SOUL_STOREITEM_NAME,SHAMANBIRD_SOUL_STOREITEM_DESC,50000094,Shaman Bird Soul,3,Present,666,0.5,Shaman Bird Soul,sl_icon_rare_soul_warrior,1,2,True,True,3
+CYBORGBIRD_SOUL_STOREITEM_NAME,CYBORGBIRD_SOUL_STOREITEM_DESC,50000095,Cyborg Bird Soul,3,Space,666,0.5,Cyborg Bird Soul,sl_icon_gun_soul,1,3,True,True,3
+EVOLUTIONSOUL_STOREITEM_1_NAME,EVOLUTIONSOUL_STOREITEM_1_DESC,50000096,Evolution Soul,3,None,666,0.5,Evolution Soul,sl_icon_rare_soul_event,1,8,True,True,3
+EXQUISITESOUL_STOREITEM_NAME,EXQUISITESOUL_STOREITEM_DESC,50000097,Exquisite Soul,3,None,666,0.5,Exquisite Soul,sl_icon_precious_soul,1,9,True,True,3
+GUNNER_CANNONEER_SOUL_STOREITEM_NAME,GUNNER_CANNONEER_SOUL_STOREITEM_DESC,50000098,Cannoneer Soul,3,Space,666,0.5,Cannoneer Soul,sl_icon_gun_soul,1,3,True,True,3
+HEROICSOUL_STOREITEM_1_NAME,HEROICSOUL_STOREITEM_1_DESC,50000099,Heroic Soul,3,None,666,1,Heroic Soul,sl_icon_weird_soul,1,15,True,True,6
+lilith_warrior_soul_name,lilith_warrior_soul_desc,50000100,Warrior Lilith Soul,5,Present,666,1,Lilith Soul (Warrior),sl_icon_legendary_warrior_soul,1,2,True,True,1
+lilith_magus_soul_name,lilith_magus_soul_desc,50000101,Magus Lilith Soul,5,Future,666,1,Lilith Soul (Magus),sl_icon_legendary_magus_soul,1,0,True,True,1
+lilith_sentinel_soul_name,lilith_sentinel_soul_desc,50000102,Sentinel Lilith Soul,5,Past,666,1,Lilith Soul (Sentinel),sl_icon_legendary_sentinel_soul,1,1,True,True,1
+lilith_gunner_soul_name,lilith_gunner_soul_desc,50000103,Gunner Lilith Soul,5,Space,666,1,Lilith Soul (Gunner),sl_icon_legendary_gun_soul,1,3,True,True,1
+lilith_assassin_soul_name,lilith_assassin_soul_desc,50000104,Assassin Lilith Soul,5,Void,666,1,Lilith Soul (Assassin),sl_icon_legendary_assassin_soul,1,22,True,True,1
+lilith_soul_name,lilith_soul_desc,50000105,Lilith Soul,5,None,666,1,Lilith Soul,sl_icon_holy_soul,1,17,True,True,1
+LIGHTSOUL_STOREITEM_1_NAME,LIGHTSOUL_STOREITEM_1_DESC,50000106,Light Soul,3,None,666,1,Light Soul,sl_icon_rare_soul_event,1,8,True,True,3
+ASSASSIN_HELLHOUND_SOUL_STOREITEM_NAME,ASSASSIN_HELLHOUND_SOUL_STOREITEM_DESC,50000107,Assassin Hellhound Soul,3,Void,666,0.5,Assassin Hellhound Soul,sl_icon_assassin_soul,1,22,True,True,3
+SHREDSOUL_STOREITEM_1_NAME,SHREDSOUL_STOREITEM_1_DESC,50000108,Shred Soul,3,None,666,0.5,Shred Soul,sl_icon_rare_soul_event,1,8,True,True,3
+WARRIOR_ALLIEDSOLDIER_SOUL_STOREITEM_NAME,WARRIOR_ALLIEDSOLDIER_SOUL_STOREITEM_DESC,50000109,Warrior Allied Soldier Soul,3,Present,666,0.5,Warrior Allied Soldier Soul,sl_icon_rare_soul_warrior,1,2,True,True,3
+INSANITYSOUL_STOREITEM_1_NAME,INSANITYSOUL_STOREITEM_1_DESC,50000110,Insanity Soul,3,None,666,0.5,Insanity Soul,sl_icon_rare_soul_event,1,8,True,True,3
+INFERNALSOUL_STOREITEM_1_NAME,INFERNALSOUL_STOREITEM_1_DESC,50000111,Infernal Soul,3,None,666,0.5,Infernal Soul,sl_icon_rare_soul_event,1,8,True,True,3
+beast_assassin_soul_name,beast_assassin_soul_desc,50000112,Beast Soul,5,Void,666,1,Beast Soul,sl_icon_assassin_soul,1,22,True,True,3
+cyborg_eddie_soul_name,cyborg_eddie_soul_desc,50000113,Cyborg Eddie Soul,5,Space,666,1,Cyborg Eddie Soul,sl_icon_gun_soul,1,3,True,True,3
+vampire_hunter_eddie_soul_name,vampire_hunter_eddie_soul_desc,50000114,Vampire Hunter Eddie Soul,5,Void,666,1,Vampire Hunter Eddie Soul,sl_icon_assassin_soul,1,22,True,True,3
+wcotd_soul_name,wcotd_soul_desc,50000115,Warrior Child of the Damned Soul,5,Present,666,1,Warrior Child of the Damned Soul,sl_icon_rare_soul_warrior,1,2,True,True,3
+seventh_son_soul_name,seventh_son_soul_desc,50000116,Seventh Son Eddie Soul,5,Future,666,1,Seventh Son Eddie Soul,sl_icon_rare_soul_magus,1,0,True,True,3
+pieceofmind_eddie_soul_name,pieceofmind_eddie_soul_desc,50000117,Piece of Mind Eddie Soul,5,Past,666,1,Piece of Mind Eddie Soul,sl_icon_rare_soul_sentinel,1,1,True,True,3
+alexander_eddie_soul_name,alexander_eddie_soul_desc,50000118,Alexander Eddie Soul,5,Present,666,1,Alexander Eddie Soul,sl_icon_rare_soul_warrior,1,2,True,True,3
+highlander_eddie_soul_name,highlander_eddie_soul_desc,50000119,Highlander Eddie Soul,5,Present,666,1,Highlander Eddie Soul,sl_icon_rare_soul_warrior,1,2,True,True,3
+beast_eddie_soul_name,beast_eddie_soul_desc,50000120,Beast Eddie Soul,5,Void,666,1,Beast Eddie Soul,sl_icon_assassin_soul,1,22,True,True,3
+character_gunner_1_to_3_star_soul_name,character_gunner_1_to_3_star_soul_desc,50000121,Common Gunner Soul,1,Space,75,5,1 to 3 star gunner,sl_icon_common_soul_gunner,0,3,True,True,11
+character_assassin_1_to_3_star_soul_name,character_assassin_1_to_3_star_soul_desc,50000122,Common Assassin Soul,1,Void,75,5,1 to 3 star assassin,sl_icon_common_soul_assassin,0,22,True,True,11
+GEMINITWINS_SOUL_STOREITEM_NAME,GEMINITWINS_SOUL_STOREITEM_DESC,50000123,Gemini Soul,3,None,666,0.5,Gemini Twins Soul,sl_icon_dark_soul,1,23,True,True,3
+CASTOR_SOUL_STOREITEM_NAME,CASTOR_SOUL_SOUL_DESC,50000124,Castor Soul,3,Future,666,0.5,Castor Soul,sl_icon_rare_soul_magus,1,0,True,True,3
+POLLUX_SOUL_STOREITEM_NAME,POLLUX_SOUL_SOUL_DESC,50000125,Pollux Soul,3,Past,666,0.5,Pollux Soul,sl_icon_rare_soul_sentinel,1,1,True,True,3
+FREEDOMSOUL_STOREITEM_1_NAME,FREEDOMSOUL_STOREITEM_1_DESC,50000126,Freedom Soul,3,None,666,0.5,Freedom Soul,sl_icon_rare_soul_event,1,8,True,True,3
+immortal_soul_2018_name,immortal_soul_2018_desc,50000127,Immortal Soul 2018,5,None,666,1,Immortal Soul 2018,sl_icon_immortal_soul,1,10,True,True,3
+GUNNER_ANGEL_SOUL_STOREITEM_NAME,GUNNER_ANGEL_SOUL_STOREITEM_DESC,50000128,Gunner Angel of Mercy Soul,3,Space,666,0.5,Angel of Mercy Soul,sl_icon_gun_soul,1,3,True,True,3
+CATHEDRALSOUL_STOREITEM_1_NAME,CATHEDRALSOUL_STOREITEM_1_DESC,50000129,Cathedral Soul,3,None,666,0.5,Cathedral Soul,sl_icon_rare_soul_event,1,8,True,True,3
+NEBUSOUL_STOREITEM_NAME,NEBUSOUL_STOREITEM_DESC,50000130,Nebu Soul,3,Space,50,0.5,Nebu Soul,sl_icon_gun_soul,1,3,True,True,3
+NILESOUL_STOREITEM_1_NAME,NILESOUL_STOREITEM_1_DESC,50000131,Nile Soul,3,None,666,0.5,Nile Soul,sl_icon_rare_soul_event,1,8,True,True,3
+GODDESSASET_SOUL_NAME,GODDESSASET_SOUL_DESC,50000132,Goddess Aset Soul,5,Future,666,1,Goddess Aset Soul,sl_icon_rare_soul_magus,1,0,True,True,1
+GODDESSSEKHMET_SOUL_NAME,GODDESSSEKHMET_SOUL_DESC,50000133,Goddess Sekhmet Soul,5,Present,666,1,Goddess Sekhmet Soul,sl_icon_rare_soul_warrior,1,2,True,True,3
+HORUS_SOUL_NAME,HORUS_SOUL_DESC,50000134,Horus Soul,5,Past,666,1,Horus Soul,sl_icon_rare_soul_sentinel,1,1,True,True,3
+SETH_SOUL_NAME,SETH_SOUL_DESC,50000135,Seth Soul,5,Void,666,1,Seth Soul,sl_icon_assassin_soul,1,22,True,True,3
+OSIRIS_SOUL_NAME,OSIRIS_SOUL_DESC,50000136,Osiris Soul,5,Space,666,1,Osiris Soul,sl_icon_gun_soul,1,3,True,True,3
+Anniversary_Soul_2018_name,Anniversary_Soul_2018_desc,50000137,Anniversary 2 Soul,3,None,666,0.5,Anniversary 2 Soul,sl_icon_rare_soul_event,1,8,True,True,3
+DESTRUCTIONSOUL_STOREITEM_1_NAME,DESTRUCTIONSOUL_STOREITEM_1_DESC,50000138,Destruction Soul,3,None,666,0.5,Destruction Soul,sl_icon_rare_soul_event,1,8,True,True,3
+EXQUISITESOUL_2NDANNIV_STOREITEM_NAME,EXQUISITESOUL_2NDANNIV_STOREITEM_DESC,50000139,Exquisite 2ndAnniv Soul,3,None,50,0.5,Exquisite Soul,sl_icon_precious_soul,1,9,True,True,3
+WITCHDOC_SOUL_NAME,WITCHDOC_SOUL_DESC,50000140,Witch Doctor Soul,5,Past,666,1,Witch Doctor Soul,sl_icon_rare_soul_sentinel,1,1,True,True,3
+KRAMPUS_SOUL_NAME,KRAMPUS_SOUL_DESC,50000141,Krampus Soul,5,Void,666,1,Krampus Soul,sl_icon_assassin_soul,1,22,True,True,3
+HALLOWEDEDDIE_SOUL_NAME,HALLOWEDEDDIE_SOUL_DESC,50000142,Hallowed Soul,5,Space,666,1,Hallowed Eddie Soul,sl_icon_gun_soul,1,3,True,True,3
+ASSASSIN_SNIPER_SOUL_STOREITEM_NAME,ASSASSIN_SNIPER_SOUL_STOREITEM_DESC,50000143,Assassin Sniper Soul,3,Void,666,0.5,Assassin Sniper Soul,sl_icon_assassin_soul,1,22,True,True,3
+NAPALMSOUL_STOREITEM_1_NAME,NAPALMSOUL_STOREITEM_1_DESC,50000144,Napalm Soul,3,None,666,0.5,Napalm Soul,sl_icon_rare_soul_event,1,8,True,True,3
+LANNERSOUL_STOREITEM_1_NAME,LANNERSOUL_STOREITEM_1_DESC,50000145,Lanner Soul,3,None,666,0.5,Lanner Soul,sl_icon_rare_soul_event,1,8,True,True,3
+TOUREND2018SOUL_STOREITEM_1_NAME,TOUREND2018SOUL_STOREITEM_1_DESC,50000146,Tour End 2018 Soul,3,None,666,0.5,Tour End 2018 Soul,sl_icon_rare_soul_event,1,8,True,True,3
+TREACHERYSOUL_STOREITEM_1_NAME,TREACHERYSOUL_STOREITEM_1_DESC,50000147,Treachery Soul,3,None,666,0.5,Treachery Soul,sl_icon_rare_soul_event,1,8,True,True,3
+OFFERINGSOUL_STOREITEM_1_NAME,OFFERINGSOUL_STOREITEM_1_DESC,50000148,Offering Soul,3,None,666,0.5,Offering Soul,sl_icon_rare_soul_event,1,8,True,True,3
+WARRIOR_DEATHDOG_SOUL_STOREITEM_NAME,WARRIOR_DEATHDOG_SOUL_STOREITEM_DESC,50000149,Warrior Death Dog Soul,3,Present,666,0.5,Warrior Death Dog Soul,sl_icon_rare_soul_warrior,1,2,True,True,3
+charlotte_soul_name,charlotte_soul_desc,50000150,Charlotte Soul,5,Present,666,1,Charlotte Soul,sl_icon_rare_soul_warrior,1,2,True,True,1
+GRAVESOUL_STOREITEM_1_NAME,GRAVESOUL_STOREITEM_1_DESC,50000151,Grave Soul,3,None,666,0.5,Grave Soul,sl_icon_rare_soul_event,1,8,True,True,3
+MAGUS_SOULLESSDEMON_SOUL_STOREITEM_NAME,MAGUS_SOULLESSDEMON_SOUL_STOREITEM_DESC,50000152,Magus Soulless Demon Soul,3,Future,666,0.5,Magus Soulless Demon Soul,sl_icon_rare_soul_magus,1,0,True,True,3
+SENTINEL_JADEDOG_SOUL_STOREITEM_NAME,SENTINEL_JADEDOG_SOUL_STOREITEM_DESC,50000153,Sentinel Jade Dog Soul,3,Past,666,1,Sentinel Jade Dog Soul,sl_icon_rare_soul_sentinel,1,1,True,True,3
+GUNNER_PRISONESCAPEE_SOUL_STOREITEM_NAME,GUNNER_PRISONESCAPEE_SOUL_STOREITEM_DESC,50000154,Gunner Prison Escapee Soul,3,Space,666,0.5,Gunner Prison Escapee Soul,sl_icon_gun_soul,1,3,True,True,3
+ASSASSIN_QUEENSGUARD_SOUL_STOREITEM_NAME,ASSASSIN_QUEENSGUARD_SOUL_STOREITEM_DESC,50000155,Assassin Queen's Guard Soul,3,Void,666,0.5,Assassin Queen's Guard Soul,sl_icon_assassin_soul,1,22,True,True,3
+JUDGEMENTSOUL_STOREITEM_1_NAME,JUDGEMENTSOUL_STOREITEM_1_DESC,50000156,Judgement Soul,3,None,666,0.5,Judgement Soul,sl_icon_rare_soul_event,1,8,True,True,3
+HUBRISSOUL_STOREITEM_1_NAME,HUBRISSOUL_STOREITEM_1_DESC,50000157,Hubris Soul,3,None,666,0.5,Hubris Soul,sl_icon_rare_soul_event,1,8,True,True,3
+OFFICERSOUL_STOREITEM_1_NAME,OFFICERSOUL_STOREITEM_1_DESC,50000158,Officer Soul,3,None,666,0.5,Officer Soul,sl_icon_rare_soul_event,1,8,True,True,3
+WANDERERSOUL_STOREITEM_1_NAME,WANDERERSOUL_STOREITEM_1_DESC,50000159,Wanderer Soul,3,None,666,1,Wanderer Soul,sl_icon_rare_soul_event,1,8,True,True,3
+ASSASSIN_MUSASHI_SOUL_STOREITEM_NAME,ASSASSIN_MUSASHI_SOUL_STOREITEM_DESC,50000160,Musashi Soul,5,Void,666,1,Musashi Soul,sl_icon_assassin_soul,1,22,True,True,3
+MAGUS_SHINOBI_SOUL_STOREITEM_NAME,MAGUS_SHINOBI_SOUL_STOREITEM_DESC,50000161,Shinobi Soul,3,Space,666,1,Shinobi Soul,sl_icon_rare_soul_magus,1,0,True,True,3
+ASSASSIN_QUEENSGUARD_SOUL_STOREITEM_NAME,ASSASSIN_QUEENSGUARD_SOUL_STOREITEM_DESC,50000162,Rounin Eddie Soul,3,Void,666,1,Rounin Eddie Soul,sl_icon_assassin_soul,1,22,True,True,1
+HALLOWEENSOUL_STOREITEM_1_NAME,HALLOWEENSOUL_STOREITEM_1_DESC,50000163,Halloween 2018 Soul,3,None,666,1,Halloween 2018 Soul,sl_icon_hallow_soul,1,12,True,True,3
+IRON_EDDIE_SOUL_STOREITEM_NAME,IRON_EDDIE_SOUL_STOREITEM_DESC,50000164,Iron Eddie Soul,3,Void,666,1,Iron Eddie Soul,sl_icon_assassin_soul,1,22,True,True,1
+SENTINEL_TROLL_SOUL_STOREITEM_NAME,SENTINEL_TROLL_SOUL_STOREITEM_DESC,50000165,Sentinel Troll Soul,3,Past,666,1,Sentinel Troll Soul,sl_icon_rare_soul_sentinel,1,1,True,True,3
+HAUNTEDSOUL_STOREITEM_1_NAME,EVENTSOUL_SHARED_HAUNTED_STOREITEM_1_DESC,50000166,Haunted Soul,3,None,666,1,Haunted Soul,sl_icon_rare_soul_eventB,1,24,True,True,3
+FINAL_FRONTIER_EDDIE_SOUL_NAME,FINAL_FRONTIER_EDDIE_SOUL_DESC,50000167,Final Frontier Eddie Soul,5,Past,666,1,Frontier Eddie Soul,sl_icon_mythic_frontier_soul,3,28,True,True,3
+WARRIOR_SAMURAIEMPEROR_SOUL_STOREITEM_NAME,WARRIOR_SAMURAIEMPEROR_SOUL_STOREITEM_DESC,50000168,Samurai Emperor Soul,5,Present,666,1,Samurai Emperor Soul,sl_icon_rare_soul_warrior,1,2,True,True,3
+GUNNER_GANDLAND_SOUL_STOREITEM_NAME,GUNNER_GANDLAND_SOUL_STOREITEM_DESC,50000169,Gangland Soul,3,None,666,1,Gangland Soul,sl_icon_dark_soul,1,23,True,True,3
+TRICKSTER_SOUL_STOREITEM_NAME,TRICKSTER_SOUL_SOUL_DESC,50000170,Gunner Trickster Soul,3,Space,666,1,Gunner Trickster Soul,sl_icon_gun_soul,1,3,True,True,3
+HELLRAISER_SOUL_STOREITEM_NAME,HELLRAISER_SOUL_SOUL_DESC,50000171,Assassin Hellraiser Soul,3,Void,666,1,Assassin Hellraiser Soul,sl_icon_assassin_soul,1,22,True,True,3
+DARKSOUL_STOREITEM_1_NAME,DARKSOUL_STOREITEM_1_DESC,50000172,Dark Soul,3,None,666,1,Dark Soul,sl_icon_rare_soul_eventB,1,24,True,True,3
+ASSASSIN_KILLERS_SOUL_STOREITEM_NAME,ASSASSIN_KILLERS_SOUL_STOREITEM_DESC,50000173,Killers Eddie Soul,5,Void,666,1,Killers Eddie Soul,sl_icon_assassin_soul,1,22,True,True,3
+NIGHTSOUL_STOREITEM_1_NAME,NIGHTSOUL_STOREITEM_1_DESC,50000174,Night Soul,3,None,666,1,Night Soul,sl_icon_rare_soul_eventB,1,24,True,True,3
+WARRIOR_DERBY DEMON_SOUL_STOREITEM_NAME,WARRIOR_DERBY DEMON_SOUL_STOREITEM_DESC,50000175,Derby Demon Soul,3,Present,666,1,Derby Demon Soul,sl_icon_rare_soul_warrior,1,2,True,True,3
+CHRISTMASSOUL_STOREITEM_1_NAME,CHRISTMASSOUL_STOREITEM_1_DESC,50000176,Christmas 2018 Soul,3,None,666,1,Christmas 2018 Soul,sl_icon_xmas_soul,1,14,True,True,3
+WARRIOR_SAVAGE REAPER_SOUL_STOREITEM_NAME,WARRIOR_SAVAGE REAPER_SOUL_STOREITEM_DESC,50000177,Savage Reaper Soul,3,Present,666,1,Savage Reaper Soul,sl_icon_rare_soul_warrior,1,2,True,True,3
+WARRIOR_BANSHEE_SOUL_STOREITEM_NAME,WARRIOR_BANSHEE_SOUL_STOREITEM_DESC,50000178,Banshee Soul,3,Present,666,1,Banshee Soul,sl_icon_rare_soul_warrior,1,2,True,True,3
+SENTINEL_KILLER_PRIME_SOUL_STOREITEM_NAME,SENTINEL_KILLER_PRIME_SOUL_STOREITEM_DESC,50000179,Killer Prime Soul,5,Past,666,1,Killer Prime Soul,sl_icon_rare_soul_sentinel,1,1,True,True,3
+MAGUS_LONDON_OFFICER_SOUL_STOREITEM_NAME,MAGUS_LONDON_OFFICER_SOUL_STOREITEM_DESC,50000180,London Officer Soul,3,Future,666,1,London Officer Soul,sl_icon_rare_soul_magus,1,0,True,True,3
+MAGUS_ANCIENT MARINER_SOUL_STOREITEM_NAME,MAGUS_ANCIENT MARINER_SOUL_STOREITEM_DESC,50000181,Ancient Mariner Soul,5,Future,666,1,Ancient Mariner Soul,sl_icon_rare_soul_magus,1,0,True,True,3
+BLOODSOUL_STOREITEM_1_NAME,BLOODSOUL_STOREITEM_1_DESC,50000182,Blood Soul,3,Present,666,1,Blood Soul,sl_icon_void_soul,1,18,True,True,3
+SNOWSOUL_STOREITEM_1_NAME,SNOWSOUL_STOREITEM_1_DESC,50000183,Snow Soul,3,Future,666,1,Snow Soul,sl_icon_snow_soul,1,29,True,True,3
+CHRISTMASLEGENDARYSOUL_STOREITEM_1_NAME,CHRISTMASLEGENDARYSOUL_STOREITEM_1_DESC,50000184,Christmas Legendary Soul,4,None,666,1,Christmas Legendary Soul 2018,sl_icon_legendary_xmas_soul,2,14,True,True,1
+ASSASSIN_THE KILLER_SOUL_STOREITEM_NAME,ASSASSIN_THE KILLER_SOUL_STOREITEM_DESC,50000185,The Killers Soul,5,None,666,1,The Killers Soul,sl_icon_assassin_soul,1,22,True,True,3
+GUNNER_KRAMPUS_GUNNER_SOUL_STOREITEM_NAME,GUNNER_KRAMPUS_GUNNER_SOUL_STOREITEM_DESC,50000186,Gunner Krampus Soul,5,Space,666,1,Gunner Krampus Soul,sl_icon_gun_soul,1,3,True,True,3
+TALISMANSOUL_STOREITEM_1_NAME,TALISMANSOUL_STOREITEM_1_DESC,50000187,Talisman Soul,3,None,666,1,Talisman Soul,sl_icon_talisman_soul,1,30,True,True,5
+HEROICLEGENDARYSOUL_STOREITEM_1_NAME,HEROICLEGENDARYSOUL_STOREITEM_1_DESC,50000188,Heroic Legendary Soul,4,None,666,1,Heroic Legendary Soul,sl_icon_legendary_weird_soul,2,15,True,True,6
+HEROICMYTHICALSOUL_STOREITEM_1_NAME,HEROICMYTHICALSOUL_STOREITEM_1_DESC,50000189,Heroic Mythical Soul,5,None,666,1,Heroic Mythic Soul,sl_icon_mythic_weird_soul,3,15,True,True,6
+MAGUS_CONVICT_SOUL_STOREITEM_NAME,MAGUS_CONVICT_SOUL_STOREITEM_DESC,50000190,Magus Convict Soul,3,Future,666,1,Magus Convict Soul,sl_icon_rare_soul_magus,1,0,True,True,3
+SHRIEKINGSOUL_STOREITEM_1_NAME,SHRIEKINGSOUL_STOREITEM_1_DESC,50000191,Shrieking Soul,3,None,666,1,Shrieking Soul,sl_icon_rare_soul_event,1,8,True,True,3
+SHADOWSOUL_STOREITEM_1_NAME,SHADOWSOUL_STOREITEM_1_DESC,50000192,Shadow Soul,3,None,666,1,Shadow Soul,sl_icon_rare_soul_eventB,1,24,True,True,3
+MAGUS_FERRYMAN_SOUL_STOREITEM_NAME,MAGUS_FERRYMAN_SOUL_STOREITEM_DESC,50000193,Ferryman Soul,5,Future,666,1,Ferryman Soul,sl_icon_rare_soul_magus,1,0,True,True,3
+MAGUS_SHADOW_WICKERMAN_SOUL_STOREITEM_NAME,MAGUS_SHADOW_WICKERMAN_SOUL_STOREITEM_DESC,50000194,Shadow Wickerman Soul,4,Future,666,1,Shadow Wickerman Soul,sl_icon_rare_soul_magus,1,0,True,True,1
+MAGUS_BASS_EDDIE_SOUL_STOREITEM_NAME,MAGUS_BASS_EDDIE_SOUL_STOREITEM_DESC,50000195,Bass Eddie Soul,5,Future,666,1,Base Eddie Soul,sl_icon_rare_soul_magus,1,0,True,True,3
+MAGUS_WICKER_MAN_EDDIE_TROOPER_SOUL_SOUL_STOREITEM_NAME,MAGUS_WICKER_MAN_EDDIE_TROOPER_SOUL_SOUL_STOREITEM_DESC,50000196,Wickerman Event Soul,3,Future,666,1,Wickerman Event Soul,sl_icon_rare_soul_magus,1,0,True,True,3
+EPICSOUL_STOREITEM_1_NAME,EPICSOUL_STOREITEM_1_DESC,50000197,Rare Epic Soul,4,None,666,1,Rare Epic Soul,sl_icon_4star_soul,4,6,True,True,9
+WARRIOREPICSOUL_STOREITEM_1_NAME,WARRIOREPICSOUL_STOREITEM_1_DESC,50000198,Rare Warrior Epic Soul,4,None,666,1,Rare Warrior Epic Soul,sl_icon_4star_soul_warrior,4,2,True,True,9
+MAGUSEPICSOUL_STOREITEM_1_NAME,MAGUSEPICSOUL_STOREITEM_1_DESC,50000199,Rare Magus Epic Soul,4,None,666,1,Rare Magus Epic Soul,sl_icon_4star_soul_magus,4,0,True,True,9
+SENTINELEPICSOUL_STOREITEM_1_NAME,SENTINELEPICSOUL_STOREITEM_1_DESC,50000200,Rare Sentinel Epic Soul,4,None,666,1,Rare Sentinel Epic Soul,sl_icon_4star_soul_sentinel,4,1,True,True,9
+GUNNEREPICSOUL_STOREITEM_1_NAME,GUNNEREPICSOUL_STOREITEM_1_DESC,50000201,Rare Gunner Epic Soul,4,None,666,1,Rare Gunner Epic Soul,sl_icon_4star_soul_gunner,4,3,True,True,9
+ASSASSINEPICSOUL_STOREITEM_1_NAME,ASSASSINEPICSOUL_STOREITEM_1_DESC,50000202,Rare Assassin Epic Soul,4,None,666,1,Rare Assassin Epic Soul,sl_icon_4star_soul_assassin,4,22,True,True,9
+LUNARSOUL_STOREITEM_1_NAME,LUNARSOUL_STOREITEM_1_DESC,50000203,Lunar Soul,3,None,666,1,Lunar Soul,sl_icon_4star_soul_immortal,4,10,True,True,3
+SENTINEL_SAVAGE REAPER_SOUL_STOREITEM_NAME,SENTINEL_SAVAGE REAPER_SOUL_STOREITEM_DESC,50000204,Sentinel Savage Reaper Soul,3,Past,666,1,Sentinel Savage Reaper Soul,sl_icon_rare_soul_sentinel,1,1,True,True,3
+HEARTSOUL_STOREITEM_1_NAME,HEARTSOUL_STOREITEM_1_DESC,50000205,Heart Soul,3,None,666,1,Heart Soul,sl_icon_rare_soul_eventD,1,26,True,True,3
+PROWLERSOUL_STOREITEM_1_NAME,PROWLERSOUL_STOREITEM_1_DESC,50000206,Prowler Soul,3,None,666,1,Prowler Soul,sl_icon_rare_soul_eventB,1,24,True,True,3
+IRON_MAIDENEDDIE_SOUL_NAME,IRON_MAIDENEDDIE_SOUL_DESC,50000207,Iron Maiden Eddie Soul,5,Space,666,1,Iron Maiden Eddie Soul,sl_icon_gun_soul,1,3,True,True,3
+REDSHARDSOUL_STOREITEM_1_NAME,REDSHARDSOUL_STOREITEM_1_DESC,50000208,Red Shard Soul,3,None,666,1,Red Shard Soul,sl_icon_rare_soul_eventD,1,26,True,True,3
+KILLER_BEAST_SOUL_NAME,KILLER_BEAST_SOUL_DESC,50000209,Killer Beast Soul,5,Present,666,1,Killer Beast Soul,sl_icon_rare_soul_warrior,1,2,True,True,3
+DYNASTYSOUL_STOREITEM_1_NAME,DYNASTYSOUL_STOREITEM_1_DESC,50000210,Dynasty Soul,3,None,666,1,Dynasty Soul,sl_icon_rare_soul_eventC,1,25,True,True,3
+SENTINEL_PHARAOH_RAMESSES_EDDIE_SOUL_STOREITEM_NAME,SENTINEL_PHARAOH_RAMESSES_EDDIE_SOUL_STOREITEM_DESC,50000211,Pharaoh Ramesses Eddie Soul,5,Past,666,1,Pharaoh Ramesses Eddie Soul,sl_icon_rare_soul_sentinel,1,1,True,True,3
+GUNNER_PHARAOH_DOG_KING_GUNNER_SOUL_STOREITEM_NAME,GUNNER_PHARAOH_DOG_KING_GUNNER_SOUL_STOREITEM_DESC,50000212,Pharaoh Dog King Gunner Soul,5,Space,666,1,Pharaoh Dog King Gunner Soul,sl_icon_gun_soul,1,3,True,True,3
+ANUBIS_GUNNER_SOUL_STOREITEM_NAME,ANUBIS_GUNNER_SOUL_STOREITEM_DESC,50000213,Gunner Anubis Soul,3,Space,666,1,Gunner Anubis Soul,sl_icon_gun_soul,1,3,True,True,3
+GNOSISSOUL_STOREITEM_1_NAME,GNOSISSOUL_STOREITEM_1_DESC,50000214,Gnosis Soul,3,None,666,1,Gnosis Soul,sl_icon_dark_soul,1,23,True,True,3
+CATALYSTSOUL_STOREITEM_1_NAME,CATALYSTSOUL_STOREITEM_1_DESC,50000215,Catalyst Soul,5,None,666,1,Catalyst Soul,sl_icon_metal_bronze_soul,1,19,True,True,3
+SILVERSOUL_STOREITEM_1_NAME,SILVERSOUL_STOREITEM_1_DESC,50000216,Silver Soul,3,None,666,1,Silver Soul,sl_icon_metal_silver_soul,1,20,True,True,3
+HELLFIRESOUL_STOREITEM_1_NAME,HELLFIRESOUL_STOREITEM_1_DESC,50000217,Hellfire Soul,3,None,666,1,Hellfire Soul,sl_icon_rare_soul_eventB,1,24,True,True,3
+NUMBER_OF_THE_BEAST_EDDIE_SOUL_NAME,NUMBER_OF_THE_BEAST_EDDIE_SOUL_DESC,50000218,Number of the Beast Eddie Soul,5,Present,666,1,Number of the Beast Eddie Soul,sl_icon_rare_soul_warrior,1,2,True,True,3
+VIRTUALSOUL_STOREITEM_1_NAME,VIRTUALSOUL_STOREITEM_1_DESC,50000219,Virtual Soul,3,None,666,1,Virtual Soul,sl_icon_rare_soul_eventB,1,24,True,True,3
+ANGEL_OF_DEATH_ASSASSIN_SOUL_STOREITEM_NAME,ANGEL_OF_DEATH_ASSASSIN_SOUL_STOREITEM_DESC,50000220,Assassin Angel Of Death Soul,4,Void,666,1,Assassin Angel Of Death Soul,sl_icon_assassin_soul,1,22,True,True,3
+DEV_TEST_SOUL_NAME,DEV_TEST_SOUL_DESC,50000221,Dev Test Soul,5,None,1,1,Dev Test Soul,sl_icon_mythic_immortal_soul,3,10,True,True,0
+VISIONS_OF_THE_BEAST_EDDIE_SOUL_HR_STOREITEM_1_NAME,VISIONS_OF_THE_BEAST_EDDIE_SOUL_HR_STOREITEM_1_DESC,50000222,Visions of the Beast Eddie Soul HR,3,Past,666,1,Visions of the Beast Eddie Soul HR,sl_icon_rare_soul_eventC,1,25,True,True,0
+VIKING_EDDIE_SOUL_HR_STOREITEM_1_NAME,VIKING_EDDIE_SOUL_HR_STOREITEM_1_DESC,50000223,Viking Eddie Soul HR,3,Past,666,1,Viking Eddie Soul HR,sl_icon_rare_soul_eventC,1,25,True,True,0
+ALLIANCE_GENERAL_SOUL_HR_STOREITEM_1_NAME,ALLIANCE_GENERAL_SOUL_HR_STOREITEM_1_DESC,50000224,Alliance General Soul HR,3,Past,666,1,Alliance General Soul HR,sl_icon_rare_soul_eventC,1,25,True,True,0
+THE_WITCH_DOCTOR_SOUL_HR_STOREITEM_1_NAME,THE_WITCH_DOCTOR_SOUL_HR_STOREITEM_1_DESC,50000225,The Witch Doctor Soul HR,3,Past,666,1,The Witch Doctor Soul HR,sl_icon_rare_soul_eventC,1,25,True,True,0
+ICARUS_SOUL_HR_STOREITEM_1_NAME,ICARUS_SOUL_HR_STOREITEM_1_DESC,50000226,Icarus Soul HR,3,Past,666,1,Icarus Soul HR,sl_icon_rare_soul_eventC,1,25,True,True,0
+VIRTUAL_XI_SOUL_HR_STOREITEM_1_NAME,VIRTUAL_XI_SOUL_HR_STOREITEM_1_DESC,50000227,Virtual XI Soul HR,3,Past,666,1,Virtual XI Soul HR,sl_icon_rare_soul_eventC,1,25,True,True,0
+MYSTIC_EDDIE_SOUL_HR_STOREITEM_1_NAME,MYSTIC_EDDIE_SOUL_HR_STOREITEM_1_DESC,50000228,Mystic Eddie Soul HR,3,Future,666,1,Mystic Eddie Soul HR,sl_icon_rare_soul_event,1,8,True,True,0
+KING_EDDIE_SOUL_HR_STOREITEM_1_NAME,KING_EDDIE_SOUL_HR_STOREITEM_1_DESC,50000229,King Eddie Soul HR,3,Future,666,1,King Eddie Soul HR,sl_icon_rare_soul_event,1,8,True,True,0
+CORRUPT_GENERAL_SOUL_HR_STOREITEM_1_NAME,CORRUPT_GENERAL_SOUL_HR_STOREITEM_1_DESC,50000230,Corrupt General Soul HR,3,Future,666,1,Corrupt General Soul HR,sl_icon_rare_soul_event,1,8,True,True,0
+THE_MADAM_SOUL_HR_STOREITEM_1_NAME,THE_MADAM_SOUL_HR_STOREITEM_1_DESC,50000231,The Madam Soul HR,3,Future,666,1,The Madam Soul HR,sl_icon_rare_soul_event,1,8,True,True,0
+BASS_EDDIE_SOUL_HR_STOREITEM_1_NAME,BASS_EDDIE_SOUL_HR_STOREITEM_1_DESC,50000232,Bass Eddie Soul HR,3,Future,666,1,Bass Eddie Soul HR,sl_icon_rare_soul_event,1,8,True,True,0
+PILOT_EDDIE_SOUL_HR_STOREITEM_1_NAME,PILOT_EDDIE_SOUL_HR_STOREITEM_1_DESC,50000233,Pilot Eddie Soul HR,3,Space,666,1,Pilot Eddie Soul HR,sl_icon_rare_soul_eventD,1,26,True,True,0
+THE_PRISONER_SOUL_HR_STOREITEM_1_NAME,THE_PRISONER_SOUL_HR_STOREITEM_1_DESC,50000234,The Prisoner Soul HR,3,Space,666,1,The Prisoner Soul HR,sl_icon_rare_soul_eventD,1,26,True,True,0
+HALLOWED_EDDIE_SOUL_HR_STOREITEM_1_NAME,HALLOWED_EDDIE_SOUL_HR_STOREITEM_1_DESC,50000235,Hallowed Eddie Soul HR,3,Space,666,1,Hallowed Eddie Soul HR,sl_icon_rare_soul_eventD,1,26,True,True,0
+IRON_MAIDEN_EDDIE_SOUL_HR_STOREITEM_1_NAME,IRON_MAIDEN_EDDIE_SOUL_HR_STOREITEM_1_DESC,50000236,Iron Maiden Eddie Soul HR,3,Space,666,1,Iron Maiden Eddie Soul HR,sl_icon_rare_soul_eventD,1,26,True,True,0
+PHARAOH_DOG_KING_(GUNNER)_SOUL_HR_STOREITEM_1_NAME,PHARAOH_DOG_KING_(GUNNER)_SOUL_HR_STOREITEM_1_DESC,50000237,Pharaoh Dog King (Gunner) Soul HR,3,Space,666,1,Pharaoh Dog King (Gunner) Soul HR,sl_icon_rare_soul_eventD,1,26,True,True,0
+SHAWMAN_EDDIE_SOUL_HR_STOREITEM_1_NAME,SHAWMAN_EDDIE_SOUL_HR_STOREITEM_1_DESC,50000238,Shawman Eddie Soul HR,3,Present,666,1,Shawman Eddie Soul HR,sl_icon_rare_soul_eventB,1,24,True,True,0
+SAMURAI_EDDIE_SOUL_HR_STOREITEM_1_NAME,SAMURAI_EDDIE_SOUL_HR_STOREITEM_1_DESC,50000239,Samurai Eddie Soul HR,3,Present,666,1,Samurai Eddie Soul HR,sl_icon_rare_soul_eventB,1,24,True,True,0
+THE_NOMAD_SOUL_HR_STOREITEM_1_NAME,THE_NOMAD_SOUL_HR_STOREITEM_1_DESC,50000240,The Nomad Soul HR,3,Present,666,1,The Nomad Soul HR,sl_icon_rare_soul_eventB,1,24,True,True,0
+HIGHLANDER_EDDIE_SOUL_HR_STOREITEM_1_NAME,HIGHLANDER_EDDIE_SOUL_HR_STOREITEM_1_DESC,50000241,Highlander Eddie Soul HR,3,Present,666,1,Highlander Eddie Soul HR,sl_icon_rare_soul_eventB,1,24,True,True,0
+NUMBER_OF_THE_BEAST_EDDIE_SOUL_HR_STOREITEM_1_NAME,NUMBER_OF_THE_BEAST_EDDIE_SOUL_HR_STOREITEM_1_DESC,50000242,Number of the Beast Eddie Soul HR,3,Present,666,1,Number of the Beast Eddie Soul HR,sl_icon_rare_soul_eventB,1,24,True,True,0
+RAINMAKER_EDDIE_SOUL_HR_STOREITEM_1_NAME,RAINMAKER_EDDIE_SOUL_HR_STOREITEM_1_DESC,50000243,Rainmaker Eddie Soul HR,3,Void,666,1,Rainmaker Eddie Soul HR,sl_icon_rare_soul_eventE,1,27,True,True,0
+CHILD_OF_THE_DAMNED_(ASSASSIN)_SOUL_HR_STOREITEM_1_NAME,CHILD_OF_THE_DAMNED_(ASSASSIN)_SOUL_HR_STOREITEM_1_DESC,50000244,Child of the Damned (Assassin) Soul HR,3,Void,666,1,Child of the Damned (Assassin) Soul HR,sl_icon_rare_soul_eventE,1,27,True,True,0
+PHARAOH_DOG_KING_(ASSASSIN)_SOUL_HR_STOREITEM_1_NAME,PHARAOH_DOG_KING_(ASSASSIN)_SOUL_HR_STOREITEM_1_DESC,50000245,Pharaoh Dog King (Assassin) Soul HR,3,Void,666,1,Pharaoh Dog King (Assassin) Soul HR,sl_icon_rare_soul_eventE,1,27,True,True,0
+RAVENSOUL_STOREITEM_1_NAME,RAVENSOUL_STOREITEM_1_DESC,50000246,Raven Soul,5,Void,666,1,Raven Soul,sl_icon_rare_soul_eventE,1,27,True,True,3
+Character_1_to_3_star_soul_name,Character_1_to_3_star_soul_desc,50000247,T1 Common Soul A,1,None,100,1,T1 Common Soul A,sl_icon_common_soul,0,5,True,True,1
+Character_3_to_5_star_soul_name,Character_3_to_5_star_soul_desc,50000248,T1 Rare Soul,3,None,666,1,T1 Rare Soul,sl_icon_rare_soul,1,5,True,True,3
+GANGLAND_EDDIE_EDDIE_SOUL_STOREITEM_NAME,GANGLAND_EDDIE_EDDIE_SOUL_STOREITEM_DESC,50000249,Gangland Eddie Soul,3,Space,666,1,Gangland Eddie Soul,sl_icon_gun_soul,1,3,True,True,1
+VIRUS_EDDIE_SOUL_STOREITEM_NAME,VIRUS_EDDIE_SOUL_STOREITEM_DESC,50000250,Virus Eddie Soul,3,Present,666,1,Virus Eddie Soul,sl_icon_rare_soul_warrior,1,2,True,True,2
+VIRTUAL_XI_SOUL_STOREITEM_NAME,VIRTUAL_XI_SOUL_STOREITEM_DESC,50000251,Virtual XI Eddie Soul,5,Past,666,1,Virtual XI Eddie Soul,sl_icon_rare_soul_sentinel,1,1,True,True,3
+SENTINEL_NECROPOLIS_SOUL_STOREITEM_NAME,SENTINEL_NECROPOLIS_SOUL_STOREITEM_DESC,50000252,Necropolis Soul,5,Past,666,1,Necropolis Soul,sl_icon_rare_soul_sentinel,1,1,True,True,3
+Character_1_to_3_star_soul_name,Character_1_to_3_star_soul_desc,50000253,T1 Common Soul B,1,None,100,1,T1 Common Soul B,sl_icon_common_soul,0,5,True,True,1
+RAVEN_WITCH_SOUL_STOREITEM_NAME,RAVEN_WITCH_SOUL_STOREITEM_DESC,50000254,Raven Witch Soul,5,Void,666,1,Raven Witch Soul,sl_icon_assassin_soul,1,22,True,True,3
+GANGLAND_EDDIE_SOUL_STOREITEM_1_NAME,GANGLAND_EDDIE_SOUL_STOREITEM_1_DESC,50000255,KEY TEST SOUL,3,Space,666,1,Key Test Loot,sl_icon_gun_soul,1,3,True,True,12
+BEAST_EDDIE_SOUL_HR_STOREITEM_1_NAME,BEAST_EDDIE_SOUL_HR_STOREITEM_1_DESC,50000256,Beast Eddie Soul HR,3,Void,666,1,Beast Eddie Soul HR,sl_icon_rare_soul_eventE,1,27,True,True,0
+THE_ANGEL_AND_THE_GAMBLER_EDDIE_SOUL_STOREITEM_1_NAME,THE_ANGEL_AND_THE_GAMBLER_EDDIE_SOUL_STOREITEM_1_DESC,50000257,The Angel and the Gambler Soul,5,None,666,1,The Angel and the Gambler Soul,sl_icon_mythic_eternal_soul,3,11,True,True,3
+REBELLIOUSSOUL_STOREITEM_1_NAME,REBELLIOUSSOUL_STOREITEM_1_DESC,50000258,Rebellious Soul,3,None,666,1,Rebellious Soul,sl_icon_metal_4star_gold_soul,4,21,True,True,3
+IMMORTAL_SOUL_2019_NAME,IMMORTAL_SOUL_2019_DESC,50000259,Immortal Soul 2019,3,None,666,1,Immortal Soul 2019,sl_icon_immortal_soul,1,10,True,True,3
+ANGEL_EDDIE_SOUL_STOREITEM_1_NAME,ANGEL_EDDIE_SOUL_STOREITEM_1_DESC,50000260,Angel Eddie Soul,5,Space,666,1,Angel Eddie Soul,sl_icon_gun_soul,1,3,True,True,3
+GAMBLER_EDDIE_SOUL_STOREITEM_1_NAME,GAMBLER_EDDIE_SOUL_STOREITEM_1_DESC,50000261,Gambler Eddie Soul,5,Void,666,1,Gambler Eddie Soul,sl_icon_assassin_soul,1,22,True,True,3
+ESOTERIC_SOUL_STOREITEM_1_NAME,ESOTERIC_SOUL_STOREITEM_1_DESC,50000262,Esoteric Soul,3,Void,666,1,Esoteric Soul,sl_icon_rare_soul_eventE,1,27,True,True,3
+HIEROPHANT_MAGUS_SOUL_STOREITEM_NAME,HIEROPHANT_MAGUS_SOUL_STOREITEM_DESC,50000263,Magus Hierophant Soul,5,Future,666,1,Magus Hierophant Soul,sl_icon_rare_soul_magus,1,0,True,True,3
+HIEROPHANT_WARRIOR_SOUL_STOREITEM_NAME,HIEROPHANT_WARRIOR_SOUL_STOREITEM_DESC,50000264,Warrior Hierophant Soul,4,Present,666,1,Warrior Hierophant Soul,sl_icon_rare_soul_warrior,1,2,True,True,3
+UNDYING_SOUL_STOREITEM_1_NAME,UNDYING_SOUL_STOREITEM_1_DESC,50000265,Undying Soul,3,None,666,1,Undying Soul,sl_icon_rare_soul_eventC,1,25,True,True,3
+TALISMANEPICSOUL_STOREITEM_1_NAME,TALISMANEPICSOUL_STOREITEM_1_DESC,50000266,Talisman Epic Soul,4,None,666,1,Talisman Epic Soul,sl_icon_4star_talisman_soul,4,30,True,True,5
+TALISMANLEGENDARYSOUL_STOREITEM_1_NAME,TALISMANLEGENDARYSOUL_STOREITEM_1_DESC,50000267,Talisman Legendary Soul,4,None,666,1,Talisman Legendary Soul,sl_icon_legendary_talisman_soul,2,30,True,True,5
+TALISMANMYTHICSOUL_STOREITEM_1_NAME,TALISMANMYTHICSOUL_STOREITEM_1_DESC,50000268,Talisman Mythical Soul,5,None,666,1,Talisman Mythical Soul,sl_icon_mythic_talisman_soul,3,30,True,True,5
+STEELSAKESOUL_STOREITEM_1_NAME,STEELSAKESOUL_STOREITEM_1_DESC,50000269,Steel Sake Soul,3,None,666,1,Steel Sake Soul,sl_icon_rare_soul_eventB,1,24,True,True,3
+SAMURAI_EMPEROR_EDDIE_SOUL_STOREITEM_NAME,SAMURAI_EMPEROR_EDDIE_SOUL_STOREITEM_DESC,50000270,Samurai Emperor Eddie Soul,5,Present,666,1,Samurai Emperor Eddie Soul,sl_icon_rare_soul_warrior,1,2,True,True,3
+GOLDMEDALSOUL_STOREITEM_1_NAME,GOLDMEDALSOUL_STOREITEM_1_DESC,50000271,Gold Medal Soul,3,None,666,1,Gold Medal Soul,sl_icon_metal_4star_gold_soul,4,21,True,True,3
+SILVERMEDALSOUL_STOREITEM_1_NAME,SILVERMEDALSOUL_STOREITEM_1_DESC,50000272,Silver Medal Soul,3,None,666,1,Silver Medal Soul,sl_icon_metal_4star_silver_soul,4,20,True,True,3
+BRONZEMEDALSOUL_STOREITEM_1_NAME,BRONZEMEDALSOUL_STOREITEM_1_DESC,50000273,Bronze Medal Soul,3,None,666,1,Bronze Medal Soul,sl_icon_metal_4star_bronze_soul,4,19,True,True,3
+CRUSADER_EDDIE_SOUL_STOREITEM_NAME,CRUSADER_EDDIE_SOUL_STOREITEM_DESC,50000274,Crusader Eddie Soul,4,Future,666,1,Crusader Eddie Soul,sl_icon_rare_soul_magus,1,0,True,True,3
+GOLDKEY(COMMON)SOUL_STOREITEM_1_NAME,GOLDKEY(COMMON)SOUL_STOREITEM_1_DESC,50000275,Gold Key Soul (Common),1,Space,500,1,Gold Key Soul (Common),KeyDungeonK_MatGold1,5,3,False,False,12
+GOLDKEY(RARE)SOUL_STOREITEM_1_NAME,GOLDKEY(RARE)SOUL_STOREITEM_1_DESC,50000276,Gold Key Soul (Rare),2,Space,666,1,Gold Key Soul (Rare),KeyDungeonK_MatGold3,6,3,False,False,12
+GOLDKEY(EPIC)SOUL_STOREITEM_1_NAME,GOLDKEY(EPIC)SOUL_STOREITEM_1_DESC,50000277,Gold Key Soul (Epic),3,Space,666,1,Gold Key Soul (Epic),KeyDungeonK_MatGold3,5,3,False,False,12
+GOLDKEY(LEGENDARY)SOUL_STOREITEM_1_NAME,GOLDKEY(LEGENDARY)SOUL_STOREITEM_1_DESC,50000278,Gold Key Soul (Legendary),4,Space,666,1,Gold Key Soul (Legendary),KeyDungeonK_MatGold3,5,3,False,False,12
+GOLDKEY(MYTHIC)SOUL_STOREITEM_1_NAME,GOLDKEY(MYTHIC)SOUL_STOREITEM_1_DESC,50000279,Gold Key Soul (Mythic),5,Space,666,1,Gold Key Soul (Mythic),KeyDungeonK_MatGold3,5,3,False,False,12
+TALISMANKEY(COMMON)SOUL_STOREITEM_1_NAME,TALISMANKEY(COMMON)SOUL_STOREITEM_1_DESC,50000280,Talisman Key Soul (Common),1,None,666,1,Talisman Key Soul (Common),KeyDungeonK_Cosmic,5,30,False,False,12
+TALISMANKEY(RARE)SOUL_STOREITEM_1_NAME,TALISMANKEY(RARE)SOUL_STOREITEM_1_DESC,50000281,Talisman Key Soul (Rare),4,None,666,1,Talisman Key Soul (Rare),KeyDungeonK_Cosmic,5,30,False,False,12
+TALISMANKEY(EPIC)SOUL_STOREITEM_1_NAME,TALISMANKEY(EPIC)SOUL_STOREITEM_1_DESC,50000282,Talisman Key Soul (Epic),4,None,666,1,Talisman Key Soul (Epic),KeyDungeonK_Cosmic,5,30,False,False,12
+TALISMANKEY(LEGENDARY)SOUL_STOREITEM_1_NAME,TALISMANKEY(LEGENDARY)SOUL_STOREITEM_1_DESC,50000283,Talisman Key Soul (Legendary),5,None,666,1,Talisman Key Soul (Legendary),KeyDungeonK_Cosmic,5,30,False,False,12
+TALISMANKEY(MYTHIC)SOUL_STOREITEM_1_NAME,TALISMANKEY(MYTHIC)SOUL_STOREITEM_1_DESC,50000284,Talisman Key Soul (Mythic),5,None,666,1,Talisman Key Soul (Mythic),KeyDungeonK_Cosmic,5,30,False,False,12
+BOMBER_BOY_MAGUS_SOUL_STOREITEM_NAME,BOMBER_BOY_MAGUS_SOUL_STOREITEM_DESC,50000285,Magus Bomber Boy Soul,4,Future,666,1,Magus Bomber Boy Soul,sl_icon_rare_soul_magus,1,0,True,True,3
+SUMMERSOLSTICE_SOUL_STOREITEM_1_NAME,SUMMERSOLSTICE_SOUL_STOREITEM_1_DESC,50000286,Summer Solstice Soul,3,None,666,1,Summer Solstice Soul,sl_icon_rare_soul_eventD,1,26,True,True,3
+SOARINGSOUL_STOREITEM_1_NAME,SOARINGSOUL_STOREITEM_1_DESC,50000287,Soaring Soul,3,None,666,1,Soaring Soul,sl_icon_rare_soul_eventE,1,27,True,True,3
+GUNNER_ACES_BOMBER_EDDIE_SOUL_STOREITEM_NAME,GUNNER_ACES_BOMBER_EDDIE_SOUL_STOREITEM_DESC,50000288,Aces Bomber Eddie Soul,5,Space,666,1,Aces Bomber Eddie Soul,sl_icon_gun_soul,1,3,True,True,3
+MAGUS_CORRUPT_FELDMARSCHALL_SOUL_STOREITEM_NAME,MAGUS_CORRUPT_FELDMARSCHALL_SOUL_STOREITEM_DESC,50000289,Corrupt Feldmarschall Soul,5,Future,666,1,Corrupt Feldmarschall Soul,sl_icon_rare_soul_magus,1,0,True,True,3
+ASSASSIN_EXECUTIONER_EDDIE_SOUL_STOREITEM_NAME,ASSASSIN_EXECUTIONER_EDDIE_SOUL_STOREITEM_DESC,50000290,Executioner Eddie Soul,4,Void,666,1,Executioner Eddie Soul,sl_icon_assassin_soul,1,22,True,True,3
+BOMBER_BOY_GUNNER_SOUL_STOREITEM_NAME,BOMBER_BOY_GUNNER_SOUL_STOREITEM_DESC,50000291,Gunner Bomber Boy Soul,4,Space,666,1,Gunner Bomber Boy Soul,sl_icon_gun_soul,1,3,True,True,3
+VIRALFRONTIER_SOUL_STOREITEM_1_NAME,VIRALFRONTIER_SOUL_STOREITEM_1_DESC,50000292,Viral Frontier Soul,3,None,666,1,Viral Frontier Soul,sl_icon_rare_soul_sentinel,1,1,True,True,3
+RENEWAL_SOUL_STOREITEM_1_NAME,RENEWAL_SOUL_STOREITEM_1_DESC,50000293,Renewal Soul,3,None,666,1,Renewal Soul,sl_icon_rare_soul_eventB,1,24,True,True,3
+Anniversary_Soul_2019_name,Anniversary_Soul_2019_desc,50000294,Anniversary 3 Soul,3,None,666,0.5,Anniversary 3 Soul,sl_icon_rare_soul_event,1,8,True,True,3
+MYTHIC_ANNIVERSARY_SOUL_NAME,MYTHIC_ANNIVERSARY_SOUL_DESC,50000295,Mythic Anniversary Soul,5,None,666,1,Mythic Anniversary Soul,sl_icon_void_soul,1,18,True,True,3
+WARFARE_SOUL_STOREITEM_1_NAME,WARFARE_SOUL_STOREITEM_1_DESC,50000296,Warfare Soul,3,None,666,1,Warfare Soul,sl_icon_rare_soul_eventB,1,24,True,True,3
+WARRIOR_MAJOR_MALAKHOV_SOUL_STOREITEM_NAME,WARRIOR_MAJOR_MALAKHOV_SOUL_STOREITEM_DESC,50000297,Major Malakhov Soul,5,Present,666,1,Major Malakhov Soul,sl_icon_rare_soul_warrior,1,2,True,True,2
+CRIMEAN_SOLDIER_SOUL_STOREITEM_NAME,CRIMEAN_SOLDIER_SOUL_STOREITEM_DESC,50000298,Crimean Soldier Soul,4,None,666,1,Crimean Soldier Soul,sl_icon_rare_soul_eventD,1,26,True,True,3
+CRIMEAN_SOLDIER_SENTINEL_SOUL_STOREITEM_NAME,CRIMEAN_SOLDIER_SENTINEL_SOUL_STOREITEM_DESC,50000299,Sentinel Crimean Soldier Soul,4,Past,666,1,Sentinel Crimean Soldier Soul,sl_icon_rare_soul_sentinel,1,1,True,True,3
+EVOLUTIONTALISMANSOUL_NAME,EVOLUTIONTALISMANSOUL_DESC,50000300,Evolution Talisman Soul,3,None,666,1,Evolution Talisman Soul,sl_icon_aqua_soul,1,31,True,True,3
+WARRIOR_UNITED_TROOPER_EDDIE_SOUL_STOREITEM_NAME,WARRIOR_UNITED_TROOPER_EDDIE_SOUL_STOREITEM_DESC,50000301,United Trooper Eddie Soul,5,Present,666,1,United Trooper Eddie Soul,sl_icon_rare_soul_warrior,1,2,True,True,3
+ASSASSIN_MAGMA BEAST EDDIE_SOUL_STOREITEM_NAME,ASSASSIN_MAGMA BEAST EDDIE_SOUL_STOREITEM_DESC,50000302,Magma Beast Eddie Soul,5,Void,666,1,Magma Beast Eddie Soul,sl_icon_assassin_soul,1,22,True,True,3
+HELLISHSOUL_STOREITEM_1_NAME,HELLISHSOUL_STOREITEM_1_DESC,50000303,Hellish Soul,3,None,666,1,Hellish Soul,sl_icon_rare_soul_event,1,8,True,True,3
+SACREDSOUL_STOREITEM_1_NAME,SACREDSOUL_STOREITEM_1_DESC,50000304,Sacred Soul,3,None,666,1,Sacred Soul,sl_icon_gun_soul,1,3,True,True,3
+STEELSOUL_STOREITEM_1_NAME,STEELSOUL_STOREITEM_1_DESC,50000305,Steel Soul,3,None,666,1,Steel Soul,sl_icon_metal_gold_soul,1,21,True,True,3
+BURNINGSOUL_STOREITEM_1_NAME,BURNINGSOUL_STOREITEM_1_DESC,50000306,Burning Soul,3,None,666,1,Burning Soul,sl_icon_rare_soul_warrior,1,2,True,True,3
+QUANTUMSOUL_STOREITEM_1_NAME,QUANTUMSOUL_STOREITEM_1_DESC,50000307,Quantum Soul,3,None,666,1,Quantum Soul,sl_icon_dark_soul,1,23,True,True,3
+KILLER_BEAST_SOUL_HR_STOREITEM_1_NAME,KILLER_BEAST_SOUL_HR_STOREITEM_1_DESC,50000308,Killer Beast Soul HR,3,Present,666,1,Killer Beast Soul HR,sl_icon_rare_soul_eventB,1,24,True,True,0
+RAVEN_WITCH_SOUL_HR_STOREITEM_1_NAME,RAVEN_WITCH_SOUL_HR_STOREITEM_1_DESC,50000309,Raven Witch Soul HR,3,Void,666,1,Raven Witch Soul HR,sl_icon_rare_soul_eventE,1,27,True,True,0
+HIEROPHANT_(GUNNER)_SOUL_HR_STOREITEM_1_NAME,HIEROPHANT_(GUNNER)_SOUL_HR_STOREITEM_1_DESC,50000310,Hierophant (Gunner) Soul HR,3,Space,666,1,Hierophant (Gunner) Soul HR,sl_icon_rare_soul_eventD,1,26,True,True,0
+GUNNER_WRATHCHILD_SOUL_STOREITEM_NAME,GUNNER_WRATHCHILD_SOUL_STOREITEM_DESC,50000311,Wrathchild Soul,5,Space,666,1,Wrathchild Soul,sl_icon_gun_soul,1,3,True,True,3
+INFERNALKEYSOUL_STOREITEM_1_NAME,INFERNALKEYSOUL_STOREITEM_1_DESC,50000312,Infernal Key Soul,5,Present,666,1,Infernal Key Soul,KeyDungeonK_ElementMagma,5,12,False,False,12
+PROCYON_COSMIC_WOLF_GUNNER_SOUL_STOREITEM_NAME,PROCYON_COSMIC_WOLF_GUNNER_SOUL_STOREITEM_DESC,50000313,Procyon Cosmic Wolf Soul,4,Space,666,1,Procyon Cosmic Wolf Soul,sl_icon_gun_soul,1,3,True,True,3
+WARRIOR_HOLY_SMOKES_EDDIES_SOUL_STOREITEM_NAME,WARRIOR_HOLY_SMOKES_EDDIES_SOUL_STOREITEM_DESC,50000314,Holy Smokes Eddie Soul,3,Present,666,1,Holy Smokes Eddie Soul,sl_icon_rare_soul_warrior,1,2,True,True,3
+FLIGHT_OF_ICARUS_EDDIE_GUNNER_SOUL_STOREITEM_NAME,FLIGHT_OF_ICARUS_EDDIE_GUNNER_SOUL_STOREITEM_DESC,50000315,Flight of Icarus Eddie Soul,5,Space,666,1,Flight of Icarus Eddie Soul,sl_icon_gun_soul,1,3,True,True,3
+MINOTAUR_WARRIOR_GUNNER_SOUL_STOREITEM_NAME,MINOTAUR_WARRIOR_GUNNER_SOUL_STOREITEM_DESC,50000316,W/G Minotaur Soul,5,None,666,1,W/G Minotaur Soul,sl_icon_metal_mythic_bronze_soul,3,19,True,True,3
+MINOTAUR_MAGUS_SENTINEL_ASSASSIN_SOUL_STOREITEM_NAME,MINOTAUR_MAGUS_SENTINEL_ASSASSIN_SOUL_STOREITEM_DESC,50000317,M/S/A Minotaur Soul,4,None,666,1,M/S/A Minotaur Soul,sl_icon_4star_soul_sacrifice,4,16,True,True,3
+PUZZLINGSOUL_STOREITEM_1_NAME,PUZZLINGSOUL_STOREITEM_1_DESC,50000318,Puzzling Soul,3,None,666,1,Puzzling Soul,sl_icon_rare_soul_eventD,1,26,True,True,3
+VIRALKEYSOUL_STOREITEM_1_NAME,VIRALKEYSOUL_STOREITEM_1_DESC,50000319,Viral Key Soul,3,Present,666,1,Viral Key Soul,KeyDungeonK_Digital_Red,5,2,False,False,12
+TROOPERKEYSOUL_STOREITEM_1_NAME,TROOPERKEYSOUL_STOREITEM_1_DESC,50000320,Trooper Key Soul,3,Present,666,1,Trooper Key Soul,KeyDungeonK_TrooperUK,5,8,False,False,12
+WARRIOR_AWAKENING_SOUL_STOREITEM_NAME,WARRIOR_AWAKENING_SOUL_STOREITEM_DESC,50000321,Awakening Soul,3,None,666,1,Awakening Soul,sl_icon_sacrifice_soul,1,16,True,True,3
+LORD_OF_LIGHT_KEY_SOUL_STOREITEM_1_NAME,LORD_OF_LIGHT_KEY_SOUL_STOREITEM_1_DESC,50000322,Lord of Light Key Soul,4,Present,666,1,Lord of Light Key Soul,KeyDungeonK_LoL_Red,5,18,False,False,12
+FLIGHT_OF_ICARUS_EDDIE_SOUL_HR_STOREITEM_1_NAME,FLIGHT_OF_ICARUS_EDDIE_SOUL_HR_STOREITEM_1_DESC,50000323,Flight of Icarus Eddie Soul HR,3,Space,666,1,Flight of Icarus Eddie Soul HR,sl_icon_rare_soul_eventD,1,26,True,True,0
+WARRIOR_MINOTAUR_SOUL_HR_STOREITEM_1_NAME,WARRIOR_MINOTAUR_SOUL_HR_STOREITEM_1_DESC,50000324,Warrior Minotaur Soul HR,3,Present,666,1,Warrior Minotaur Soul HR,sl_icon_rare_soul_eventB,1,24,True,True,0
+FALLEN_ANGEL_SOUL_NAME,FALLEN_ANGEL_SOUL_DESC,50000325,Fallen Angel Soul,3,None,666,1,Fallen Angel Soul,sl_icon_4star_void_soul,4,18,True,True,3
+ENLIGHTENEDSOUL_STOREITEM_1_NAME,ENLIGHTENEDSOUL_STOREITEM_1_DESC,50000326,Enlightened Soul,3,None,666,1,Enlightened Soul,sl_icon_rare_soul_eventC,1,25,True,True,3
+LORDOFLIGHTSOUL_STOREITEM_1_NAME,LORDOFLIGHTSOUL_STOREITEM_1_DESC,50000327,Lord Of Light Soul,5,None,666,1,Lord Of Light Soul,sl_icon_aqua_mythic_soul,3,31,True,True,3
+REAPER_BOSS_ASSASSIN_SOUL_STOREITEM_NAME,REAPER_BOSS_ASSASSIN_SOUL_STOREITEM_DESC,50000328,Assassin Reaper Boss Soul,4,Void,666,1,Assassin Reaper Boss Soul,sl_icon_assassin_soul,1,22,True,True,3
+WHERE_EAGLES_DARE_ASSASSIN_SOUL_STOREITEM_NAME,WHERE_EAGLES_DARE_ASSASSIN_SOUL_STOREITEM_DESC,50000329,Eagles Dare Eddie Soul,3,Void,666,1,Eagles Dare Eddie Soul,sl_icon_assassin_soul,1,22,True,True,3
+AIRSTRIP_KEY_SOUL_STOREITEM_1_NAME,AIRSTRIP_KEY_SOUL_STOREITEM_1_DESC,50000330,Airstrip Key Soul,3,Void,666,1,Airstrip Key Soul,KeyDungeonK_Pilot,5,19,False,False,12
+MAYAN_KEY_SOUL_STOREITEM_1_NAME,MAYAN_KEY_SOUL_STOREITEM_1_DESC,50000331,Necropolis Key Soul,5,Past,666,1,Necropolis Key Soul,KeyDungeonK_CrystalPast,5,1,False,False,12
+MASTER_KEY_KEY_SOUL_STOREITEM_1_NAME,MASTER_KEY_KEY_SOUL_STOREITEM_1_DESC,50000332,Master Key Soul,5,None,666,1,Master Key Soul,KeyDungeonK_MatBronze,6,20,False,False,12
+NIGHTMOONSOUL_STOREITEM_1_NAME,NIGHTMOONSOUL_STOREITEM_1_DESC,50000333,Nightmoon Soul,3,None,666,1,Nightmoon Soul,sl_icon_rare_soul_event,1,8,True,True,3
+MORNINGSTARSOUL_STOREITEM_1_NAME,MORNINGSTARSOUL_STOREITEM_1_DESC,50000334,Morningstar Soul,3,None,666,1,Morningstar Soul,sl_icon_rare_soul_eventB,1,24,True,True,3
+SHARDBORNE_MAGUS_GUNNER_SOUL_STOREITEM_NAME,SHARDBORNE_MAGUS_GUNNER_SOUL_STOREITEM_DESC,50000335,Magus Shardborne Soul,4,Future,666,1,Magus Shardborne Soul,sl_icon_4star_soul_magus,4,0,True,True,3
+SHARDBORNE_WARRIOR_SENTINEL_GUNNER_ASSASSIN_SOUL_STOREITEM_NAME,SHARDBORNE_WARRIOR_SENTINEL_GUNNER_ASSASSIN_SOUL_STOREITEM_DESC,50000336,W/S/G/A Shardborne Soul,4,None,666,1,W/S/G/A Shardborne Soul,sl_icon_4star_weird_soul,4,15,True,True,3
+ONYX_SON_SENTINEL_SOUL_STOREITEM_NAME,ONYX_SON_SENTINEL_SOUL_STOREITEM_DESC,50000337,Sentinel Onyx Son Soul,4,Past,666,1,Sentinel Onyx Son Soul,sl_icon_4star_soul_sentinel,4,1,True,True,3
+ONYX_SON_WARRIOR_MAGUS_GUNNER_ASSASSIN_SOUL_STOREITEM_NAME,ONYX_SON_WARRIOR_MAGUS_GUNNER_ASSASSIN_SOUL_STOREITEM_DESC,50000338,W/M/G/A Onyx Son Soul,4,None,666,1,W/M/G/A Onyx Son Soul,sl_icon_aqua_4star_soul,4,31,True,True,3
+DARK_LILITH_ASSASSIN_SOUL_STOREITEM_NAME,DARK_LILITH_ASSASSIN_SOUL_STOREITEM_DESC,50000339,Vengeful Soul,5,Void,666,1,Vengeful Soul,sl_icon_mythic_assassin_soul,3,22,True,True,3
+LUCIFER_WARRIOR_SOUL_STOREITEM_NAME,LUCIFER_WARRIOR_SOUL_STOREITEM_DESC,50000340,Dark Lord Soul,5,Present,666,1,Dark Lord Soul,sl_icon_mythic_warrior_soul,3,2,True,True,3
+STRIKERSOUL_STOREITEM_1_NAME,STRIKERSOUL_STOREITEM_1_DESC,50000341,Striker Soul,3,None,666,1,Striker Soul,sl_icon_rare_soul_eventD,1,26,True,True,3
+KEEPERSOUL_NAME,KEEPERSOUL_DESC,50000342,Keeper Soul,4,None,666,1,Keeper Soul,sl_icon_rare_soul_eventE,1,27,True,True,3
+GUNNER_MINOTAUR_SOUL_HR_STOREITEM_1_NAME,GUNNER_MINOTAUR_SOUL_HR_STOREITEM_1_DESC,50000343,Gunner Minotaur Soul HR,3,Space,666,1,Gunner Minotaur Soul HR,sl_icon_rare_soul_eventD,1,26,True,True,0
+STARTERCHARACTERSOUL_NAME,STARTERCHARACTERSOUL_DESC,50000344,Starter Character Soul,3,None,666,1,Starter Character Soul,sl_icon_rare_soul,1,5,True,True,3
+REDEMPTION_SOUL_STOREITEM_NAME,REDEMPTION_SOUL_STOREITEM_DESC,50000345,Redemption Soul,4,None,666,1,Redemption Soul,sl_icon_4star_soul_dark,4,23,True,True,2
+ABSOLUTION_SOUL_STOREITEM_NAME,ABSOLUTION_SOUL_STOREITEM_DESC,50000346,Absolution Soul,4,None,666,1,Absolution Soul,sl_icon_4star_soul_dark,4,23,True,True,2
+DARK_LILITH_SOUL_STOREITEM_NAME,DARK_LILITH_SOUL_STOREITEM_DESC,50000347,Dark Lilith Soul,5,Void,666,1,Dark Lilith Soul,sl_icon_mythic_eternal_soul,3,11,True,True,2
+LUCIFER_SOUL_STOREITEM_NAME,LUCIFER_SOUL_STOREITEM_DESC,50000348,Lucifer Soul,5,Present,666,1,Lucifer Soul,sl_icon_mythic_eternal_soul,3,18,True,True,2
+RAVEN_ALTAR_KEY_SOUL_NAME,RAVEN_ALTAR_KEY_SOUL_DESC,50000349,Ravens Altar Key Soul,4,Void,666,1,Ravens Altar Key Soul,KeyDungeonK_Wicker,5,31,False,False,12
+WEREWOLF_WARRIOR_SOUL_STOREITEM_NAME,WEREWOLF_WARRIOR_SOUL_STOREITEM_DESC,50000350,Warrior Werewolf Soul,4,Present,666,1,Warrior Werewolf Soul,sl_icon_rare_soul_warrior,1,2,True,True,3
+DRACULA_THE_COUNT_SOUL_HR_STOREITEM_1_NAME,DRACULA_THE_COUNT_SOUL_HR_STOREITEM_1_DESC,50000351,Dracula The Count Soul HR,3,Present,666,1,Dracula The Count Soul HR,sl_icon_rare_soul_eventB,1,24,True,True,0
+DAEDALUS_SOUL_HR_STOREITEM_1_NAME,DAEDALUS_SOUL_HR_STOREITEM_1_DESC,50000352,Daedalus Soul HR,3,Present,666,1,Daedalus Soul HR,sl_icon_rare_soul_eventB,1,24,True,True,0
+MAGUS_HIEROPHANT_SOUL_HR_STOREITEM_1_NAME,MAGUS_HIEROPHANT_SOUL_HR_STOREITEM_1_DESC,50000353,Magus Hierophant Soul HR,3,Future,666,1,Magus Hierophant Soul HR,sl_icon_rare_soul_event,1,8,True,True,0
+GUNNER_WEREWOLF_SOUL_HR_STOREITEM_1_NAME,GUNNER_WEREWOLF_SOUL_HR_STOREITEM_1_DESC,50000354,Gunner Werewolf Soul HR,3,Space,666,1,Gunner Werewolf Soul HR,sl_icon_rare_soul_eventD,1,26,True,True,0
+BARONESS_REDAN_SOUL_HR_STOREITEM_1_NAME,BARONESS_REDAN_SOUL_HR_STOREITEM_1_DESC,50000355,Baroness Redan Soul HR,3,Space,666,1,Baroness Redan Soul HR,sl_icon_rare_soul_eventD,1,26,True,True,0
+ASSASSIN_WEREWOLF_SOUL_HR_STOREITEM_1_NAME,ASSASSIN_WEREWOLF_SOUL_HR_STOREITEM_1_DESC,50000356,Assassin Werewolf Soul HR,3,Void,666,1,Assassin Werewolf Soul HR,sl_icon_rare_soul_eventE,1,27,True,True,0
+THE_COUNT_SOUL_HR_STOREITEM_1_NAME,THE_COUNT_SOUL_HR_STOREITEM_1_DESC,50000357,The Count Soul HR,3,Void,666,1,The Count Soul HR,sl_icon_rare_soul_eventE,1,27,True,True,0
+MUSASHI_SOUL_HR_STOREITEM_1_NAME,MUSASHI_SOUL_HR_STOREITEM_1_DESC,50000358,Musashi Soul HR,3,Void,666,1,Musashi Soul HR,sl_icon_rare_soul_eventE,1,27,True,True,0
+JACK_O_LANTERN_SOUL_NAME,JACK_O_LANTERN_SOUL_DESC,50000359,Jack O Lantern Soul,3,None,666,1,Jack O Lantern Soul,sl_icon_rare_soul_eventD,1,26,True,True,3
+HEROIC_HALLOWEEN_SOUL_NAME,HEROIC_HALLOWEEN_SOUL_DESC,50000360,Heroic Halloween Soul,5,None,666,1,Heroic Halloween Soul,sl_icon_mythic_hallow_soul,3,12,True,True,3
+MOONCHILD_SOUL_NAME,MOONCHILD_SOUL_DESC,50000361,Moonchild Soul,5,Void,666,1,Moonchild Soul,sl_icon_assassin_soul,1,22,True,True,3
+LABYRINTH_KEY_SOUL_NAME,LABYRINTH_KEY_SOUL_DESC,50000362,Labyrinth Key Soul,5,Space,666,1,Labyrinth Key Soul,KeyDungeonK_Mino,6,9,False,False,12
+FALLEN_ICARUS_SOUL_NAME,FALLEN_ICARUS_SOUL_DESC,50000363,Fallen Icarus Eddie Soul,5,Space,666,1,Fallen Icarus Eddie Soul,sl_icon_mythic_gunner_soul,3,3,True,True,3
+HALLOWEEN2019SOUL_STOREITEM_1_NAME,HALLOWEEN2019SOUL_STOREITEM_1_DESC,50000364,Halloween 2019 Soul,3,None,666,1,Halloween 2019 Soul,sl_icon_hallow_soul,1,12,True,True,3
+WEREWOLF_MAGUS_SENTINEL_SOUL_STOREITEM_NAME,WEREWOLF_MAGUS_SENTINEL_SOUL_STOREITEM_DESC,50000365,M/S Werewolf Soul,4,None,666,1,M/S Werewolf Soul,sl_icon_4star_weird_soul,4,15,True,True,3
+WEREWOLF_GUNNER_ASSASSIN_SOUL_STOREITEM_NAME,WEREWOLF_GUNNER_ASSASSIN_SOUL_STOREITEM_DESC,50000366,G/A Werewolf Soul,5,None,666,1,G/A Werewolf Soul,sl_icon_mythic_gunassassin_soul,3,4,True,True,3
+FEAR_OF_THE_DARK_EDDIE_SOUL_STOREITEM_NAME,FEAR_OF_THE_DARK_EDDIE_SOUL_STOREITEM_DESC,50000367,Fear Of The Dark Eddie Soul,4,None,666,1,Fear Of The Dark Eddie Soul,sl_icon_4star_soul_sentinel,4,1,True,True,3
+THE_COUNT_DRACULA_SOUL_STOREITEM_NAME,THE_COUNT_DRACULA_SOUL_STOREITEM_DESC,50000368,The Count Dracula Soul,5,Present,666,1,The Count Dracula Soul,sl_icon_mythic_warrior_soul,3,2,True,True,3
+VAN_HELSING_EDDIE_SOUL_STOREITEM_NAME,VAN_HELSING_EDDIE_SOUL_STOREITEM_DESC,50000369,Van Helsing Eddie Soul,5,Void,666,1,Van Helsing Eddie Soul,sl_icon_mythic_assassin_soul,3,22,True,True,3
+CLAN_SOUL_COMMON_SOUL_NAME,CLAN_SOUL_COMMON_SOUL_DESC,50000370,Guild Soul (Common),1,Space,500,1,Guild Soul (Common),sl_icon_common_soul_gold,0,21,True,True,4
+CLAN_SOUL_RARE_SOUL_NAME,CLAN_SOUL_RARE_SOUL_DESC,50000371,Guild Soul (Rare),3,Space,666,1,Guild Soul (Rare),sl_icon_metal_gold_soul,1,21,True,True,4
+CLAN_SOUL_EPIC_SOUL_NAME,CLAN_SOUL_EPIC_SOUL_DESC,50000372,Guild Soul (Epic),4,Space,666,1,Guild Soul (Epic),sl_icon_metal_4star_gold_soul,4,21,True,True,4
+CLAN_SOUL_LEGENDARY_SOUL_NAME,CLAN_SOUL_LEGENDARY_SOUL_DESC,50000373,Guild Soul (Legendary),4,Space,666,1,Guild Soul (Legendary),sl_icon_metal_legendary_gold_soul,2,21,True,True,4
+CLAN_SOUL_MYTHICAL_SOUL_NAME,CLAN_SOUL_MYTHICAL_SOUL_DESC,50000374,Guild Soul (Mythic),5,Space,666,1,Guild Soul (Mythic),sl_icon_metal_mythic_gold_soul,3,21,True,True,4
+COSMIC_NEWBORN_OF_LIGHT_SOUL_STOREITEM_NAME,COSMIC_NEWBORN_OF_LIGHT_SOUL_STOREITEM_DESC,50000375,Cosmic Newborn Of Light Soul,4,None,666,1,Cosmic Newborn Of Light Soul,sl_icon_4star_holy_soul,4,17,True,True,3
+COSMIC_GOLDEN_SON_SOUL_STOREITEM_NAME,COSMIC_GOLDEN_SON_SOUL_STOREITEM_DESC,50000376,Cosmic Golden Son Soul,4,None,666,1,Cosmic Golden Son Soul,sl_icon_metal_4star_silver_soul,4,20,True,True,3
+TALISMANGOLDREDSOUL_STOREITEM_1_NAME,TALISMANGOLDREDSOUL_STOREITEM_1_DESC,50000377,Talisman Gold Red Soul,3,None,666,1,Talisman Gold Red Soul,sl_icon_talismanY_soul,1,33,True,True,5
+TALISMANGOLDREDLEGENDARYSOUL_STOREITEM_1_NAME,TALISMANGOLDREDLEGENDARYSOUL_STOREITEM_1_DESC,50000378,Talisman Legendary Gold Red Soul,4,None,666,1,Talisman Legendary Gold Red Soul,sl_icon_legendary_talismanY_soul,2,33,True,True,5
+TALISMANGOLDREDMYTHICSOUL_STOREITEM_1_NAME,TALISMANGOLDREDMYTHICSOUL_STOREITEM_1_DESC,50000379,Talisman Mythical Gold Red Soul,5,None,666,1,Talisman Mythical Gold Red Soul,sl_icon_mythic_talismanY_soul,3,33,True,True,5
+TALISMANREDMYTHICSOUL_STOREITEM_1_NAME,TALISMANREDMYTHICSOUL_STOREITEM_1_DESC,50000380,Talisman Mythical Red Soul,5,None,666,1,Talisman Mythical Red Soul,sl_icon_mythic_talismanR_soul,3,32,True,True,5
+HIGHLANDER_CLANSMAN_EDDIE_SOUL_STOREITEM_NAME,HIGHLANDER_CLANSMAN_EDDIE_SOUL_STOREITEM_DESC,50000381,Highlander Clansman Eddie Soul,5,Present,666,1,Highlander Clansman Eddie Soul,sl_icon_mythic_warrior_soul,3,2,True,True,3
+GANGLAND_KEY_SOUL_NAME,GANGLAND_KEY_SOUL_DESC,50000382,Gangland Key Soul,3,Space,666,1,Gangland Key Soul,KeyDungeonK_01_Gangster,6,19,False,False,12
+TRIBUTE_SOUL_COMMON_SOUL_NAME,TRIBUTE_SOUL_COMMON_SOUL_DESC,50000383,Tribute Soul,4,None,666,1,Tribute Soul,sl_icon_metal_4star_silver_soul,4,20,True,True,3
+LOSTSOUL_STOREITEM_1_NAME,LOSTSOUL_STOREITEM_1_DESC,50000384,Lost Soul,4,None,666,1,Lost Soul,sl_icon_dark_soul,1,23,True,True,3
+INUGAMI_MAGUS_SOUL_STOREITEM_NAME,INUGAMI_MAGUS_SOUL_STOREITEM_DESC,50000385,Magus Inugami Soul,4,Future,666,1,Magus Inugami Soul,sl_icon_rare_soul_magus,1,0,True,True,3
+DEMONICSOUL_STOREITEM_1_NAME,DEMONICSOUL_STOREITEM_1_DESC,50000386,Demonic Soul,3,None,666,1,Demonic Soul,sl_icon_rare_soul_eventE,1,27,True,True,3
+INUGAMI_SENTINEL_GUNNER_SOUL_NAME,INUGAMI_SENTINEL_GUNNER_SOUL_DESC,50000387,S/G Inugami Soul,4,None,666,1,S/G Inugami Soul,sl_icon_rare_soul_eventC,1,25,True,True,3
+ONI_EDDIE_SOUL_NAME,ONI_EDDIE_SOUL_DESC,50000388,Oni Eddie Soul,5,Void,666,1,Oni Eddie Soul,sl_icon_mythic_assassin_soul,3,22,True,True,3
+SHINOBI_COSMIC_SOUL_NAME,SHINOBI_COSMIC_SOUL_DESC,50000389,Mitsuko Cosmic Shinobi Soul,5,Void,666,1,Mitsuko Cosmic Shinobi Soul,sl_icon_mythic_awaken_soul,3,16,True,True,3
+ICYTALISMANLEGENDARYSOUL_STOREITEM_1_NAME,ICYTALISMANLEGENDARYSOUL_STOREITEM_1_DESC,50000390,Icy Talisman Legendary Soul,4,None,666,1,Icy Talisman Legendary Soul,sl_icon_legendary_magus_soul,2,0,True,True,3
+ICYTALISMANMYTHICSOUL_STOREITEM_1_NAME,ICYTALISMANMYTHICSOUL_STOREITEM_1_DESC,50000391,Icy Talisman Mythical Soul,5,None,666,1,Icy Talisman Mythical Soul,sl_icon_mythic_magus_soul,3,0,True,True,3
+SAMURAI_EMPEROR_EDDIE_SOUL_HR_STOREITEM_1_NAME,SAMURAI_EMPEROR_EDDIE_SOUL_HR_STOREITEM_1_DESC,50000392,Samurai Emperor Eddie Soul HR,3,Present,666,1,Samurai Emperor Eddie Soul HR,sl_icon_rare_soul_eventB,1,24,True,True,0
+PHARAOH_RAMESSES_EDDIE_SOUL_HR_STOREITEM_1_NAME,PHARAOH_RAMESSES_EDDIE_SOUL_HR_STOREITEM_1_DESC,50000393,Pharaoh Ramesses Eddie Soul HR,3,Past,666,1,Pharaoh Ramesses Eddie Soul HR,sl_icon_rare_soul_eventC,1,25,True,True,0
+CORRUPT_FELDMARSCHALL_SOUL_HR_STOREITEM_1_NAME,CORRUPT_FELDMARSCHALL_SOUL_HR_STOREITEM_1_DESC,50000394,Corrupt Feldmarschall Soul HR,3,Future,666,1,Corrupt Feldmarschall Soul HR,sl_icon_rare_soul_event,1,8,True,True,0
+ACES_BOMBER_EDDIE_SOUL_HR_STOREITEM_1_NAME,ACES_BOMBER_EDDIE_SOUL_HR_STOREITEM_1_DESC,50000395,Aces Bomber Eddie Soul HR,3,Space,666,1,Aces Bomber Eddie Soul HR,sl_icon_rare_soul_eventD,1,26,True,True,0
+VAN_HELSING_EDDIE_SOUL_HR_STOREITEM_1_NAME,VAN_HELSING_EDDIE_SOUL_HR_STOREITEM_1_DESC,50000396,Van Helsing Eddie Soul HR,3,Void,666,1,Van Helsing Eddie Soul HR,sl_icon_rare_soul_eventE,1,27,True,True,0
+ONI_EDDIE_SOUL_HR_STOREITEM_1_NAME,ONI_EDDIE_SOUL_HR_STOREITEM_1_DESC,50000397,Oni Eddie Soul HR,3,Void,666,1,Oni Eddie Soul HR,sl_icon_rare_soul_eventE,1,27,True,True,0
+FROZEN_WASTELAND_KEY_SOUL_NAME,FROZEN_WASTELAND_KEY_SOUL_DESC,50000398,Frozen Wasteland Key Soul,2,Future,666,1,Frozen Wasteland Key Soul,KeyDungeonK_ElementIce,6,29,False,False,12
+DAEDALUS_SOUL_FC_STOREITEM_NAME,DAEDALUS_SOUL_FC_STOREITEM_DESC,50000399,Daedalus Soul FC,5,Present,666,1,Daedalus Soul FC,sl_icon_rare_soul_warrior,1,2,True,True,1
+HIEROPHANT_MAGUS_SOUL_FC_STOREITEM_NAME,HIEROPHANT_MAGUS_SOUL_FC_STOREITEM_DESC,50000400,Magus Hierophant Soul FC,5,Future,666,1,Magus Hierophant Soul FC,sl_icon_rare_soul_magus,1,0,True,True,1
+THE_COUNT_SOUL_FC_STOREITEM_NAME,THE_COUNT_SOUL_FC_STOREITEM_DESC,50000401,The Count Soul FC,5,Void,666,1,The Count Soul FC,sl_icon_assassin_soul,1,22,True,True,1
+MUSHASHI_SOUL_FC_STOREITEM_NAME,MUSHASHI_SOUL_FC_STOREITEM_DESC,50000402,Musashi Soul FC,5,Void,666,1,Musashi Soul FC,sl_icon_assassin_soul,1,22,True,True,1
+NOTB_SOUL_FC_STOREITEM_NAME,NOTB_SOUL_FC_STOREITEM_DESC,50000403,Number Of The Beast Soul FC,5,Present,666,1,Number Of The Beast Soul FC,sl_icon_rare_soul_warrior,1,2,True,True,1
+BARONESS_REDAN_SOUL_FC_STOREITEM_NAME,BARONESS_REDAN_SOUL_FC_STOREITEM_DESC,50000404,Baroness Redan Soul FC,5,Space,666,1,Baroness Redan Soul FC,sl_icon_gun_soul,1,3,True,True,1
+VAN_HELSING_EDDIE_SOUL_FC_STOREITEM_NAME,VAN_HELSING_EDDIE_SOUL_FC_STOREITEM_DESC,50000405,Van Helsing Eddie Soul FC,5,Void,666,1,Van Helsing Eddie Soul FC,sl_icon_assassin_soul,1,22,True,True,1
+ONI_EDDIE_SOUL_FC_STOREITEM_NAME,ONI_EDDIE_SOUL_FC_STOREITEM_DESC,50000406,Oni Eddie Soul FC,5,Void,666,1,Oni Eddie Soul FC,sl_icon_assassin_soul,1,22,True,True,1
+SAMURAI_EMPEROR_EDDIE_SOUL_FC_STOREITEM_NAME,SAMURAI_EMPEROR_EDDIE_SOUL_FC_STOREITEM_DESC,50000407,Samurai Emperor Eddie Soul FC,5,Present,666,1,Samurai Emperor Eddie Soul FC,sl_icon_rare_soul_warrior,1,2,True,True,1
+PHARAOH_RAMESSES_EDDIE_SOUL_FC_STOREITEM_NAME,PHARAOH_RAMESSES_EDDIE_SOUL_FC_STOREITEM_DESC,50000408,Pharaoh Ramesses Eddie Soul FC,5,Past,666,1,Pharaoh Ramessess Eddie Soul FC,sl_icon_rare_soul_sentinel,1,1,True,True,1
+CORRUPT_FELDMARSCHALL_SOUL_FC_STOREITEM_NAME,CORRUPT_FELDMARSCHALL_SOUL_FC_STOREITEM_DESC,50000409,Corrupt Feldmarschall Soul FC,5,Future,666,1,Corrupt Feldmarschall Soul FC,sl_icon_rare_soul_magus,1,0,True,True,1
+ACES_BOMBER_EDDIE_SOUL_FC_STOREITEM_NAME,ACES_BOMBER_EDDIE_SOUL_FC_STOREITEM_DESC,50000410,Aces Bomber Eddie Soul FC,5,Space,666,1,Aces Bomber Eddie Soul FC,sl_icon_gun_soul,1,3,True,True,1
+ODIN_KEY_SOUL_STOREITEM_1_NAME,ODIN_KEY_SOUL_STOREITEM_1_DESC,50000411,Odin Key Soul,3,Space,666,1,Odin Key Soul,KeyDungeonK_CrystalFuture,6,19,False,False,12
+ETERNAL_KEY_SOUL_STOREITEM_1_NAME,ETERNAL_KEY_SOUL_STOREITEM_1_DESC,50000412,Eternal Key Soul,5,Space,666,1,Eternal Key Soul,KeyDungeonK_CrystalEternity,6,11,False,False,12
+ETERNAL_KEY_SOUL_NAME,ETERNAL_KEY_SOUL_DESC,50000413,Gauntlet Key Soul,3,Space,666,1,Gauntlet Key Soul,KeyDungeonK_Digital_Blue,6,0,False,False,12
+SNOWFLAKESOUL_STOREITEM_1_NAME,SNOWFLAKESOUL_STOREITEM_1_DESC,50000414,Snowflake Soul,3,Future,666,1,Snowflake Soul,sl_icon_snow_soul,1,29,True,True,3
+BLIZZARDSOUL_STOREITEM_1_NAME,BLIZZARDSOUL_STOREITEM_1_DESC,50000415,Blizzard Soul,3,Future,666,1,Blizzard Soul,sl_icon_legendary_magus_soul,2,0,True,True,3
+TALISMAN_SET_SOUL_LC_NAME,TALISMAN_SET_SOUL_LC_DESC,50000416,Talisman Set Soul LC,3,None,100,1,Talisman Set Soul LC,sl_icon_rare_soul_event,1,8,True,True,0
+IRONITE_SOUL_LC_NAME,IRONITE_SOUL_LC_DESC,50000417,Ironite Soul LC,3,None,100,1,Ironite Soul LC,sl_icon_rare_soul_eventB,1,24,True,True,3
+SOUL_FRAGMENT_SOUL_LC_NAME,SOUL_FRAGMENT_SOUL_LC_DESC,50000418,Soul Fragment Soul LC,3,None,100,1,Soul Fragment Soul LC,sl_icon_rare_soul_eventC,1,25,True,True,3
+CURRENCY_RESOURCES_SOUL_LC_NAME,CURRENCY_RESOURCES_SOUL_LC_DESC,50000419,Currency Resources Soul LC,3,None,100,1,Currency Resources Soul LC,sl_icon_rare_soul_eventD,1,26,True,True,0
+CHARACTER_RESOURCES_SOUL_LC_NAME,CHARACTER_RESOURCES_SOUL_LC_DESC,50000420,Character Resources Soul LC,3,None,100,1,Character Resources Soul LC,sl_icon_rare_soul_eventE,1,27,True,True,0
+TALISMAN_RESOURCES_SOUL_LC_NAME,TALISMAN_RESOURCES_SOUL_LC_DESC,50000421,Talisman Resources Soul LC,3,None,100,1,Talisman Resources Soul LC,sl_icon_rare_soul_event,1,8,True,True,0
+TINY_TIM_SENTINEL_SOUL_STOREITEM_NAME,TINY_TIM_SENTINEL_SOUL_STOREITEM_DESC,50000422,Sentinel Tiny Tim Soul,4,Past,666,1,Sentinel Tiny Tim Soul,sl_icon_rare_soul_sentinel,1,1,True,True,3
+HOLIDAY_SOUL_NAME,HOLIDAY_SOUL_DESC,50000423,Holiday Soul,5,None,666,1,Holiday Soul,sl_icon_mythic_snow_soul,3,29,True,True,3
+CHRISTMAS_2019_SOUL_STOREITEM_1_NAME,CHRISTMAS_2019_SOUL_STOREITEM_1_DESC,50000424,Christmas 2019 Soul,3,None,666,1,Christmas 2019 Soul,sl_icon_xmas_soul,1,14,True,True,3
+CHRISTMAS_2019_LEGENDARY_SOUL_STOREITEM_1_NAME,CHRISTMAS_2019_LEGENDARY_SOUL_STOREITEM_1_DESC,50000425,Christmas 2019 Legendary Soul,4,None,666,1,Christmas 2019 Legendary Soul,sl_icon_legendary_xmas_soul,2,14,True,True,0
+CHRISTMAS_2019_MYTHICAL_SOUL_STOREITEM_1_NAME,CHRISTMAS_2019_MYTHICAL_SOUL_STOREITEM_1_DESC,50000426,Christmas 2019 Mythical Soul,5,None,666,1,Christmas 2019 Mythical Soul,sl_icon_mythic_xmas_soul,3,14,True,True,0
+CHRISTMAS_GHOST_MAGUS_ASSASSIN_SOUL_STOREITEM_NAME,CHRISTMAS_GHOST_MAGUS_ASSASSIN_SOUL_STOREITEM_DESC,50000427,M/A Christmas Ghost Soul,4,None,666,1,M/A Christmas Ghost Soul,sl_icon_4star_soul_sacrifice,4,16,True,True,3
+CHRISTMAS_GHOST_SENTINEL_GUNNER_SOUL_STOREITEM_NAME,CHRISTMAS_GHOST_SENTINEL_GUNNER_SOUL_STOREITEM_DESC,50000428,S/G Christmas Ghost Soul,5,None,666,1,S/G Christmas Ghost Soul,sl_icon_aqua_mythic_soul,3,31,True,True,3
+KRAMPUS_GUNNER_ASSASSIN_SOUL_STOREITEM_NAME,KRAMPUS_GUNNER_ASSASSIN_SOUL_STOREITEM_DESC,50000429,G/A Krampus,5,None,666,1,G/A Krampus,sl_icon_mythic_gunassassin_soul,3,4,True,True,3
+SCROOGE_EDDIE_SOUL_STOREITEM_NAME,SCROOGE_EDDIE_SOUL_STOREITEM_DESC,50000430,Scrooge Eddie Soul,5,Future,666,1,Scrooge Eddie Soul,sl_icon_mythic_magus_soul,3,0,True,True,3
+SNOWMAN_MAGUS_SOUL_STOREITEM_NAME,SNOWMAN_MAGUS_SOUL_STOREITEM_DESC,50000431,Magus Snowman Soul,4,None,666,1,Magus Snowman Soul,sl_icon_4star_soul_magus,4,0,True,True,3
+COSMIC_SNOW_SOUL_NAME,COSMIC_SNOW_SOUL_DESC,50000432,Cosmic Snow Soul,4,None,666,1,Cosmic Snow Soul,sl_icon_metal_legendary_silver_soul,2,20,True,True,3
+THOR_EDDIE_SOUL_STOREITEM_NAME,THOR_EDDIE_SOUL_STOREITEM_DESC,50000433,Thor Eddie Soul,5,Present,666,1,Thor Eddie Soul,sl_icon_rare_soul_warrior,1,2,True,True,1
+VALHALLA_MAIDEN_GUNNER_SOUL_STOREITEM_NAME,VALHALLA_MAIDEN_GUNNER_SOUL_STOREITEM_DESC,50000434,Gunner Valhalla Maiden Soul,5,Space,666,1,Gunner Valhalla Maiden,sl_icon_gun_soul,1,3,True,True,1
+TALISMANREDSOUL_STOREITEM_1_NAME,TALISMANREDSOUL_STOREITEM_1_DESC,50000435,Talisman Red Soul,3,None,666,1,Talisman Red Soul,sl_icon_talismanR_soul,1,32,True,True,5
+TALISMANREDLEGENDARYSOUL_STOREITEM_1_NAME,TALISMANREDLEGENDARYSOUL_STOREITEM_1_DESC,50000436,Talisman Legendary Red Soul,4,None,666,1,Talisman Legendary Red Soul,sl_icon_legendary_talismanR_soul,2,32,True,True,5
+TALISMANGOLDREDEPICSOUL_STOREITEM_1_NAME,TALISMANGOLDREDEPICSOUL_STOREITEM_1_DESC,50000437,Talisman Epic Gold Red Soul,4,None,666,1,Talisman Epic Gold Red Soul,sl_icon_4star_talismanY_soul,4,33,True,True,5
+TALISMANREDEPICSOUL_STOREITEM_1_NAME,TALISMANREDEPICSOUL_STOREITEM_1_DESC,50000438,Talisman Epic Red Soul,4,None,666,1,Talisman Epic Red Soul,sl_icon_4star_talismanR_soul,4,32,True,True,5
+POWERSLAVE_KEY_SOUL_NAME,POWERSLAVE_KEY_SOUL_DESC,50000439,Powerslave Key Soul,5,Space,666,1,Powerslave Key Soul,KeyDungeonK_ClassSteel_Sentinel,6,1,False,False,12
+SEANCESOUL_STOREITEM_1_NAME,SEANCESOUL_STOREITEM_1_DESC,50000440,Seance Soul,3,None,666,1,Seance Soul,sl_icon_rare_soul_event,1,8,True,True,3
+MYSTIC_FLAME_EDDIE_SOUL_NAME,MYSTIC_FLAME_EDDIE_SOUL_DESC,50000441,Mystic Flame Eddie Soul,5,Future,666,1,Mystic Flame Eddie Soul,sl_icon_mythic_magus_soul,3,0,True,True,3
+MADAM_FORTUNE_SOUL_NAME,MADAM_FORTUNE_SOUL_DESC,50000442,Madam Fortune Soul,5,Present,666,1,Madam Fortune Soul,sl_icon_mythic_warrior_soul,3,2,True,True,3
+PLAGUE_DOCTOR_HARPY_SOUL_NAME,PLAGUE_DOCTOR_HARPY_SOUL_DESC,50000443,Plague Doctor Harpy Soul,4,Space,666,1,Plague Doctor Harpy Soul,sl_icon_4star_soul_gunner,4,3,True,True,3
+EVOLUTIONTALISMANEPICSOUL_NAME,EVOLUTIONTALISMANEPICSOUL_DESC,50000444,Evolution Talisman Epic Soul,4,None,666,1,Evolution Talisman Epic Soul,sl_icon_aqua_4star_soul,4,31,True,True,3
+EVOLUTIONTALISMANMYTHICSOUL_NAME,EVOLUTIONTALISMANMYTHICSOUL_DESC,50000445,Evolution Talisman Mythic Soul,5,None,666,1,Evolution Talisman Mythic Soul,sl_icon_aqua_mythic_soul,3,31,True,True,3
+FORBIDDEN_SOUL_NAME,FORBIDDEN_SOUL_DESC,50000446,Forbidden Soul,3,None,666,1,Forbidden Soul,sl_icon_dark_soul,1,23,True,True,3
+WOMEN_IN_UNIFORM_GUNNER_SOUL_STOREITEM_NAME,WOMEN_IN_UNIFORM_GUNNER_SOUL_STOREITEM_DESC,50000447,Gunner Women In Uniform Soul,4,Space,666,1,Gunner Women In Uniform Soul,sl_icon_gun_soul,1,3,True,True,3
+ROCKONSOUL_STOREITEM_1_NAME,ROCKONSOUL_STOREITEM_1_DESC,50000448,Rock On Soul,3,None,666,1,Rock On Soul,sl_icon_rare_soul_eventI,1,37,True,True,3
+SCREAM_FOR_ME_EDDIE_EDDIE_SOUL_NAME,SCREAM_FOR_ME_EDDIE_EDDIE_SOUL_DESC,50000449,Scream For Me Eddie Soul,5,Past,666,1,Scream For Me Eddie Soul,sl_icon_mythic_sentinel_soul,3,1,True,True,3
+WOMEN_IN_UNIFORM_MAGUS_SOUL_NAME,WOMEN_IN_UNIFORM_MAGUS_SOUL_DESC,50000450,Magus Women In Uniform Soul,5,Future,666,1,Magus Women In Uniform Soul,sl_icon_mythic_magus_soul,3,0,True,True,3
+BANSHEE_MAGUS_SENTINEL_SOUL_STOREITEM_NAME,BANSHEE_MAGUS_SENTINEL_SOUL_STOREITEM_DESC,50000451,M/S Banshee Soul,4,None,666,1,M/S Banshee Soul,sl_icon_rare_soul_eventG,3,35,True,True,3
+SENTINEL_PHARAOH_RAMESSES_EDDIE_SOUL_STOREITEM_NAME,SENTINEL_PHARAOH_RAMESSES_EDDIE_SOUL_STOREITEM_DESC,50000452,Pharaoh Ramesses Eddie Soul B,5,Past,666,1,Pharaoh Ramesses Eddie Soul,sl_icon_mythic_sentinel_soul,3,1,True,True,3
+DUNGEON_SOUL_NAME,DUNGEON_SOUL_DESC,50000453,Dungeon Soul,3,None,666,1,Dungeon Soul,sl_icon_metal_silver_soul,1,20,True,True,3
+POWERSLAVE_SOUL_NAME,POWERSLAVE_SOUL_DESC,50000454,Powerslave Soul,3,None,666,1,Powerslave Soul,sl_icon_rare_soul_sentinel,1,1,True,True,3
+TORRENTIAL_SOUL_NAME,TORRENTIAL_SOUL_DESC,50000455,Torrential Soul,3,None,666,1,Torrential Soul,sl_icon_rare_soul_eventF,1,34,True,True,3
+CATASTROPHIC_SOUL_NAME,CATASTROPHIC_SOUL_DESC,50000456,Catastrophic Soul,3,None,666,1,Catastrophic Soul,sl_icon_dark_soul,1,23,True,True,3
+EXPLOSIVE_SOUL_NAME,EXPLOSIVE_SOUL_DESC,50000457,Explosive Soul,3,None,666,1,Explosive Soul,sl_icon_gun_soul,1,3,True,True,3
+CURSED_PHARAOH_DOG_ASSASSIN_SOUL_STOREITEM_NAME,CURSED_PHARAOH_DOG_ASSASSIN_SOUL_STOREITEM_DESC,50000458,Assassin Cursed Pharaoh Dog Soul,4,Void,666,1,Assassin Cursed Pharaoh Dog Soul,sl_icon_assassin_soul,1,22,True,True,3
+MERCENARY_SOUL_NAME,MERCENARY_SOUL_DESC,50000459,Mercenary Soul,5,Present,666,1,Mercenary Soul,sl_icon_rare_soul_warrior,1,2,True,True,3
+REBORN_SOUL_NAME,REBORN_SOUL_DESC,50000460,Reborn Soul,3,None,666,1,Reborn Soul,sl_icon_rare_soul_sentinel,1,1,True,True,3
+SAMURAI_EDDIE_SOUL_STOREITEM_NAME,SAMURAI_EDDIE_SOUL_STOREITEM_DESC,50000461,Samurai Eddie Soul TB,5,Present,666,1,Samurai Eddie Soul TB,sl_icon_rare_soul_warrior,1,2,True,True,1
+PHARAOH_DOG_KING_SOUL_STOREITEM_NAME,PHARAOH_DOG_KING_SOUL_STOREITEM_DESC,50000462,Pharaoh Dog King Soul TB,5,Future,666,1,Pharaoh Dog King Soul TB,sl_icon_rare_soul_magus,1,0,True,True,1
+ALLIANCE_GENERAL_SOUL_STOREITEM_NAME,ALLIANCE_GENERAL_SOUL_STOREITEM_DESC,50000463,Alliance General Soul TB,5,Past,666,1,Alliance General Soul TB,sl_icon_rare_soul_sentinel,1,1,True,True,1
+THE_PRISONER_SOUL_STOREITEM_NAME,THE_PRISONER_SOUL_STOREITEM_DESC,50000464,The Prisoner Soul TB,5,Space,666,1,The Prisoner Soul TB,sl_icon_gun_soul,1,3,True,True,1
+RAVEN_WITCH_SOUL_STOREITEM_NAME,RAVEN_WITCH_SOUL_STOREITEM_DESC,50000465,Raven Witch Soul TB,5,Void,666,1,Raven Witch Soul TB,sl_icon_assassin_soul,1,22,True,True,1
+SAMURAI_EMPEROR_EDDIE_SOUL_STOREITEM_NAME,SAMURAI_EMPEROR_EDDIE_SOUL_STOREITEM_DESC,50000466,Samurai Emperor Eddie Soul FD,5,Present,666,1,Samurai Emperor Eddie Soul,sl_icon_mythic_warrior_soul,3,2,True,True,1
+SAMURAI_SOUL_NAME,SAMURAI_SOUL_DESC,50000467,Samurai Soul,3,None,666,1,Samurai Soul,sl_icon_rare_soul_warrior,1,2,True,True,1
+SAMURAI_KEY_SOUL_NAME,SAMURAI_KEY_SOUL_DESC,50000468,Samurai Key Soul,5,Present,666,1,Samurai Key Soul,KeyDungeonK_Japan,6,2,False,False,12
+CLANGOLDMEDALSOUL_STOREITEM_1_NAME,CLANGOLDMEDALSOUL_STOREITEM_1_DESC,50000469,Clan Gold Medal Soul,3,None,666,1,Clan Gold Medal Soul,sl_icon_metal_4star_gold_soul,4,21,True,True,3
+CLANSILVERMEDALSOUL_STOREITEM_1_NAME,CLANSILVERMEDALSOUL_STOREITEM_1_DESC,50000470,Clan Silver Medal Soul,3,None,666,1,Clan Silver Medal Soul,sl_icon_metal_4star_silver_soul,4,20,True,True,3
+CLANBRONZEMEDALSOUL_STOREITEM_1_NAME,CLANBRONZEMEDALSOUL_STOREITEM_1_DESC,50000471,Clan Bronze Medal Soul,3,None,666,1,Clan Bronze Medal Soul,sl_icon_metal_4star_bronze_soul,4,19,True,True,3
+GRIMOIRE_SOUL_NAME,GRIMOIRE_SOUL_DESC,50000472,Grimoire Soul,3,None,666,1,Grimoire Soul,sl_icon_rare_soul_magus,1,0,True,True,3
+TOWERFALL_TALISMAN_SOUL_NAME,TOWERFALL_TALISMAN_SOUL_DESC,50000473,Towerfall Talisman Soul,4,None,666,1,Towerfall Talisman Soul,sl_icon_metal_4star_gold_soul,4,21,True,True,5
+SLAUGHTERED_DAUGHTER_WARRIOR_SOUL_STOREITEM_NAME,SLAUGHTERED_DAUGHTER_WARRIOR_SOUL_STOREITEM_DESC,50000474,Warrior Slaughtered Daughter Soul,4,Present,666,1,Warrior Slaughtered Daughter Soul,sl_icon_rare_soul_warrior,1,2,True,True,3
+WARRIOR_MADAM_FORTUNE_SOUL_HR_STOREITEM_1_NAME,WARRIOR_MADAM_FORTUNE_SOUL_HR_STOREITEM_1_DESC,50000475,Warrior Madam Fortune Soul HR,3,Present,666,1,Warrior Madam Fortune Soul HR,sl_icon_rare_soul_eventB,1,24,True,True,0
+SCREAM_FOR_ME_EDDIE_SOUL_HR_STOREITEM_1_NAME,SCREAM_FOR_ME_EDDIE_SOUL_HR_STOREITEM_1_DESC,50000476,Scream For Me Eddie Soul HR,3,Past,666,1,Scream For Me Eddie Soul HR,sl_icon_rare_soul_eventC,1,25,True,True,0
+MYSTIC_FLAME_EDDIE_SOUL_HR_STOREITEM_1_NAME,MYSTIC_FLAME_EDDIE_SOUL_HR_STOREITEM_1_DESC,50000477,Mystic Flame Eddie Soul HR,3,Future,666,1,Mystic Flame Eddie Soul HR,sl_icon_rare_soul_event,1,8,True,True,0
+SINFULSOUL_STOREITEM_1_NAME,SINFULSOUL_STOREITEM_1_DESC,50000478,Sinful Soul,3,None,666,1,Sinful Soul,sl_icon_rare_soul_eventH,1,36,True,True,3
+BANNER_SOUL_NAME,BANNER_SOUL_DESC,50000479,Banner Soul,3,None,666,1,Banner Soul,sl_icon_immortal_soul,1,10,True,True,0
+COSMIC_LILITH_SOUL_NAME,COSMIC_LILITH_SOUL_DESC,50000480,Cosmic Lilith Soul,5,Future,666,1,Cosmic Lilith Soul,sl_icon_mythic_awaken_soul,3,16,True,True,3
+DARK_WISDOM_SOUL_NAME,DARK_WISDOM_SOUL_DESC,50000481,Dark Wisdom Soul,5,Future,666,1,Cosmic Lilith Soul,sl_icon_mythic_magus_soul,3,0,True,True,3
+FOOLISH_SOUL_NAME,FOOLISH_SOUL_DESC,50000482,Foolish Soul,3,None,666,1,Foolish Soul,sl_icon_rare_soul_eventF,1,34,True,True,3
+FORGED_SOUL_NAME,FORGED_SOUL_DESC,50000483,Forged Soul,3,None,666,1,Forged Soul,sl_icon_rare_soul_eventI,1,37,True,True,3
+FOLKVANGRSOUL_STOREITEM_1_NAME,FOLKVANGRSOUL_STOREITEM_1_DESC,50000484,Folkvangr Soul,3,None,666,1,Folkvangr Soul,sl_icon_rare_soul_eventH,1,36,True,True,3
+TRJEGUL_THE_SKOGKATT_MAGUS_SOUL_NAME,TRJEGUL_THE_SKOGKATT_MAGUS_SOUL_DESC,50000485,Trjegul The Skogkatt Soul,4,Future,666,1,Trjegul The Skogkatt Soul,sl_icon_rare_soul_magus,1,0,True,True,3
+DEVOURINGSOUL_STOREITEM_1_NAME,DEVOURINGSOUL_STOREITEM_1_DESC,50000486,Devouring Soul,3,None,666,1,Devouring Soul,sl_icon_rare_soul_eventJ,1,38,True,True,3
+40THANNIVERSARYSOUL_STOREITEM_1_NAME,40THANNIVERSARYSOUL_STOREITEM_1_DESC,50000487,40th Anniversary Soul,3,None,666,1,40th Anniversary Soul,sl_icon_rare_soul_eventG,1,35,True,True,3
+DOOMSDAY_APOCALYPSE_EDDIE_SOUL_HR_STOREITEM_1_NAME,DOOMSDAY_APOCALYPSE_EDDIE_SOUL_HR_STOREITEM_1_DESC,50000488,Doomsday Apocalypse Eddie Soul HR,3,Space,666,1,Doomsday Apocalypse Eddie Soul HR,sl_icon_rare_soul_eventD,1,26,True,True,0
+LIVE_AFTER_DEATH_EDDIE_SOUL_HR_STOREITEM_1_NAME,LIVE_AFTER_DEATH_EDDIE_SOUL_HR_STOREITEM_1_DESC,50000489,Live After Death Eddie Soul HR,3,Future,666,1,Live After Death Eddie Soul HR,sl_icon_rare_soul_event,1,8,True,True,0
+MYSTIC_FLAME_EDDIE_MAGUS_SOUL_NAME,MYSTIC_FLAME_EDDIE_MAGUS_SOUL_DESC,50000490,Mystic Flame Eddie Soul FC,5,Future,666,1,Mystic Flame Eddie Soul FC,sl_icon_rare_soul_magus,1,0,True,True,1
+DOOMSDAY_APOCALYPSE_EDDIE_GUNNER_SOUL_NAME,DOOMSDAY_APOCALYPSE_EDDIE_GUNNER_SOUL_DESC,50000491,Doomsday Apocalypse Eddie Soul FC,5,Space,666,1,Doomsday Apocalypse Eddie Soul FC,sl_icon_gun_soul,1,3,True,True,1
+LIVE_AFTER_DEATH_EDDIE_MAGUS_SOUL_NAME,LIVE_AFTER_DEATH_EDDIE_MAGUS_SOUL_DESC,50000492,Live After Death Eddie Soul FC,5,Future,666,1,Live After Death Eddie Soul FC,sl_icon_rare_soul_magus,1,0,True,True,1
+FREYA_SENTINEL_SOUL_NAME,FREYA_SENTINEL_SOUL_DESC,50000493,Freya Soul,5,Past,666,1,Freya Soul,sl_icon_mythic_sentinel_soul,3,1,True,True,3
+BYGUL_THE_SKOGKATT_GUNNER_SOUL_NAME,BYGUL_THE_SKOGKATT_GUNNER_SOUL_DESC,50000494,Bygul The Skogkatt Soul,5,Space,666,1,Bygul The Skogkatt Soul,sl_icon_mythic_gunner_soul,3,3,True,True,3
+FENRIR_ASSASSIN_SOUL_NAME,FENRIR_ASSASSIN_SOUL_DESC,50000495,Fenrir Soul,5,Void,666,1,Fenrir Soul,sl_icon_mythic_assassin_soul,3,22,True,True,3
+IRON_MAIDENEDDIE_SOUL_NAME,IRON_MAIDENEDDIE_SOUL_DESC,50000496,Iron Maiden Eddie Soul B,5,Space,666,1,Iron Maiden Eddie Soul,sl_icon_mythic_gunner_soul,3,3,True,True,3
+WEREWOLF_OR_DOG_SPIRIT_SOUL_NAME,WEREWOLF_OR_DOG_SPIRIT_SOUL_DESC,50000497,Werewolf Or Dog Spirit Soul,4,None,666,1,Werewolf Or Dog Spirit Soul,sl_icon_aqua_legendary_soul,2,31,True,True,3
+VANQUISHER_SOUL_NAME,VANQUISHER_SOUL_DESC,50000498,Vanquisher Soul,3,None,666,1,Vanquisher Soul,sl_icon_rare_soul_eventH,1,36,True,True,3
+VALHALLA_MAIDEN_MAGUS_SOUL_NAME,VALHALLA_MAIDEN_MAGUS_SOUL_DESC,50000499,Magus Valhalla Maiden Soul,5,Future,666,1,Magus Valhalla Maiden Soul,sl_icon_rare_soul_magus,1,0,True,True,1
+MARAUDERSOUL_STOREITEM_1_NAME,MARAUDERSOUL_STOREITEM_1_DESC,50000500,Marauder Soul,3,None,666,1,Marauder Soul,sl_icon_rare_soul_eventC,1,25,True,True,3
+RAGNAR_SENTINEL_SOUL_NAME,RAGNAR_SENTINEL_SOUL_DESC,50000501,Ragnar Soul,5,Past,666,1,Ragnar Soul,sl_icon_mythic_sentinel_soul,3,1,True,True,3
+PILGRIM_SOUL_NAME,PILGRIM_SOUL_DESC,50000502,Pilgrim Soul,5,Future,666,1,Pilgrim Soul,sl_icon_rare_soul_magus,1,0,True,True,3
+CHOSEN_SOUL_NAME,CHOSEN_SOUL_DESC,50000503,Chosen Soul,3,None,666,1,Chosen Soul,sl_icon_rare_soul_eventF,1,34,True,True,3
+TRINKET_SOUL_NAME,TRINKET_SOUL_DESC,50000504,Trinket Soul,3,None,666,1,Trinket Soul,sl_icon_rare_soul_sentinel,1,1,True,True,3
+TRAILBLAZERSOUL_STOREITEM_1_NAME,TRAILBLAZERSOUL_STOREITEM_1_DESC,50000505,Trailblazer Soul,3,None,666,1,Trailblazer Soul,sl_icon_rare_soul_eventB,1,24,True,True,3
+WASTELAND_EDDIE_SOUL_NAME,WASTELAND_EDDIE_SOUL_DESC,50000506,Wasteland Eddie Soul,5,Present,666,1,Wasteland Eddie Soul,sl_icon_mythic_warrior_soul,3,2,True,True,3
+ALCHEMIST_KEY_SOUL_NAME,ALCHEMIST_KEY_SOUL_DESC,50000507,Mystic Night Key Soul,4,Future,666,1,Mystic Night Key Soul,KeyDungeonK_CrystalFuture,6,0,False,False,12
+MYSTIC_FLAME_EDDIE_SOUL_NAME,MYSTIC_FLAME_EDDIE_SOUL_DESC,50000508,Mystic Flame Eddie Soul B,5,Future,666,1,Mystic Flame Eddie Soul,sl_icon_mythic_magus_soul,3,0,True,True,3
+MYSTIC_NIGHT_SOUL_NAME,MYSTIC_NIGHT_SOUL_DESC,50000509,Mystic Night Soul,3,None,666,1,Mystic Night Soul,sl_icon_rare_soul_magus,1,0,True,True,3
+SENTINEL_SOJOBO_TENGU_KING_SOUL_NAME,SENTINEL_SOJOBO_TENGU_KING_SOUL_DESC,50000510,Sentinel Tengu Soul,4,Past,666,1,Sentinel Tengu Soul,sl_icon_rare_soul_sentinel,1,1,True,True,3
+PHOENIX_SOUL_NAME,PHOENIX_SOUL_DESC,50000511,Phoenix Soul,3,None,666,1,Phoenix Soul,sl_icon_rare_soul_eventJ,1,38,True,True,3
+YOKAISOUL_STOREITEM_1_NAME,YOKAISOUL_STOREITEM_1_DESC,50000512,Yokai Soul,3,None,666,1,Yokai Soul,sl_icon_rare_soul_eventE,1,27,True,True,3
+GUNNER_TAROBO_TENGU_WARDEN_SOUL_NAME,GUNNER_TAROBO_TENGU_WARDEN_SOUL_DESC,50000513,Gunner Tengu Soul,5,Space,666,1,Gunner Tengu Soul,sl_icon_mythic_gunner_soul,3,3,True,True,3
+IMMORTAL_SOUL_2020_NAME,IMMORTAL_SOUL_2020_DESC,50000514,Immortal Soul 2020,3,None,666,1,Immortal Soul 2020,sl_icon_immortal_soul,1,10,True,True,3
+AGELESS_SOUL_NAME,AGELESS_SOUL_DESC,50000515,Ageless Soul,3,None,666,1,Ageless Soul,sl_icon_rare_soul_eventG,1,35,True,True,3
+MYSTIC_EDDIE_SOUL_STOREITEM_NAME,MYSTIC_EDDIE_SOUL_STOREITEM_DESC,50000516,Mystic Eddie Soul TB,5,Future,666,1,Mystic Eddie Soul TB,sl_icon_rare_soul_magus,1,0,True,True,1
+THE_MADAM_SOUL_STOREITEM_NAME,THE_MADAM_SOUL_STOREITEM_DESC,50000517,Magus The Madam Soul TB,5,Future,666,1,Magus The Madam Soul TB,sl_icon_rare_soul_magus,1,0,True,True,1
+HIEROPHANT_MAGUS_SOUL_STOREITEM_NAME,HIEROPHANT_MAGUS_SOUL_STOREITEM_DESC,50000518,Magus Hierophant Soul TB,5,Future,666,1,Magus Hierophant Soul TB,sl_icon_rare_soul_magus,1,0,True,True,1
+IMMORTAL_3_STAR_EDDIE_SOUL_2020_NAME,IMMORTAL_3_STAR_EDDIE_SOUL_2020_DESC,50000519,Immortal Soul 2020 3 Star Eddie Soul,3,None,666,1,Immortal Soul 2020 3 Star Eddie Soul,sl_icon_immortal_soul,1,10,True,True,3
+IMMORTAL_4_STAR_EDDIE_SOUL_2020_NAME,IMMORTAL_4_STAR_EDDIE_SOUL_2020_DESC,50000520,Immortal Soul 2020 4 Star Eddie Soul,4,None,666,1,Immortal Soul 2020 4 Star Eddie Soul,sl_icon_4star_soul_immortal,4,10,True,True,3
+IMMORTAL_5_STAR_EDDIE_SOUL_2020_NAME,IMMORTAL_5_STAR_EDDIE_SOUL_2020_DESC,50000521,Immortal Soul 2020 5 Star Eddie Soul,5,None,666,1,Immortal Soul 2020 5 Star Eddie Soul,sl_icon_mythic_immortal_soul,3,10,True,True,3
+INFERNO_SOUL_NAME,INFERNO_SOUL_DESC,50000522,Inferno Soul,3,None,666,1,Inferno Soul,sl_icon_rare_soul_eventF,1,34,True,True,3
+PROPHECY_SOUL_NAME,PROPHECY_SOUL_DESC,50000523,Prophecy Soul,3,None,666,1,Prophecy Soul,sl_icon_rare_soul_eventH,1,36,True,True,3
+UNDERWORLDSOUL_STOREITEM_1_NAME,UNDERWORLDSOUL_STOREITEM_1_DESC,50000524,Underworld Soul,3,None,666,1,Underworld Soul,sl_icon_rare_soul_eventD,1,26,True,True,3
+BEAST_EDDIE_SOUL_NAME,BEAST_EDDIE_SOUL_DESC,50000525,Beast Eddie Soul,5,Void,666,1,Beast Eddie Soul,sl_icon_mythic_assassin_soul,3,22,True,True,3
+HELLRAISER_EDDIE_SOUL_STOREITEM_NAME,HELLRAISER_EDDIE_SOUL_STOREITEM_DESC,50000526,Hellraiser Eddie Soul,4,Present,666,1,Hellraiser Eddie Soul,sl_icon_4star_soul_warrior,4,2,True,True,3
+UNIQUE_AWAKENING_SOUL_NAME,UNIQUE_AWAKENING_SOUL_DESC,50000527,Unique Awakening Soul,5,None,666,1,Unique Awakening Soul,sl_icon_aqua_mythic_soul,3,31,True,True,0
+CLAN_GOD_SOUL_NAME,CLAN_GOD_SOUL_DESC,50000528,Clan God Soul,5,None,666,1,Clan God Soul,sl_icon_mythic_clan_gunner_soul,3,42,True,True,4
+FREYA_SENTINEL_SOUL_NAME,FREYA_SENTINEL_SOUL_DESC,50000529,Freya Soul B,5,Past,666,1,Freya Soul,sl_icon_mythic_sentinel_soul,3,1,True,True,4
+FENRIR_ASSASSIN_SOUL_NAME,FENRIR_ASSASSIN_SOUL_DESC,50000530,Fenrir Soul B,5,Void,666,1,Fenrir Soul,sl_icon_mythic_assassin_soul,3,22,True,True,4
+PERILOUS_SOUL_NAME,PERILOUS_SOUL_DESC,50000531,Perilous Soul,3,None,666,1,Perilous Soul,sl_icon_assassin_soul,1,22,True,True,3
+TEMPLAR_KNIGHT_GUNNER_SOUL_STOREITEM_NAME,TEMPLAR_KNIGHT_GUNNER_SOUL_STOREITEM_DESC,50000532,Gunner Templar Knight Soul,4,Space,666,1,Gunner Templar Knight Soul,sl_icon_gun_soul,1,3,True,True,3
+LIFELESS_SOUL_NAME,LIFELESS_SOUL_DESC,50000533,Lifeless Soul,3,None,666,1,Lifeless Soul,sl_icon_dark_soul,1,23,True,True,3
+BLESSEDSOUL_STOREITEM_1_NAME,BLESSEDSOUL_STOREITEM_1_DESC,50000534,Blessed Soul,3,None,666,1,Blessed Soul,sl_icon_rare_soul_eventI,1,37,True,True,3
+MARTYR_SOUL_NAME,MARTYR_SOUL_DESC,50000535,Martyr Soul,3,None,666,1,Martyr Soul,sl_icon_rare_soul_magus,1,0,True,True,3
+HIEROPHANT_SOUL_NAME,HIEROPHANT_SOUL_DESC,50000536,Hierophant Soul B,4,None,666,1,Hierophant Soul B,sl_icon_aqua_legendary_soul,2,31,True,True,3
+DAMNEDKNIGHT_SOUL_NAME,DAMNEDKNIGHT_SOUL_DESC,50000537,Damned Knight Soul,3,None,666,1,Damned Knight Soul,sl_icon_rare_soul_eventD,1,26,True,True,3
+VIKING_INVADER_EDDIE_SOUL_HR_STOREITEM_1_NAME,VIKING_INVADER_EDDIE_SOUL_HR_STOREITEM_1_DESC,50000538,Viking Invader Eddie Soul HR,3,Past,666,1,Viking Invader Eddie Soul HR,sl_icon_rare_soul_eventC,1,25,True,True,0
+WASTELAND_EDDIE_SOUL_HR_STOREITEM_1_NAME,WASTELAND_EDDIE_SOUL_HR_STOREITEM_1_DESC,50000539,Wasteland Eddie Soul HR,3,Present,666,1,Wasteland Eddie Soul HR,sl_icon_rare_soul_eventB,1,24,True,True,0
+TENGU_TAROBO_SOUL_HR_STOREITEM_1_NAME,TENGU_TAROBO_SOUL_HR_STOREITEM_1_DESC,50000540,Tengu Tarobo Soul HR,3,Space,666,1,Tengu Tarobo Soul HR,sl_icon_rare_soul_eventD,1,26,True,True,0
+RAGNAR_LOTHBROK_SOUL_HR_STOREITEM_1_NAME,RAGNAR_LOTHBROK_SOUL_HR_STOREITEM_1_DESC,50000541,Ragnar Lothbrok Soul HR,3,Past,666,1,Ragnar Lothbrok Soul HR,sl_icon_rare_soul_eventC,1,25,True,True,0
+HELLRAISER_EDDIE_SOUL_HR_STOREITEM_1_NAME,HELLRAISER_EDDIE_SOUL_HR_STOREITEM_1_DESC,50000542,Hellraiser Eddie Soul HR,3,Present,666,1,Hellraiser Eddie Soul HR,sl_icon_rare_soul_eventB,1,24,True,True,0
+AETHER_SOUL_NAME,AETHER_SOUL_DESC,50000543,Aether Soul,3,None,666,1,Aether Soul,sl_icon_holy_soul,1,17,True,True,0
+ANNIVERSARY2020SOUL_STOREITEM_1_NAME,ANNIVERSARY2020SOUL_STOREITEM_1_DESC,50000544,Anniversary 4 Soul,3,None,666,1,Anniversary 4 Soul,sl_icon_rare_soul_event,1,8,True,True,3
+BRIGADE_SOUL_NAME,BRIGADE_SOUL_DESC,50000545,Brigade Soul,3,None,666,1,Brigade Soul,sl_icon_rare_soul_eventJ,1,38,True,True,3
+WAR_GOLEM_ASSASSIN_SOUL_STOREITEM_NAME,WAR_GOLEM_ASSASSIN_SOUL_STOREITEM_DESC,50000546,Assassin War Golem Soul,4,Void,666,1,Assassin War Golem Soul,sl_icon_assassin_soul,1,22,True,True,3
+REGENCYSOUL_STOREITEM_1_NAME,REGENCYSOUL_STOREITEM_1_DESC,50000547,Regency Soul,3,None,666,1,Regency Soul,sl_icon_rare_soul_eventB,1,24,True,True,3
+SOVEREIGN_SOUL_NAME,SOVEREIGN_SOUL_DESC,50000548,Sovereign Soul,5,None,666,1,Sovereign Soul,sl_icon_mythic_void_soul,3,18,True,True,3
+EMPIRE_SOUL_NAME,EMPIRE_SOUL_DESC,50000549,Empire Soul,3,None,666,1,Empire Soul,sl_icon_rare_soul_eventF,1,34,True,True,3
+EMPERORSOUL_STOREITEM_1_NAME,EMPERORSOUL_STOREITEM_1_DESC,50000550,Emperor Soul,3,None,666,1,Emperor Soul,sl_icon_rare_soul_eventC,1,25,True,True,3
+CZAR_EDDIE_SOUL_NAME,CZAR_EDDIE_SOUL_DESC,50000551,Czar Eddie Soul,5,Future,666,1,Czar Eddie Soul,sl_icon_mythic_magus_soul,3,0,True,True,3
+ANNIVERSARY2020MYTHICSOUL_STOREITEM_1_NAME,ANNIVERSARY2020MYTHICSOUL_STOREITEM_1_DESC,50000552,Anniversary 4 Mythic Soul,5,None,666,1,Anniversary 4 Mythic Soul,sl_icon_aqua_mythic_soul,3,31,True,True,3
+COVERTSOUL_STOREITEM_1_NAME,COVERTSOUL_STOREITEM_1_DESC,50000553,Covert Soul,3,None,666,1,Covert Soul,sl_icon_rare_soul_eventE,1,27,True,True,3
+WOMEN_IN_UNIFORM_ASSASSIN_SOUL_NAME,WOMEN_IN_UNIFORM_ASSASSIN_SOUL_DESC,50000554,Assassin Women In Uniform Soul,5,Void,666,1,Assassin Women In Uniform Soul,sl_icon_mythic_assassin_soul,3,22,True,True,3
+UNLEASHEDSOUL_STOREITEM_1_NAME,UNLEASHEDSOUL_STOREITEM_1_DESC,50000555,Unleashed Soul,3,None,666,1,Unleashed Soul,sl_icon_rare_soul_eventH,1,36,True,True,3
+SHIPWRECKED_SOUL_NAME,SHIPWRECKED_SOUL_DESC,50000556,Shipwrecked Soul,3,None,666,1,Shipwrecked Soul,sl_icon_gun_soul,1,3,True,True,3
+SIREN_WARRIOR_SOUL_STOREITEM_NAME,SIREN_WARRIOR_SOUL_STOREITEM_DESC,50000557,Warrior Siren Soul,4,Present,666,1,Warrior Siren Soul,sl_icon_rare_soul_warrior,1,2,True,True,3
+FINALITY_SOUL_NAME,FINALITY_SOUL_DESC,50000558,Finality Soul,3,None,666,1,Finality Soul,sl_icon_rare_soul_eventG,1,35,True,True,3
+THAUMATURGY_SOUL_NAME,THAUMATURGY_SOUL_DESC,50000559,Thaumaturgy Soul,3,None,666,1,Thaumaturgy Soul,sl_icon_snow_soul,1,29,True,True,1
+SENTINEL_GHOST_OF_THE_NAVIGATOR_SOUL_STOREITEM_NAME,SENTINEL_GHOST_OF_THE_NAVIGATOR_SOUL_STOREITEM_DESC,50000560,Ghost Of The Navigator Soul,5,Past,666,1,Ghost Of The Navigator Soul,sl_icon_rare_soul_sentinel,1,1,True,True,3
+ETERNALDEPTHSSOUL_STOREITEM_1_NAME,ETERNALDEPTHSSOUL_STOREITEM_1_DESC,50000561,Eternal Depths Soul,3,None,666,1,Eternal Depths Soul,sl_icon_rare_soul_eventH,1,36,True,True,3
+PIRATE_SKELETON_SENTINEL_SOUL_STOREITEM_NAME,PIRATE_SKELETON_SENTINEL_SOUL_STOREITEM_DESC,50000562,Sentinel Pirate Skeleton Soul,3,Past,666,1,Sentinel Pirate Skeleton Soul,sl_icon_rare_soul_sentinel,1,1,True,True,3
+COVETED_SOUL_NAME,COVETED_SOUL_DESC,50000563,Coveted Soul,3,None,666,1,Coveted Soul,sl_icon_rare_soul_eventI,1,37,True,True,3
+PLUNDEREDSOUL_STOREITEM_1_NAME,PLUNDEREDSOUL_STOREITEM_1_DESC,50000564,Plundered Soul,3,None,666,1,Plundered Soul,sl_icon_rare_soul_eventD,1,26,True,True,3
+MAD_SHOT_MURPHY_SOUL_STOREITEM_NAME,MAD_SHOT_MURPHY_SOUL_STOREITEM_DESC,50000565,Mad Shot Murphy Soul,5,Void,666,1,Mad Shot Murphy Soul,sl_icon_mythic_warrior_soul,3,2,True,True,3
+INVASION_SOUL_NAME,INVASION_SOUL_DESC,50000566,Invasion Soul,3,None,666,1,Invasion Soul,sl_icon_rare_soul_warrior,1,2,True,True,3
+KHANITESOUL_STOREITEM_1_NAME,KHANITESOUL_STOREITEM_1_DESC,50000567,Khanite Soul,3,None,666,1,Khanite Soul,sl_icon_rare_soul_event,1,8,True,True,3
+GENGHIS_KHAN_SOUL_NAME,GENGHIS_KHAN_SOUL_DESC,50000568,Genghis Khan Soul,5,Present,666,1,Genghis Khan Soul,sl_icon_mythic_warrior_soul,3,2,True,True,3
+MONGOLIAN_ARCHER_MAGUS_SOUL_STOREITEM_NAME,MONGOLIAN_ARCHER_MAGUS_SOUL_STOREITEM_DESC,50000569,Magus Mongolian Archer Soul,4,Future,666,1,Magus Mongolian Archer Soul,sl_icon_rare_soul_magus,1,0,True,True,3
+GRANDEMPRESSSOUL_STOREITEM_1_NAME,GRANDEMPRESSSOUL_STOREITEM_1_DESC,50000570,Grand Empress Soul,3,None,666,1,Grand Empress Soul,sl_icon_rare_soul_eventJ,1,38,True,True,3
+BORTE_SOUL_NAME,BORTE_SOUL_DESC,50000571,Borte Mongol Empress Soul,5,Past,666,1,Borte Mongol Empress Soul,sl_icon_mythic_sentinel_soul,3,1,True,True,3
+DIGNITY_SOUL_NAME,DIGNITY_SOUL_DESC,50000572,Dignity Soul,3,None,666,1,Dignity Soul,sl_icon_rare_soul_eventF,1,34,True,True,3
+RAVENOUS_SOUL_NAME,RAVENOUS_SOUL_DESC,50000573,Ravenous Soul,3,None,666,1,Ravenous Soul,sl_icon_rare_soul_eventG,1,35,True,True,3
+EQUILIBRIUM_SOUL_NAME,EQUILIBRIUM_SOUL_DESC,50000574,Equilibrium Soul,3,None,666,1,Equilibrium Soul,sl_icon_rare_soul_eventH,1,36,True,True,3
+ORDERANDCHAOSSOUL_STOREITEM_1_NAME,ORDERANDCHAOSSOUL_STOREITEM_1_DESC,50000575,Order And Chaos Soul,3,None,666,1,Order And Chaos Soul,sl_icon_rare_soul_eventB,1,24,True,True,3
+HARMONYANDDISSONANCESOUL_STOREITEM_1_NAME,HARMONYANDDISSONANCESOUL_STOREITEM_1_DESC,50000576,Harmony And Dissonance Soul,3,None,666,1,Harmony And Dissonance Soul,sl_icon_rare_soul_eventF,1,34,True,True,3
+ECCLESIAANDAPOSTASYSOUL_STOREITEM_1_NAME,ECCLESIAANDAPOSTASYSOUL_STOREITEM_1_DESC,50000577,Ecclesia And Apostasy Soul,3,None,666,1,Ecclesia And Apostasy Soul,sl_icon_rare_soul_eventJ,1,38,True,True,3
+FOREBODINGSOUL_STOREITEM_1_NAME,FOREBODINGSOUL_STOREITEM_1_DESC,50000578,Foreboding Soul,3,None,666,1,Foreboding Soul,sl_icon_rare_soul_eventI,1,37,True,True,3
+DARK_ROAD_EDDIE_SOUL_NAME,DARK_ROAD_EDDIE_SOUL_DESC,50000579,Dark Road Eddie Soul,4,Past,666,1,Dark Road Eddie Soul,sl_icon_4star_soul_sentinel,4,1,True,True,3
+SENTINEL_UNDEAD_CONVICT_SOUL_STOREITEM_NAME,SENTINEL_UNDEAD_CONVICT_SOUL_STOREITEM_DESC,50000580,Sentinel Undead Convict Soul,4,Past,666,1,Sentinel Undead Convict Soul,sl_icon_rare_soul_sentinel,1,1,True,True,3
+SHUFFLESOUL_STOREITEM_1_NAME,SHUFFLESOUL_STOREITEM_1_DESC,50000581,Shuffle Soul,3,None,666,1,Shuffle Soul,sl_icon_rare_soul_eventE,1,27,True,True,3
+WILD_CARD_SOUL_NAME,WILD_CARD_SOUL_DESC,50000582,Wild Card Soul,3,None,666,1,Wild Card Soul,sl_icon_rare_soul_eventG,1,35,True,True,3
+THE_RED_QUEEN_SOUL_NAME,THE_RED_QUEEN_SOUL_DESC,50000583,The Red Queen Soul,5,Present,666,1,The Red Queen Soul,sl_icon_mythic_warrior_soul,3,2,True,True,3
+FIERY_SOUL_NAME,FIERY_SOUL_DESC,50000584,Fiery Soul,3,Void,666,1,Fiery Soul,sl_icon_assassin_soul,1,22,True,True,3
+HALLOWEEN2020SOUL_STOREITEM_1_NAME,HALLOWEEN2020SOUL_STOREITEM_1_DESC,50000585,Halloween 2020 Soul,3,None,666,1,Halloween 2020 Soul,sl_icon_hallow_soul,1,12,True,True,3
+X_FACTOR_EDDIE_SOUL_NAME,X_FACTOR_EDDIE_SOUL_DESC,50000586,X Factor Eddie Soul,5,Future,666,1,X Factor Eddie Soul,sl_icon_mythic_magus_soul,3,0,True,True,3
+THE_EDLESS_HORSEMAN_SOUL_NAME,THE_EDLESS_HORSEMAN_SOUL_DESC,50000587,The Edless Horseman Soul,5,Space,666,1,The Edless Horseman Soul,sl_icon_mythic_gunner_soul,3,3,True,True,3
+SPIRITUALSOUL_STOREITEM_1_NAME,SPIRITUALSOUL_STOREITEM_1_DESC,50000588,Spiritual Soul,3,None,666,1,Spiritual Soul,sl_icon_rare_soul_eventC,1,25,True,True,3
+THE_NAGUAL_SOUL_NAME,THE_NAGUAL_SOUL_DESC,50000589,The Nagual Soul,5,Past,666,1,The Nagual Soul,sl_icon_mythic_sentinel_soul,3,1,True,True,3
+MAYAN_PRIESTESS_SOUL_NAME,MAYAN_PRIESTESS_SOUL_DESC,50000590,Mayan Priestess Soul,4,None,666,1,Mayan Priestess Soul,sl_icon_4star_soul_dark,4,23,True,True,3
+ENRAGED_SOUL_NAME,ENRAGED_SOUL_DESC,50000591,Enraged Soul,3,None,666,1,Enraged Soul,sl_icon_rare_soul_eventJ,1,38,True,True,3
+REKINDLED_SOUL_NAME,REKINDLED_SOUL_DESC,50000592,Rekindled Soul,3,None,666,1,Rekindled Soul,sl_icon_rare_soul_eventF,1,34,True,True,3
+PURGATORYSOUL_STOREITEM_1_NAME,PURGATORYSOUL_STOREITEM_1_DESC,50000593,Purgatory Soul,3,None,666,1,Purgatory Soul,sl_icon_rare_soul_eventG,1,35,True,True,3
+DAY_OF_THE_DEAD_EDDIE_SOUL_NAME,DAY_OF_THE_DEAD_EDDIE_SOUL_DESC,50000594,Day Of The Dead Eddie Soul,5,Present,666,1,Day Of The Dead Eddie Soul,sl_icon_mythic_warrior_soul,3,2,True,True,3
+SCREECHINGSOUL_STOREITEM_1_NAME,SCREECHINGSOUL_STOREITEM_1_DESC,50000595,Screeching Soul,3,None,666,1,Screeching Soul,sl_icon_rare_soul_event,1,8,True,True,3
+MONSTERS_BAT_EDDIE_SOUL_NAME,MONSTERS_BAT_EDDIE_SOUL_DESC,50000596,Monsters Bat Eddie Soul,5,Present,666,1,Monsters Bat Eddie Soul,sl_icon_mythic_gunner_soul,3,3,True,True,3
+GABRIEL_SOUL_NAME,GABRIEL_SOUL_DESC,50000597,Gabriel Lady Of Avalon Soul,5,Space,666,1,Gabriel Lady Of Avalon Soul,sl_icon_gun_soul,1,3,True,True,3
+TEMPLAR_CRUSADER_EDDIE_SOUL_NAME,TEMPLAR_CRUSADER_EDDIE_SOUL_DESC,50000598,Templar Crusader Eddie Soul,4,Future,666,1,Templar Crusader Eddie Soul,sl_icon_4star_soul_magus,4,0,True,True,2
+FALLEN_FORTRESS_KEY_SOUL_NAME,FALLEN_FORTRESS_KEY_SOUL_DESC,50000599,Fallen Fortress Key Soul,3,Future,666,1,Fallen Fortress Key Soul,KeyDungeonK_Montsegur,6,39,False,False,12
+FEARLESS_SOUL_NAME,FEARLESS_SOUL_DESC,50000600,Fearless Soul,3,None,666,1,Fearless Soul,sl_icon_rare_soul_magus,1,0,True,True,3
+TRICKORTREATSOUL_STOREITEM_1_NAME,TRICKORTREATSOUL_STOREITEM_1_DESC,50000601,Trick Or Treat 2020 Soul,2,None,666,1,Trick Or Treat 2020 Soul,sl_icon_common_soul_gold,0,21,True,True,3
+CHRISTMAS_2020_SOUL_STOREITEM_1_NAME,CHRISTMAS_2020_SOUL_STOREITEM_1_DESC,50000602,Christmas 2020 Soul,3,None,666,1,Christmas 2020 Soul,sl_icon_xmas_soul,1,14,True,True,3
+CHRISTMAS_2020_LEGENDARY_SOUL_STOREITEM_1_NAME,CHRISTMAS_2020_LEGENDARY_SOUL_STOREITEM_1_DESC,50000603,Christmas 2020 Legendary Soul,4,None,666,1,Christmas 2020 Legendary Soul,sl_icon_legendary_xmas_soul,2,14,True,True,0
+CHRISTMAS_2020_MYTHICAL_SOUL_STOREITEM_1_NAME,CHRISTMAS_2020_MYTHICAL_SOUL_STOREITEM_1_DESC,50000604,Christmas 2020 Mythical Soul,5,None,666,1,Christmas 2020 Mythical Soul,sl_icon_mythic_xmas_soul,3,14,True,True,0
+ETERNALLY_BURNING_SOUL_STOREITEM_1_NAME,ETERNALLY_BURNING_SOUL_STOREITEM_1_DESC,50000605,Eternally Burning Soul,3,None,666,1,Eternally Burning Soul,sl_icon_rare_soul_eventB,1,24,True,True,3
+ROAD_TO_VALHALLA_KEY_SOUL_NAME,ROAD_TO_VALHALLA_KEY_SOUL_DESC,50000606,Road To Valhalla Key Soul,5,Future,666,1,Road To Valhalla Key Soul,KeyDungeonK_Odin,6,17,False,False,12
+RISINGTIDESSOUL_STOREITEM_1_NAME,RISINGTIDESSOUL_STOREITEM_1_DESC,50000607,Rising Tides Soul,3,None,666,1,Rising Tides Soul,sl_icon_rare_soul_eventC,1,25,True,True,3
+EYEOFANIMOSITYSOUL_STOREITEM_1_NAME,EYEOFANIMOSITYSOUL_STOREITEM_1_DESC,50000608,Eye Of Animosity Soul,3,None,666,1,Eye Of Animosity Soul,sl_icon_rare_soul_eventD,1,26,True,True,3
+BALOR_SOUL_NAME,BALOR_SOUL_DESC,50000609,Balor Soul,5,Present,666,1,Balor Soul,sl_icon_mythic_warrior_soul,3,2,True,True,3
+FORMIDABLEFOESOUL_STOREITEM_1_NAME,FORMIDABLEFOESOUL_STOREITEM_1_DESC,50000610,Formidable Foe Soul,3,None,666,1,Formidable Foe Soul,sl_icon_rare_soul_eventI,1,37,True,True,3
+PROTECTEDEMPERORSOUL_STOREITEM_1_NAME,PROTECTEDEMPERORSOUL_STOREITEM_1_DESC,50000611,Czar Eddie Soul HR,3,Future,666,1,Czar Eddie Soul HR,sl_icon_rare_soul_event,1,8,True,True,0
+GRANDEPIPHANYSOUL_STOREITEM_1_NAME,GRANDEPIPHANYSOUL_STOREITEM_1_DESC,50000612,Empress Regnant Eupatoria Soul HR,3,Present,666,1,Empress Regnant Eupatoria Soul HR,sl_icon_rare_soul_eventB,1,24,True,True,0
+GREATFURYSOUL_STOREITEM_1_NAME,GREATFURYSOUL_STOREITEM_1_DESC,50000613,Empress Mother Russia Soul HR,3,Void,666,1,Empress Mother Russia Soul HR,sl_icon_rare_soul_eventE,1,27,True,True,0
+MONGOLIANRULERSOUL_STOREITEM_1_NAME,MONGOLIANRULERSOUL_STOREITEM_1_DESC,50000614,Genghis Khan Soul HR,3,Present,666,1,Genghis Khan Soul HR,sl_icon_rare_soul_eventB,1,24,True,True,0
+VALHALLA_MAIDEN_COSMIC_SOUL_NAME,VALHALLA_MAIDEN_COSMIC_SOUL_DESC,50000615,Cosmic Valhalla Maiden Soul,5,Past,666,1,Cosmic Valhalla Maiden Soul,sl_icon_mythic_sentinel_soul,3,1,True,True,2
+CURSEDSOUL_STOREITEM_1_NAME,CURSEDSOUL_STOREITEM_1_DESC,50000616,Cursed Soul,3,None,666,1,Cursed Soul,sl_icon_rare_soul_eventG,1,35,True,True,3
+FALSE_GODS_EDDIE_SOUL_NAME,FALSE_GODS_EDDIE_SOUL_DESC,50000617,False Gods Eddie Soul,5,Future,666,1,False Gods Eddie Soul,sl_icon_mythic_magus_soul,3,0,True,True,3
+EGYPTIAN_DOG_KING_SOUL_NAME,EGYPTIAN_DOG_KING_SOUL_DESC,50000618,Egyptian Dog King Soul,5,None,666,1,Egyptian Dog King Soul,sl_icon_mythic_awaken_soul,3,16,True,True,3
+KING_ARTHUR_SOUL_NAME,KING_ARTHUR_SOUL_DESC,50000619,King Arthur Soul,5,Void,666,1,King Arthur Soul,sl_icon_assassin_soul,1,22,True,True,3
+UNWAVERINGSOUL_STOREITEM_1_NAME,UNWAVERINGSOUL_STOREITEM_1_DESC,50000620,Unwavering Soul,3,None,666,1,Unwavering Soul,sl_icon_rare_soul_eventE,1,27,True,True,3
+LOSTLOVESOUL_STOREITEM_1_NAME,LOSTLOVESOUL_STOREITEM_1_DESC,50000621,Lost Love Soul,3,None,666,1,Lost Love Soul,sl_icon_rare_soul_eventH,1,36,True,True,3
+FINAL_JOURNEY_KEY_SOUL_NAME,FINAL_JOURNEY_KEY_SOUL_DESC,50000622,Final Journey Key Soul,3,None,666,1,Final Journey Key Soul,KeyDungeonK_Navigator,6,45,False,False,12
+BLINDINGSOUL_STOREITEM_1_NAME,BLINDINGSOUL_STOREITEM_1_DESC,50000623,Blinding Soul,3,None,666,1,Blinding Soul,sl_icon_rare_soul_eventJ,1,38,True,True,3
+POTOSOUL_STOREITEM_1_NAME,POTOSOUL_STOREITEM_1_DESC,50000624,Pot O Soul,3,None,666,1,Pot O Soul,sl_icon_rare_soul_eventF,1,34,True,True,3
+BLACKBEARD_EDDIE_SOUL_NAME,BLACKBEARD_EDDIE_SOUL_DESC,50000625,Blackbeard Eddie Soul,4,Space,666,1,Blackbeard Eddie Soul,sl_icon_4star_soul_gunner,4,3,True,True,2
+GUNNER_ANGEL_SOUL_NAME,GUNNER_ANGEL_SOUL_DESC,50000626,Gunner Angel Soul,5,Space,666,1,Gunner Angel Soul,sl_icon_mythic_gunner_soul,3,3,True,True,3
+MORGAN_LE_FAY_SOUL_NAME,MORGAN_LE_FAY_SOUL_DESC,50000627,Morgan Le Fay Soul,5,Void,666,1,Morgan Le Fay Soul,sl_icon_mythic_assassin_soul,3,22,True,True,3
+DIVINEVISIONSOUL_STOREITEM_1_NAME,DIVINEVISIONSOUL_STOREITEM_1_DESC,50000628,Divine Vision Soul,3,None,666,1,Divine Vision Soul,sl_icon_rare_soul_eventI,1,37,True,True,3
+ASSASSIN_MYSTIC_SOUL_NAME,ASSASSIN_MYSTIC_SOUL_DESC,50000629,Assassin Mystic Soul,5,Void,666,1,Assassin Mystic Soul,sl_icon_mythic_assassin_soul,3,22,True,True,3
+UNVEILEDSOUL_STOREITEM_1_NAME,UNVEILEDSOUL_STOREITEM_1_DESC,50000630,Unveiled Soul,3,None,666,1,Unveiled Soul,sl_icon_rare_soul_eventD,1,26,True,True,3
+SENTINEL_ANGEL_SOUL_NAME,SENTINEL_ANGEL_SOUL_DESC,50000631,Sentinel Angel Soul,5,Past,666,1,Sentinel Angel Soul,sl_icon_mythic_sentinel_soul,3,1,True,True,3
+ARCADE_ARMAGEDDON_KEY_SOUL_NAME,ARCADE_ARMAGEDDON_KEY_SOUL_DESC,50000632,Arcade Armageddon Key Soul,2,None,666,1,Arcade Armageddon Key Soul,KeyDungeonK_Digital_Green,5,37,False,False,12
+SEVENTHSEALSOUL_STOREITEM_1_NAME,SEVENTHSEALSOUL_STOREITEM_1_DESC,50000633,Seventh Seal Soul,3,None,666,1,Seventh Seal Soul,sl_icon_rare_soul_eventJ,1,38,True,True,3
+FATED_DEATH_SOUL_NAME,FATED_DEATH_SOUL_DESC,50000634,Fated Death Soul,5,Space,666,1,Fated Death Soul,sl_icon_mythic_gunassassin_soul,3,4,True,True,3
+VENGEANCESOUL_STOREITEM_1_NAME,VENGEANCESOUL_STOREITEM_1_DESC,50000635,Vengeance Soul,3,None,666,1,Vengeance Soul,sl_icon_rare_soul_eventG,1,35,True,True,3
+WARRIOR_ANGEL_SOUL_NAME,WARRIOR_ANGEL_SOUL_DESC,50000636,Warrior Angel Soul,5,Present,666,1,Warrior Angel Soul,sl_icon_mythic_warrior_soul,3,2,True,True,3
+SHACKLEDSOUL_STOREITEM_1_NAME,SHACKLEDSOUL_STOREITEM_1_DESC,50000637,Shackled Soul,3,None,666,1,Shackled Soul,sl_icon_rare_soul_eventB,1,24,True,True,3
+DARK_PROPHET_SOUL_NAME,DARK_PROPHET_SOUL_DESC,50000638,Dark Prophet Soul,5,Void,666,1,Dark Prophet Soul,sl_icon_mythic_assassin_soul,3,22,True,True,3
+EASTER_EGG_2021_SOUL_STOREITEM_1_NAME,EASTER_EGG_2021_SOUL_STOREITEM_1_DESC,50000639,Easter Egg 2021 Soul,3,None,666,1,Easter Egg 2021 Soul,sl_icon_holy_soul,1,17,True,True,3
+ED_HUNTER_SOUL_NAME,ED_HUNTER_SOUL_DESC,50000640,Ed Hunter Soul,3,Past,666,1,Ed Hunter Soul,sl_icon_rare_soul_sentinel,1,1,True,True,2
+FENCINGSOUL_STOREITEM_1_NAME,FENCINGSOUL_STOREITEM_1_DESC,50000641,Fencing Soul,3,None,666,1,Fencing Soul,sl_icon_rare_soul_eventC,1,25,True,True,3
+DUELLIST_SOUL_NAME,DUELLIST_SOUL_DESC,50000642,Duellist Soul,5,Void,666,1,Duellist Soul,sl_icon_mythic_assassin_soul,3,22,True,True,3
+FORTIFIEDSOUL_STOREITEM_1_NAME,FORTIFIEDSOUL_STOREITEM_1_DESC,50000643,Fortified Soul,3,None,666,1,Fortified Soul,sl_icon_rare_soul_eventE,1,27,True,True,3
+ASSASSIN_DARK_KNIGHT_SOUL_NAME,ASSASSIN_DARK_KNIGHT_SOUL_DESC,50000644,Assassin Dark Knight Soul,5,Void,666,1,Assassin Dark Knight Soul,sl_icon_mythic_assassin_soul,3,22,True,True,3
+ELDRITCHSOUL_STOREITEM_1_NAME,ELDRITCHSOUL_STOREITEM_1_DESC,50000645,Eldritch Soul,3,None,666,1,Eldritch Soul,sl_icon_rare_soul_eventH,1,36,True,True,3
+DARK_LE_FAY_SOUL_NAME,DARK_LE_FAY_SOUL_DESC,50000646,Dark Le Fay Soul,5,Void,666,1,Dark Le Fay Soul,sl_icon_mythic_void_soul,3,18,True,True,3
+QUANDARYSOUL_STOREITEM_1_NAME,QUANDARYSOUL_STOREITEM_1_DESC,50000647,Quandary Soul,3,None,666,1,Quandary Soul,sl_icon_rare_soul_eventI,1,37,True,True,3
+DRIFTER_SOUL_NAME,DRIFTER_SOUL_DESC,50000648,Drifter Soul,5,Space,666,1,Drifter Soul,sl_icon_mythic_gunner_soul,3,3,True,True,3
+IMMORTAL2021SOUL_STOREITEM_1_NAME,IMMORTAL2021SOUL_STOREITEM_1_DESC,50000649,Immortal 2021 Soul,3,None,666,1,Immortal 2021 Soul,sl_icon_immortal_soul,1,10,True,True,3
+MYTHICALIMMORTALEDDIESOUL_2021_NAME,MYTHICALIMMORTALEDDIESOUL_2021_DESC,50000650,Mythical Immortal 2021 Soul,5,None,666,1,Mythical Immortal 2021 Soul,sl_icon_mythic_immortal_soul,3,10,True,True,3
+BAPHOMETS_BAR_KEY_SOUL_NAME,BAPHOMETS_BAR_KEY_SOUL_DESC,50000651,Baphomets Bar Key Soul,2,None,666,1,Baphomets Bar Key Soul,KeyDungeonK_Hallow,6,12,False,False,12
+HELLRAISER_EDDIE_SOUL_STOREITEM_NAME,HELLRAISER_EDDIE_SOUL_STOREITEM_DESC,50000652,Hellraiser Eddie Soul B,4,Present,666,1,Hellraiser Eddie Soul B,sl_icon_4star_soul_warrior,4,2,True,True,2
+LORD_OF_THE_CLOUDS_SOUL_NAME,LORD_OF_THE_CLOUDS_SOUL_DESC,50000653,Lord Of The Clouds Soul,5,Present,666,1,Lord Of The Clouds Soul,sl_icon_rare_soul_warrior,1,2,True,True,3
+FLYINGACESOUL_STOREITEM_1_NAME,FLYINGACESOUL_STOREITEM_1_DESC,50000654,Flying Ace Soul,3,None,666,1,Flying Ace Soul,sl_icon_rare_soul_eventF,1,34,True,True,3
+RED_BARON_SOUL_NAME,RED_BARON_SOUL_DESC,50000655,Red Baron Soul,5,Present,666,1,Red Baron Soul,sl_icon_mythic_warrior_soul,3,2,True,True,3
+PYRO_SOUL_NAME,PYRO_SOUL_DESC,50000656,Pyro Soul,4,None,666,1,Pyro Soul,sl_icon_4star_soul_precious,4,9,True,True,3
+BAREDTEETHSOUL_STOREITEM_1_NAME,BAREDTEETHSOUL_STOREITEM_1_DESC,50000657,Bared Teeth Soul,3,None,666,1,Bared Teeth Soul,sl_icon_rare_soul_eventD,1,26,True,True,3
+COSMIC_WEREWOLF_SOUL_NAME,COSMIC_WEREWOLF_SOUL_DESC,50000658,Cosmic Werewolf Soul,5,Present,666,1,Cosmic Werewolf Soul,sl_icon_mythic_warrior_soul,3,2,True,True,3
+SHRAPNELSOUL_STOREITEM_1_NAME,SHRAPNELSOUL_STOREITEM_1_DESC,50000659,Shrapnel Soul,3,None,666,1,Shrapnel Soul,sl_icon_rare_soul_eventJ,1,38,True,True,3
+PROFESSOR_PARABIOSIS_SOUL_NAME,PROFESSOR_PARABIOSIS_SOUL_DESC,50000660,Professor Parabiosis Soul,5,Future,666,1,Professor Parabiosis Soul,sl_icon_mythic_magus_soul,3,0,True,True,3
+TACTICALSOUL_STOREITEM_1_NAME,TACTICALSOUL_STOREITEM_1_DESC,50000661,Tactical Soul,3,None,666,1,Tactical Soul,sl_icon_rare_soul_eventG,1,35,True,True,3
+ROGUE_MORT_SOUL_NAME,ROGUE_MORT_SOUL_DESC,50000662,Rogue Mort Soul,5,Void,666,1,Rogue Mort Soul,sl_icon_mythic_assassin_soul,3,22,True,True,3
+BIKERSSOUL_STOREITEM_1_NAME,BIKERSSOUL_STOREITEM_1_DESC,50000663,Bikers Soul,3,None,666,1,Bikers Soul,sl_icon_rare_soul_eventC,1,25,True,True,3
+INFINITE_DREAMS_EDDIE_SOUL_NAME,INFINITE_DREAMS_EDDIE_SOUL_DESC,50000664,Infinite Dreams Eddie Soul,5,Void,666,1,Infinite Dreams Eddie Soul,sl_icon_mythic_assassin_soul,3,22,True,True,3
+SUMMER_RIDE_CHARLOTTE_SOUL_NAME,SUMMER_RIDE_CHARLOTTE_SOUL_DESC,50000665,Summer Ride Charlotte Soul,5,Present,666,1,Summer Ride Charlotte Soul,sl_icon_mythic_warrior_soul,3,2,True,True,3
+BAR_BRAWL_SOUL_NAME,BAR_BRAWL_SOUL_DESC,50000666,Bar Brawl Soul,4,None,666,1,Bar Brawl Soul,sl_icon_aqua_4star_soul,4,31,True,True,3
+PULLEDSTRINGSSOUL_STOREITEM_1_NAME,PULLEDSTRINGSSOUL_STOREITEM_1_DESC,50000667,Pulled Strings Soul,3,None,666,1,Pulled Strings Soul,sl_icon_rare_soul_eventB,1,24,True,True,3
+CHORDS_OF_COMMAND_EDDIE_SOUL_NAME,CHORDS_OF_COMMAND_EDDIE_SOUL_DESC,50000668,Chords Of Command Eddie Soul,5,Present,666,1,Chords Of Command Eddie Soul,sl_icon_mythic_warrior_soul,3,2,True,True,3
+BIONICSOUL_STOREITEM_1_NAME,BIONICSOUL_STOREITEM_1_DESC,50000669,Bionic Soul,3,None,666,1,Bionic Soul,sl_icon_rare_soul_eventH,1,36,True,True,3
+LONG_DISTANCE_RUNNER_SOUL_NAME,LONG_DISTANCE_RUNNER_SOUL_DESC,50000670,Long Distance Runner Soul,5,Space,666,1,Long Distance Runner Soul,sl_icon_mythic_gunner_soul,3,3,True,True,3
+HISTORICALSOUL_STOREITEM_1_NAME,HISTORICALSOUL_STOREITEM_1_DESC,50000671,Historical Soul,3,None,666,1,Historical Soul,sl_icon_rare_soul_eventE,1,27,True,True,3
+LEGACY_EDDIE_SOUL_NAME,LEGACY_EDDIE_SOUL_DESC,50000672,Legacy Eddie Soul,5,Present,666,1,Legacy Eddie Soul,sl_icon_mythic_clan_warrior_soul,3,39,True,True,3
+ANNIVERSARY2021SOUL_STOREITEM_1_NAME,ANNIVERSARY2021SOUL_STOREITEM_1_DESC,50000673,Anniversary 5 Soul,3,None,666,1,Anniversary 5 Soul,sl_icon_rare_soul_event,1,8,True,True,3
+ANNIVERSARY2021MYTHICSOUL_STOREITEM_1_NAME,ANNIVERSARY2021MYTHICSOUL_STOREITEM_1_DESC,50000674,Anniversary 5 Mythic Soul,5,None,666,1,Anniversary 5 Mythic Soul,sl_icon_aqua_mythic_soul,3,31,True,True,0
+STRANGELANDSOUL_STOREITEM_1_NAME,STRANGELANDSOUL_STOREITEM_1_DESC,50000675,Strange Land Soul,3,None,666,1,Strange Land Soul,sl_icon_rare_soul_eventI,1,37,True,True,3
+CELESTRA_A_STRANGER_IN_TIME_SOUL_NAME,CELESTRA_A_STRANGER_IN_TIME_SOUL_DESC,50000676,Celestra A Stranger In Time Soul,5,Past,666,1,Celestra A Stranger In Time Soul,sl_icon_mythic_sentinel_soul,3,1,True,True,3
+QUEENSDRAWSOUL_STOREITEM_1_NAME,QUEENSDRAWSOUL_STOREITEM_1_DESC,50000677,The Red Queen Soul HR,3,Present,666,1,The Red Queen Soul HR,sl_icon_rare_soul_eventB,1,24,True,True,0
+DEADMANSSOUL_STOREITEM_1_NAME,DEADMANSSOUL_STOREITEM_1_DESC,50000678,Day Of The Dead Eddie Soul HR,3,Present,666,1,Day Of The Dead Eddie Soul HR,sl_icon_rare_soul_eventB,1,24,True,True,0
+SCORCHEDWORLDSOUL_STOREITEM_1_NAME,SCORCHEDWORLDSOUL_STOREITEM_1_DESC,50000679,Balor Soul HR,3,Present,666,1,Balor Soul HR,sl_icon_rare_soul_eventB,1,24,True,True,0
+HEARTSEEKERSREVENGESOUL_STOREITEM_1_NAME,HEARTSEEKERSREVENGESOUL_STOREITEM_1_DESC,50000680,Borte Heart Piercer Soul HR,3,Present,666,1,Borte Heart Piercer Soul HR,sl_icon_rare_soul_eventB,1,24,True,True,0
+HEAVENLYSTRIKESSOUL_STOREITEM_1_NAME,HEAVENLYSTRIKESSOUL_STOREITEM_1_DESC,50000681,Warrior Angel Soul HR,3,Present,666,1,Warrior Angel Soul HR,sl_icon_rare_soul_eventB,1,24,True,True,0
+IMMORTALSINNERSSOUL_STOREITEM_1_NAME,IMMORTALSINNERSSOUL_STOREITEM_1_DESC,50000682,X Factor Eddie Soul HR,3,Future,666,1,X Factor Eddie Soul HR,sl_icon_rare_soul_event,1,8,True,True,0
+STORMYBLIZZARDSOUL_STOREITEM_1_NAME,STORMYBLIZZARDSOUL_STOREITEM_1_DESC,50000683,Ice Eddie Soul HR,3,Future,666,1,Ice Eddie Soul HR,sl_icon_rare_soul_event,1,8,True,True,0
+VASTKNOWLEDGESOUL_STOREITEM_1_NAME,VASTKNOWLEDGESOUL_STOREITEM_1_DESC,50000684,Merlin Soul HR,3,Future,666,1,Merlin Soul HR,sl_icon_rare_soul_event,1,8,True,True,0
+INSATIABLEHUNGERSOUL_STOREITEM_1_NAME,INSATIABLEHUNGERSOUL_STOREITEM_1_DESC,50000685,Magus Fomorian Soul HR,3,Future,666,1,Magus Fomorian Soul HR,sl_icon_rare_soul_event,1,8,True,True,0
+CURSEDSANDSSOUL_STOREITEM_1_NAME,CURSEDSANDSSOUL_STOREITEM_1_DESC,50000686,False Gods Eddie Soul HR,3,Future,666,1,False Gods Eddie Soul HR,sl_icon_rare_soul_event,1,8,True,True,0
+ELEMENTALEXPLOSIONSOUL_STOREITEM_1_NAME,ELEMENTALEXPLOSIONSOUL_STOREITEM_1_DESC,50000687,Merlin Eddie Soul HR,3,Future,666,1,Merlin Eddie Soul HR,sl_icon_rare_soul_event,1,8,True,True,0
+POWERFULTRANSFORMATIONSOUL_STOREITEM_1_NAME,POWERFULTRANSFORMATIONSOUL_STOREITEM_1_DESC,50000688,The Nagual Soul HR,3,Past,666,1,The Nagual Soul HR,sl_icon_rare_soul_eventC,1,25,True,True,0
+RIGHTEOUSRETRIBUTIONSOUL_STOREITEM_1_NAME,RIGHTEOUSRETRIBUTIONSOUL_STOREITEM_1_DESC,50000689,King Arthur Eddie Soul HR,3,Past,666,1,King Arthur Eddie Soul HR,sl_icon_rare_soul_eventC,1,25,True,True,0
+PERFECTEDDEFENSESSOUL_STOREITEM_1_NAME,PERFECTEDDEFENSESSOUL_STOREITEM_1_DESC,50000690,Sentinel Knight Soul HR,3,Past,666,1,Sentinel Knight Soul HR,sl_icon_rare_soul_eventC,1,25,True,True,0
+ANGELICSTANCESOUL_STOREITEM_1_NAME,ANGELICSTANCESOUL_STOREITEM_1_DESC,50000691,Sentinel Angel Soul HR,3,Past,666,1,Sentinel Angel Soul HR,sl_icon_rare_soul_eventC,1,25,True,True,0
+RENDINGCLAWSOUL_STOREITEM_1_NAME,RENDINGCLAWSOUL_STOREITEM_1_DESC,50000692,Gunner Skogkatt Soul HR,3,Space,666,1,Gunner Skogkatt Soul HR,sl_icon_rare_soul_eventD,1,26,True,True,0
+EMBRACEDINSANITYSOUL_STOREITEM_1_NAME,EMBRACEDINSANITYSOUL_STOREITEM_1_DESC,50000693,The Edless Horseman Soul HR,3,Space,666,1,The Edless Horseman Soul HR,sl_icon_rare_soul_eventD,1,26,True,True,0
+UNDYINGRESOLVESOUL_STOREITEM_1_NAME,UNDYINGRESOLVESOUL_STOREITEM_1_DESC,50000694,Fomorian Gunner Soul HR,3,Space,666,1,Fomorian Gunner Soul HR,sl_icon_rare_soul_eventD,1,26,True,True,0
+CRUSHINGSTRENGTHSOUL_STOREITEM_1_NAME,CRUSHINGSTRENGTHSOUL_STOREITEM_1_DESC,50000695,The Sphinx Soul HR,3,Space,666,1,The Sphinx Soul HR,sl_icon_rare_soul_eventD,1,26,True,True,0
+HOLYSTRIKESSOUL_STOREITEM_1_NAME,HOLYSTRIKESSOUL_STOREITEM_1_DESC,50000696,Gunner Angel Soul HR,3,Space,666,1,Gunner Angel Soul HR,sl_icon_rare_soul_eventD,1,26,True,True,0
+ROULETTEROUNDSSOUL_STOREITEM_1_NAME,ROULETTEROUNDSSOUL_STOREITEM_1_DESC,50000697,Assassin Woman In Uniform Soul HR,3,Void,666,1,Assassin Woman In Uniform Soul HR,sl_icon_rare_soul_eventE,1,27,True,True,0
+DEADLYEMBRACESOUL_STOREITEM_1_NAME,DEADLYEMBRACESOUL_STOREITEM_1_DESC,50000698,Nephthys Soul HR,3,Void,666,1,Nephthys Soul HR,sl_icon_rare_soul_eventE,1,27,True,True,0
+TWISEDFATESOUL_STOREITEM_1_NAME,TWISEDFATESOUL_STOREITEM_1_DESC,50000699,Morgan Le Fay Soul HR,3,Void,666,1,Morgan Le Fay Soul HR,sl_icon_rare_soul_eventE,1,27,True,True,0
+DIVINESEALSOUL_STOREITEM_1_NAME,DIVINESEALSOUL_STOREITEM_1_DESC,50000700,Assassin Mystic Soul HR,3,Void,666,1,Assassin Mystic Soul HR,sl_icon_rare_soul_eventE,1,27,True,True,0
+RELENTLESSSLAUGHTERSOUL_STOREITEM_1_NAME,RELENTLESSSLAUGHTERSOUL_STOREITEM_1_DESC,50000701,Infinite Dreams Eddie Soul HR,3,Void,666,1,Infinite Dreams Eddie Soul HR,sl_icon_rare_soul_eventE,1,27,True,True,0
+CRUELLYCRAFTEDSOUL_STOREITEM_1_NAME,CRUELLYCRAFTEDSOUL_STOREITEM_1_DESC,50000702,Dark Prophet Soul HR,3,Void,666,1,Dark Prophet Soul HR,sl_icon_rare_soul_eventE,1,27,True,True,0
+BLACKABYSSSOUL_STOREITEM_1_NAME,BLACKABYSSSOUL_STOREITEM_1_DESC,50000703,Dark Le Fay Soul HR,3,Void,666,1,Dark Le Fay Soul HR,sl_icon_rare_soul_eventE,1,27,True,True,0
+BLACKENEDIRONSOUL_STOREITEM_1_NAME,BLACKENEDIRONSOUL_STOREITEM_1_DESC,50000704,Assassin Dark Knight Soul HR,3,Void,666,1,Assassin Dark Knight Soul HR,sl_icon_rare_soul_eventE,1,27,True,True,0
+PATHREVEALEDSOUL_STOREITEM_1_NAME,PATHREVEALEDSOUL_STOREITEM_1_DESC,50000705,Path Revealed Soul,3,None,666,1,Path Revealed Soul,sl_icon_rare_soul_eventF,1,34,True,True,3
+ORACLE_OF_THE_DIFFERENT_WORLD_SOUL_NAME,ORACLE_OF_THE_DIFFERENT_WORLD_SOUL_DESC,50000706,Oracle Of The Different World Soul,5,Future,666,1,Oracle Of The Different World Soul,sl_icon_mythic_magus_soul,3,0,True,True,3
+HARVESTERSOUL_STOREITEM_1_NAME,HARVESTERSOUL_STOREITEM_1_DESC,50000707,Harvester Soul,3,None,666,1,Harvester Soul,sl_icon_rare_soul_eventJ,1,38,True,True,3
+DIFFERENT_WORLD_CARETAKER_SOUL_NAME,DIFFERENT_WORLD_CARETAKER_SOUL_DESC,50000708,Different World Caretaker Soul,5,Future,666,1,Different World Caretaker Soul,sl_icon_mythic_magus_soul,3,0,True,True,3
+GALACTICCOSMOSSOUL_STOREITEM_1_NAME,GALACTICCOSMOSSOUL_STOREITEM_1_DESC,50000709,Galactic Cosmos Soul,3,None,666,1,Galactic Cosmos Soul,sl_icon_rare_soul_eventG,1,35,True,True,3
+DIFFERENT_WORLD_MACHINE_GOD_SOUL_NAME,DIFFERENT_WORLD_MACHINE_GOD_SOUL_DESC,50000710,Different World Machine God Soul,5,Future,666,1,Different World Machine God Soul,sl_icon_mythic_clan_magus_soul,3,41,True,True,3
+DIFFERENTSOUL_STOREITEM_1_NAME,DIFFERENTSOUL_STOREITEM_1_DESC,50000711,Different Soul,3,None,666,1,Different Soul,sl_icon_rare_soul_eventD,1,26,True,True,3
+ROBO_SCOUT_SOUL_NAME,ROBO_SCOUT_SOUL_DESC,50000712,Robo Scout Soul,3,None,666,1,Robo Scout Soul,sl_icon_holy_soul,1,17,True,True,3
+AGENT_B_GALACTIC_OPERATIVE_SOUL_NAME,AGENT_B_GALACTIC_OPERATIVE_SOUL_DESC,50000713,Agent B Galactic Operative Soul,5,Void,666,1,Agent B Galactic Operative Soul,sl_icon_mythic_assassin_soul,3,22,True,True,3
+ONI_KANNUSHI_SOUL_NAME,ONI_KANNUSHI_SOUL_DESC,50000714,Oni Kannushi Soul,5,Future,666,1,Oni Kannushi Soul,sl_icon_rare_soul_magus,1,0,True,True,3
+MARKEDFORDEATHSOUL_STOREITEM_1_NAME,MARKEDFORDEATHSOUL_STOREITEM_1_DESC,50000715,Marked For Death Soul,3,None,666,1,Marked For Death Soul,sl_icon_rare_soul_eventC,1,25,True,True,3
+RONIN_YUREI_SOUL_NAME,RONIN_YUREI_SOUL_DESC,50000716,Ronin Yurei Soul,5,Past,666,1,Ronin Yurei Soul,sl_icon_mythic_sentinel_soul,3,1,True,True,3
+BANISHEDSOUL_STOREITEM_1_NAME,BANISHEDSOUL_STOREITEM_1_DESC,50000717,Banished Soul,3,None,666,1,Banished Soul,sl_icon_rare_soul_eventI,1,37,True,True,3
+SHOGUN_PRINCE_KOREYASU_SOUL_NAME,SHOGUN_PRINCE_KOREYASU_SOUL_DESC,50000718,Shogun Prince Koreyasu Soul,5,Present,666,1,Shogun Prince Koreyasu Soul,sl_icon_mythic_clan_warrior_soul,3,39,True,True,3
+DEMONSSOUL_STOREITEM_1_NAME,DEMONSSOUL_STOREITEM_1_DESC,50000719,Demons Soul,3,None,666,1,Demons Soul,sl_icon_rare_soul_eventF,1,34,True,True,3
+ONI_MONGOL_WARRIOR_SOUL_NAME,ONI_MONGOL_WARRIOR_SOUL_DESC,50000720,Oni Mongol Warrior Soul,5,Present,666,1,Oni Mongol Warrior Soul,sl_icon_mythic_warrior_soul,3,2,True,True,3
+STRATEGICSOUL_STOREITEM_1_NAME,STRATEGICSOUL_STOREITEM_1_DESC,50000721,Strategic Soul,3,None,666,1,Strategic Soul,sl_icon_rare_soul_eventH,1,36,True,True,3
+SENJUTSU_EDDIE_SOUL_NAME,SENJUTSU_EDDIE_SOUL_DESC,50000722,Senjutsu Eddie Soul,5,Void,666,1,Senjutsu Eddie Soul,sl_icon_mythic_assassin_soul,3,22,True,True,3
+SEPTEMBER_SHINOBI_SOUL_NAME,SEPTEMBER_SHINOBI_SOUL_DESC,50000723,September Shinobi Soul,4,None,666,1,September Shinobi Soul,sl_icon_legendary_mythic_soul,2,20,True,True,3
+CORRUPTEDSOUL_STOREITEM_1_NAME,CORRUPTEDSOUL_STOREITEM_1_DESC,50000724,Corrupted Soul,3,None,666,1,Corrupted Soul,sl_icon_rare_soul_eventB,1,24,True,True,3
+SUPREME_COMMANDER_ARAKHAN_SOUL_NAME,SUPREME_COMMANDER_ARAKHAN_SOUL_DESC,50000725,Supreme Commander Arakhan Soul,5,Present,666,1,Supreme Commander Arakhan Soul,sl_icon_mythic_warrior_soul,3,2,True,True,3
+CIRCLEOFFIRESOUL_STOREITEM_1_NAME,CIRCLEOFFIRESOUL_STOREITEM_1_DESC,50000726,Circle Of Fire Soul,3,None,666,1,Circle Of Fire Soul,sl_icon_rare_soul_eventJ,1,38,True,True,3
+DANCER_OF_DEATH_SOUL_NAME,DANCER_OF_DEATH_SOUL_DESC,50000727,Dancer Of Death Soul,5,Future,666,1,Dancer Of Death Soul,sl_icon_mythic_magus_soul,3,0,True,True,3
+MOONLIGHTSOUL_STOREITEM_1_NAME,MOONLIGHTSOUL_STOREITEM_1_DESC,50000728,Moonlight Soul,3,None,666,1,Moonlight Soul,sl_icon_rare_soul_eventB,1,24,True,True,3
+CARDINAL_IMMORTUS_SOUL_NAME,CARDINAL_IMMORTUS_SOUL_DESC,50000729,Cardinal Immortus Soul,5,Past,666,1,Cardinal Immortus Soul,sl_icon_mythic_sentinel_soul,3,1,True,True,3
+UNENDINGPERFORMANCESOUL_STOREITEM_1_NAME,UNENDINGPERFORMANCESOUL_STOREITEM_1_DESC,50000730,Unending Performance Soul,3,None,666,1,Unending Performance Soul,sl_icon_rare_soul_eventC,1,25,True,True,3
+ASSASSIN_PLAGUE_DANCER_SOUL_NAME,ASSASSIN_PLAGUE_DANCER_SOUL_DESC,50000731,Assassin Plague Dancer Soul,5,Void,666,1,Assassin Plague Dancer Soul,sl_icon_mythic_assassin_soul,3,22,True,True,3
+RAGNAR_LOTHBROK_SOUL_NAME,RAGNAR_LOTHBROK_SOUL_DESC,50000732,Ragnar Lothbrok Soul,5,Past,666,1,Ragnar Lothbrok Soul,sl_icon_mythic_sentinel_soul,3,1,True,True,1
+TRICKORTREAT2021SOUL_STOREITEM_1_NAME,TRICKORTREAT2021SOUL_STOREITEM_1_DESC,50000733,Trick Or Treat 2021 Soul,2,None,666,1,Trick Or Treat 2021 Soul,sl_icon_common_soul_silver,0,20,True,True,3
+HALLOWEEN2021SOUL_STOREITEM_1_NAME,HALLOWEEN2021SOUL_STOREITEM_1_DESC,50000734,Halloween 2021 Soul,3,None,666,1,Halloween 2021 Soul,sl_icon_hallow_soul,1,12,True,True,3
+HALLOWEEN2021MYTHICALSOUL_NAME,HALLOWEEN2021MYTHICALSOUL_DESC,50000735,Halloween 2021 Mythical Soul,5,None,666,1,Halloween 2021 Mythical Soul,sl_icon_mythic_hallow_soul,3,12,True,True,3
+FEAR_TO_ETERNITY_EDDIE_SOUL_NAME,FEAR_TO_ETERNITY_EDDIE_SOUL_DESC,50000736,Fear To Eternity Eddie Soul,5,Future,666,1,Fear To Eternity Eddie Soul,sl_icon_mythic_clan_assassin_soul,3,43,True,True,3
+CHAMPION_OF_AVALON_EDDIE_SOUL_NAME,CHAMPION_OF_AVALON_EDDIE_SOUL_DESC,50000737,Champion Of Avalon Eddie Soul,5,Space,666,1,Champion Of Avalon Eddie Soul,sl_icon_mythic_gunner_soul,3,3,True,True,1
+SHATTEREDSANCTUMSOUL_STOREITEM_1_NAME,SHATTEREDSANCTUMSOUL_STOREITEM_1_DESC,50000738,Shattered Sanctum Soul,3,None,666,1,Shattered Sanctum Soul,sl_icon_rare_soul_eventG,1,35,True,True,3
+DARK_UNMAKER_GABRIEL_SOUL_NAME,DARK_UNMAKER_GABRIEL_SOUL_DESC,50000739,Dark Unmaker Gabriel Soul,5,Void,666,1,Dark Unmaker Gabriel Soul,sl_icon_mythic_assassin_soul,3,22,True,True,3
+DARKAVALONIANSOUL_NAME,DARKAVALONIANSOUL_DESC,50000740,Dark Avalonian Soul,5,None,666,1,Dark Avalonian Soul,sl_icon_mythic_eternal_soul,3,11,True,True,3
+HIEROPHANTSOUL_NAME,HIEROPHANTSOUL_DESC,50000741,Hierophant Soul C,4,None,666,1,Hierophant Soul C,sl_icon_legendary_weird_soul,2,15,True,True,3
+CALAVERASSOUL_STOREITEM_1_NAME,CALAVERASSOUL_STOREITEM_1_DESC,50000742,Calaveras Soul,3,None,666,1,Calaveras Soul,sl_icon_rare_soul_eventI,1,37,True,True,3
+CATRINA_INFIERNO_SOUL_NAME,CATRINA_INFIERNO_SOUL_DESC,50000743,Catrina Infierno Soul,5,Future,666,1,Catrina Infierno Soul,sl_icon_mythic_magus_soul,3,0,True,True,3
+HEMORRHAGESOUL_STOREITEM_1_NAME,HEMORRHAGESOUL_STOREITEM_1_DESC,50000744,Hemorrhage Soul,3,None,666,1,Hemorrhage Soul,sl_icon_rare_soul_eventF,1,34,True,True,3
+CHUPACABRA_SOUL_NAME,CHUPACABRA_SOUL_DESC,50000745,Chupacabra Soul,5,Void,666,1,Chupacabra Soul,sl_icon_mythic_assassin_soul,3,22,True,True,3
+DEPARTEDSOUL_STOREITEM_1_NAME,DEPARTEDSOUL_STOREITEM_1_DESC,50000746,Departed Soul,3,None,666,1,Departed Soul,sl_icon_rare_soul_eventD,1,26,True,True,3
+HIMNO_DE_LOS_MUERTOS_EDDIE_SOUL_NAME,HIMNO_DE_LOS_MUERTOS_EDDIE_SOUL_DESC,50000747,Himno De Los Muertos Eddie Soul,5,Past,666,1,Himno De Los Muertos Eddie Soul,sl_icon_mythic_sentinel_soul,3,1,True,True,3
+ASSASSIN_DARK_ANGEL_SOUL_NAME,ASSASSIN_DARK_ANGEL_SOUL_DESC,50000748,Assassin Dark Angel Soul,5,Void,666,1,Assassin Dark Angel Soul,sl_icon_mythic_assassin_soul,3,22,True,True,3
+CYBERSOUL_STOREITEM_1_NAME,CYBERSOUL_STOREITEM_1_DESC,50000749,Cyber Soul,3,None,666,1,Cyber Soul,sl_icon_rare_soul_eventE,1,27,True,True,3
+STORM_RIDER_CYBORG_EDDIE_SOUL_NAME,STORM_RIDER_CYBORG_EDDIE_SOUL_DESC,50000750,Storm Rider Cyborg Eddie Soul,5,Space,666,1,Storm Rider Cyborg Eddie Soul,sl_icon_mythic_gunner_soul,3,3,True,True,3
+KORSKAL_A_STRANGER_IN_TIME_SOUL_NAME,KORSKAL_A_STRANGER_IN_TIME_SOUL_DESC,50000751,Korskal A Stranger In Time Soul,5,Void,666,1,Korskal A Stranger In Time Soul,sl_icon_mythic_assassin_soul,3,22,True,True,3
+BRUISERSOUL_STOREITEM_1_NAME,BRUISERSOUL_STOREITEM_1_DESC,50000752,Bruiser Soul,3,None,666,1,Bruiser Soul,sl_icon_rare_soul_eventH,1,36,True,True,3
+ROGAR_A_STRANGER_IN_TIME_SOUL_NAME,ROGAR_A_STRANGER_IN_TIME_SOUL_DESC,50000753,Rogar A Stranger In Time Soul,5,Present,666,1,Rogar A Stranger In Time Soul,sl_icon_mythic_warrior_soul,3,2,True,True,3
+CORRUPTEDSHADOWSSOUL_STOREITEM_1_NAME,CORRUPTEDSHADOWSSOUL_STOREITEM_1_DESC,50000754,Corrupted Shadows Soul,3,None,666,1,Corrupted Shadows Soul,sl_icon_rare_soul_eventJ,1,38,True,True,3
+ETERANLLY_DAMNED_SOUL_NAME,ETERANLLY_DAMNED_SOUL_DESC,50000755,Eternally Damned Soul,5,Present,666,1,Eternally Damned Soul,sl_icon_mythic_warriormagus_soul,3,46,True,True,3
+WICKEDSOUL_STOREITEM_1_NAME,WICKEDSOUL_STOREITEM_1_DESC,50000756,Wicked Soul,3,None,666,1,Wicked Soul,sl_icon_rare_soul_eventG,1,35,True,True,3
+THE_HAPPY_HOLIBEAST_SOUL_NAME,THE_HAPPY_HOLIBEAST_SOUL_DESC,50000757,The Happy Holibeast Soul,5,Void,666,1,The Happy Holibeast Soul,sl_icon_mythic_assassin_soul,3,22,True,True,3
+MAGUS_KRAMPUS_SOUL_NAME,MAGUS_KRAMPUS_SOUL_DESC,50000758,Magus Krampus Soul,5,Future,666,1,Magus Krampus Soul,sl_icon_mythic_magus_soul,3,0,True,True,3
+SINISTERSCHEMESSOUL_STOREITEM_1_NAME,SINISTERSCHEMESSOUL_STOREITEM_1_DESC,50000759,Sinister Schemes Soul,3,None,666,1,Sinister Schemes Soul,sl_icon_rare_soul_eventI,1,37,True,True,3
+DARK_ADVENT_LUCIFER_SOUL_NAME,DARK_ADVENT_LUCIFER_SOUL_DESC,50000760,Dark Advent Lucifer Soul,5,Present,666,1,Dark Advent Lucifer Soul,sl_icon_mythic_warrior_soul,3,2,True,True,3
+WINTERS_GUARDIAN_RAGNAR_SOUL_NAME,WINTERS_GUARDIAN_RAGNAR_SOUL_DESC,50000761,Winters Guardian Ragnar Soul,5,Past,666,1,Winters Guardian Ragnar Soul,sl_icon_rare_soul_sentinel,1,1,True,True,3
+THE_ICY_ABYSS_KEY_SOUL_NAME,THE_ICY_ABYSS_KEY_SOUL_DESC,50000762,The Icy Abyss Key Soul,3,None,666,1,The Icy Abyss Key Soul,KeyDungeonK_Christmas,5,14,False,False,12
+CHRISTMAS_2021_SOUL_STOREITEM_1_NAME,CHRISTMAS_2021_SOUL_STOREITEM_1_DESC,50000763,Christmas 2021 Soul,3,None,666,1,Christmas 2021 Soul,sl_icon_xmas_soul,1,14,True,True,3
+CHRISTMAS_2021_MYTHICAL_SOUL_NAME,CHRISTMAS_2021_MYTHICAL_SOUL_DESC,50000764,Christmas 2021 Mythical Soul,5,None,666,1,Christmas 2021 Mythical Soul,sl_icon_mythic_xmas_soul,3,14,True,True,3
+DARK_ADVENT_LILITH_SOUL_NAME,DARK_ADVENT_LILITH_SOUL_DESC,50000765,Dark Advent Lilith Soul,5,Void,666,1,Dark Advent Lilith Soul,sl_icon_mythic_assassincosmic_soul,3,44,True,True,3
+SANTA_CLAWS_AND_COMET_SOUL_NAME,SANTA_CLAWS_AND_COMET_SOUL_DESC,50000766,Santa Claws And Comet Soul,5,Void,666,1,Santa Claws And Comet Soul,sl_icon_mythic_assassin_soul,3,22,True,True,3
+FRIGHTENINGSOUL_STOREITEM_1_NAME,FRIGHTENINGSOUL_STOREITEM_1_DESC,50000767,Frightening Soul,3,None,666,1,Frightening Soul,sl_icon_rare_soul_eventC,1,25,True,True,3
+GHOST_OF_CHRISTMAS_SPIRIT_SOUL_NAME,GHOST_OF_CHRISTMAS_SPIRIT_SOUL_DESC,50000768,Ghost Of Christmas Spirit Soul,5,Space,666,1,Ghost Of Christmas Spirit Soul,sl_icon_mythic_gunner_soul,3,3,True,True,3
+FIRSTFOOTINGSOUL_STOREITEM_1_NAME,FIRSTFOOTINGSOUL_STOREITEM_1_DESC,50000769,First Footing Soul,3,None,666,1,First Footing Soul,sl_icon_rare_soul_eventF,1,34,True,True,3
+HOGMANAY_EDDIE_SOUL_NAME,HOGMANAY_EDDIE_SOUL_DESC,50000770,Hogmanay Eddie Soul,5,Present,666,1,Hogmanay Eddie Soul,sl_icon_mythic_warrior_soul,3,2,True,True,3
+HIREDGUNSOUL_STOREITEM_1_NAME,HIREDGUNSOUL_STOREITEM_1_DESC,50000771,Hired Gun Soul,3,None,666,1,Hired Gun Soul,sl_icon_rare_soul_eventB,1,24,True,True,3
+WARRIOR_MERCENARY_VANGUARD_SOUL_NAME,WARRIOR_MERCENARY_VANGUARD_SOUL_DESC,50000772,Warrior Mercenary Vanguard Soul,5,Present,666,1,Warrior Mercenary Vanguard Soul,sl_icon_mythic_warrior_soul,3,2,True,True,3
+UNBALANCEDSOUL_STOREITEM_1_NAME,UNBALANCEDSOUL_STOREITEM_1_DESC,50000773,Unbalanced Soul,3,None,666,1,Unbalanced Soul,sl_icon_rare_soul_event,1,8,True,True,3
+BELSHAZZAR_SOUL_NAME,BELSHAZZAR_SOUL_DESC,50000774,Belshazzar Soul,5,Future,666,1,Belshazzar Soul,sl_icon_mythic_magus_soul,3,0,True,True,3
+BURNINGSKYSOUL_STOREITEM_1_NAME,BURNINGSKYSOUL_STOREITEM_1_DESC,50000775,Burning Sky Soul,3,None,666,1,Burning Sky Soul,sl_icon_rare_soul_eventD,1,26,True,True,3
+THE_STORM_HERALD_SOUL_NAME,THE_STORM_HERALD_SOUL_DESC,50000776,The Storm Herald Soul,5,Future,666,1,The Storm Herald Soul,sl_icon_mythic_clan_magus_soul,3,41,True,True,3
+SENTINEL_MERCENARY_VANGUARD_SOUL_NAME,SENTINEL_MERCENARY_VANGUARD_SOUL_DESC,50000777,Sentinel Mercenary Vanguard Soul,5,Past,666,1,Sentinel Mercenary Vanguard Soul,sl_icon_mythic_sentinel_soul,3,1,True,True,3
+CELESTIALBEASTSOUL_STOREITEM_1_NAME,CELESTIALBEASTSOUL_STOREITEM_1_DESC,50000778,Celestial Beast Soul,3,None,666,1,Celestial Beast Soul,sl_icon_rare_soul_eventE,1,27,True,True,3
+GUOTIN_SOUL_NAME,GUOTIN_SOUL_DESC,50000779,Guotin Soul,5,Present,666,1,Guotin Soul,sl_icon_mythic_clan_warrior_soul,3,39,True,True,3
+CORPORATESOUL_STOREITEM_1_NAME,CORPORATESOUL_STOREITEM_1_DESC,50000780,Corporate Soul,3,None,666,1,Corporate Soul,sl_icon_rare_soul_eventH,1,36,True,True,3
+BRIAN_KEK_CEO_SOUL_NAME,BRIAN_KEK_CEO_SOUL_DESC,50000781,Brian Kek CEO Soul,5,Space,666,1,Brian Kek CEO Soul,sl_icon_mythic_gunner_soul,3,3,True,True,3
+WOMAN_IN_UNIFORM_SOUL_NAME,WOMAN_IN_UNIFORM_SOUL_DESC,50000782,Woman In Uniform Soul,4,None,666,1,Woman In Uniform Soul,sl_icon_aqua_legendary_soul,2,31,True,True,3
+PASSIONATESOUL_STOREITEM_1_NAME,PASSIONATESOUL_STOREITEM_1_DESC,50000783,Passionate Soul,3,None,666,1,Passionate Soul,sl_icon_rare_soul_eventJ,1,38,True,True,3
+HEART_PIERCER_ANGEL_SOUL_NAME,HEART_PIERCER_ANGEL_SOUL_DESC,50000784,Heart Piercer Angel Soul,5,Void,666,1,Heart Piercer Angel Soul,sl_icon_mythic_assassin_soul,3,22,True,True,3
+HIVEMINDSOUL_STOREITEM_1_NAME,HIVEMINDSOUL_STOREITEM_1_DESC,50000785,Hive Mind Soul,3,None,666,1,Hive Mind Soul,sl_icon_rare_soul_eventI,1,37,True,True,3
+CRITTEX_OVERSEER_SOUL_NAME,CRITTEX_OVERSEER_SOUL_DESC,50000786,Crittex Overseer Soul,5,Future,666,1,Crittex Overseer Soul,sl_icon_mythic_magus_soul,3,0,True,True,3
+FIERYCHASMSOUL_STOREITEM_1_NAME,FIERYCHASMSOUL_STOREITEM_1_DESC,50000787,Fiery Chasm Soul,3,None,666,1,Fiery Chasm Soul,sl_icon_rare_soul_eventG,1,35,True,True,3
+STEWARD_OF_ASMODEUS_SOUL_NAME,STEWARD_OF_ASMODEUS_SOUL_DESC,50000788,Steward Of Asmodeus Soul,5,Present,666,1,Steward Of Asmodeus Soul,sl_icon_mythic_warrior_soul,3,2,True,True,3
+LUCKYSOUL_STOREITEM_1_NAME,LUCKYSOUL_STOREITEM_1_DESC,50000789,Lucky Soul,3,None,666,1,Lucky Soul,sl_icon_rare_soul_eventF,1,34,True,True,3
+LEPRECOUNT_SOUL_NAME,LEPRECOUNT_SOUL_DESC,50000790,Leprecount Soul,5,Past,666,1,Leprecount Soul,sl_icon_mythic_sentinel_soul,3,1,True,True,3
+BLACKHOLESOUL_STOREITEM_1_NAME,BLACKHOLESOUL_STOREITEM_1_DESC,50000791,Black Hole Soul,3,None,666,1,Black Hole Soul,sl_icon_rare_soul_event,1,8,True,True,3
+COSMIC_COTD_SOUL_NAME,COSMIC_COTD_SOUL_DESC,50000792,Cosmic Child Of The Damned Soul,5,Future,666,1,Cosmic Child Of The Damned Soul,sl_icon_mythic_clan_magus_soul,3,41,True,True,3
+DAIKI_SOUL_NAME,DAIKI_SOUL_DESC,50000793,King of White Daiki Soul,5,Space,666,1,King of White Daiki Soul,sl_icon_gun_soul,1,3,True,True,3
+SPECTRALSOUL_STOREITEM_1_NAME,SPECTRALSOUL_STOREITEM_1_DESC,50000794,Spectral Soul,3,None,666,1,Spectral Soul,sl_icon_rare_soul_eventH,1,36,True,True,3
+IRREDEEMABLESOUL_STOREITEM_1_NAME,IRREDEEMABLESOUL_STOREITEM_1_DESC,50000795,Irredeemable Soul,3,None,666,1,Irredeemable Soul,sl_icon_rare_soul_eventC,1,25,True,True,3
+TOTAL_ECLIPSE_EDDIE_SOUL_NAME,TOTAL_ECLIPSE_EDDIE_SOUL_DESC,50000796,Total Eclipse Eddie Soul,5,Void,666,1,Total Eclipse Eddie Soul,sl_icon_mythic_clan_assassin_soul,3,43,True,True,3
+SAINT_PATRICK_SOUL_NAME,SAINT_PATRICK_SOUL_DESC,50000797,Saint Patrick Soul,5,Past,666,1,Saint Patrick Soul,sl_icon_mythic_sentinel_soul,3,1,True,True,0
+TIMEWORN_SOUL_NAME,TIMEWORN_SOUL_DESC,50000798,Time Worn Soul,3,None,666,1,Time Worn Soul,sl_icon_dark_soul,1,23,True,True,0
+SUNANDMOONSOUL_STOREITEM_1_NAME,SUNANDMOONSOUL_STOREITEM_1_DESC,50000799,Sun And Moon Soul,3,None,666,1,Sun And Moon Soul,sl_icon_rare_soul_eventD,1,26,True,True,3
+MUISCA_PRIEST_EDDIE_SOUL_NAME,MUISCA_PRIEST_EDDIE_SOUL_DESC,50000800,Muisca Priest Eddie Soul,5,Void,666,1,Muisca Priest Eddie Soul,sl_icon_mythic_sentinel_soul,3,1,True,True,3
+FOOLSSOUL_STOREITEM_1_NAME,FOOLSSOUL_STOREITEM_1_DESC,50000801,Fools Soul,3,None,666,1,Fools Soul,sl_icon_rare_soul_eventB,1,24,True,True,3
+SHY_HAROLD_SOUL_NAME,SHY_HAROLD_SOUL_DESC,50000802,Shy Harold Soul,1,Present,666,1,Shy Harold Soul,sl_icon_common_soul_warrior,0,2,True,True,3
+BAMBOOZLED_SOUL_NAME,BAMBOOZLED_SOUL_DESC,50000803,Bamboozled Soul,2,None,666,1,Bamboozled Soul,sl_icon_common_soul_bronze,0,19,True,True,3
+DAYBREAKSOUL_STOREITEM_1_NAME,DAYBREAKSOUL_STOREITEM_1_DESC,50000804,Daybreak Soul,3,None,666,1,Daybreak Soul,sl_icon_rare_soul_eventE,1,27,True,True,3
+EOSTRE_SPRINGS_ANGEL_SOUL_NAME,EOSTRE_SPRINGS_ANGEL_SOUL_DESC,50000805,Eostre Springs Angel Soul,5,Future,666,1,Eostre Springs Angel Soul,sl_icon_mythic_clan_magus_soul,3,41,True,True,3
+BLOODIEDFANGSSOUL_STOREITEM_1_NAME,BLOODIEDFANGSSOUL_STOREITEM_1_DESC,50000806,Bloodied Fangs Soul,3,None,666,1,Bloodied Fangs Soul,sl_icon_rare_soul_eventI,1,37,True,True,3
+EASTER_RABID_SOUL_NAME,EASTER_RABID_SOUL_DESC,50000807,Easter Rabid Soul,5,Void,666,1,Easter Rabid Soul,sl_icon_mythic_assassin_soul,3,22,True,True,3
+TRANSFORMATIVESOUL_STOREITEM_1_NAME,TRANSFORMATIVESOUL_STOREITEM_1_DESC,50000808,Transformative Soul,3,None,666,1,Transformative Soul,sl_icon_rare_soul_eventG,1,35,True,True,3
+DJ_ESTER_VILE_SOUL_NAME,DJ_ESTER_VILE_SOUL_DESC,50000809,DJ Ester Vile Soul,5,Space,666,1,DJ Ester Vile Soul,sl_icon_mythic_gunner_soul,3,3,True,True,3
+HOUSE_OF_ED_KEY_SOUL_NAME,HOUSE_OF_ED_KEY_SOUL_DESC,50000810,House Of Ed Key Soul,3,None,666,1,House Of Ed Key Soul,keyDungeonKAprilFools,5,36,False,False,12
+DARKNESSFILLEDSOUL_STOREITEM_1_NAME,DARKNESSFILLEDSOUL_STOREITEM_1_DESC,50000811,Darkness Filled Soul,3,None,666,1,Darkness Filled Soul,sl_icon_rare_soul_eventF,1,34,True,True,3
+WARRIOR_DARK_ANGEL_SOUL_NAME,WARRIOR_DARK_ANGEL_SOUL_DESC,50000812,Warrior Dark Angel Soul,5,Present,666,1,Warrior Dark Angel Soul,sl_icon_mythic_void_soul,3,18,True,True,3
+HATREDANDFEARSOUL_STOREITEM_1_NAME,HATREDANDFEARSOUL_STOREITEM_1_DESC,50000813,Hatred And Fear Soul,3,None,666,1,Hatred And Fear Soul,sl_icon_rare_soul_eventJ,1,38,True,True,3
+MISERYS_FIEND_SOUL_NAME,MISERYS_FIEND_SOUL_DESC,50000814,Miserys Fiend Soul,5,Future,666,1,Miserys Fiend Soul,sl_icon_mythic_magus_soul,3,0,True,True,3
+BEASTIALSOUL_STOREITEM_1_NAME,BEASTIALSOUL_STOREITEM_1_DESC,50000815,Beastial Soul,3,None,666,1,Beastial Soul,sl_icon_rare_soul_eventH,1,36,True,True,3
+GRAYCLAW_BEAST_GUARDIAN_SOUL_NAME,GRAYCLAW_BEAST_GUARDIAN_SOUL_DESC,50000816,Grayclaw Beast Guardian Soul,5,Past,666,1,Grayclaw Beast Guardian Soul,sl_icon_mythic_sentinel_soul,3,1,True,True,3
+DESPERATECARESSSOUL_STOREITEM_1_NAME,DESPERATECARESSSOUL_STOREITEM_1_DESC,50000817,Desperate Caress Soul,3,None,666,1,Desperate Caress Soul,sl_icon_rare_soul_eventC,1,25,True,True,3
+WASTED_LOVE_SOUL_NAME,WASTED_LOVE_SOUL_DESC,50000818,Wasted Love Soul,5,Void,666,1,Wasted Love Soul,sl_icon_mythic_assassin_soul,3,22,True,True,3
+IMMORTAL2022SOUL_STOREITEM_1_NAME,IMMORTAL2022SOUL_STOREITEM_1_DESC,50000819,Immortal 2022 Soul,3,None,666,1,Immortal 2022 Soul,sl_icon_immortal_soul,1,10,True,True,3
+MYTHICALIMMORTAL2022_SOUL_NAME,MYTHICALIMMORTAL2022_SOUL_DESC,50000820,Mythical Immortal 2022 Soul,5,None,666,1,Mythical Immortal 2022 Soul,sl_icon_mythic_immortal_soul,3,10,True,True,3
+FIRSTMOVESOUL_STOREITEM_1_NAME,FIRSTMOVESOUL_STOREITEM_1_DESC,50000821,First Move Soul,3,None,666,1,First Move Soul,sl_icon_rare_soul_eventI,1,37,True,True,3
+ROOK_OF_BLACK_SOUL_NAME,ROOK_OF_BLACK_SOUL_DESC,50000822,Rook Of Black Soul,5,Void,666,1,Rook Of Black Soul,sl_icon_mythic_assassin_soul,3,22,True,True,3
+EQUESTRIANSOUL_STOREITEM_1_NAME,EQUESTRIANSOUL_STOREITEM_1_DESC,50000823,Equestrian Soul,3,None,666,1,Equestrian Soul,sl_icon_rare_soul_eventD,1,26,True,True,3
+KNIGHT_OF_WHITE_SOUL_NAME,KNIGHT_OF_WHITE_SOUL_DESC,50000824,Knight Of White Soul,5,Past,666,1,Knight Of White Soul,sl_icon_mythic_sentinel_soul,3,1,True,True,3
+AMBITIOUSSOUL_STOREITEM_1_NAME,AMBITIOUSSOUL_STOREITEM_1_DESC,50000825,Ambitious Soul,3,None,666,1,Ambitious Soul,sl_icon_rare_soul_eventB,1,24,True,True,3
+SUNRISE_SENJUTSU_EDDIE_SOUL_NAME,SUNRISE_SENJUTSU_EDDIE_SOUL_DESC,50000826,Sunrise Senjutsu Eddie Soul,5,Space,666,1,Sunrise Senjutsu Eddie Soul,sl_icon_mythic_clan_gunner_soul,3,42,True,True,3
+FOOTSOLDIERSOUL_STOREITEM_1_NAME,FOOTSOLDIERSOUL_STOREITEM_1_DESC,50000827,Foot Soldier Soul,3,None,666,1,Foot Soldier Soul,sl_icon_rare_soul_eventG,1,35,True,True,3
+PAWN_OF_WHITE_SOUL_NAME,PAWN_OF_WHITE_SOUL_DESC,50000828,Pawn Of White Soul,5,Present,666,1,Pawn Of White Soul,sl_icon_mythic_warrior_soul,3,2,True,True,3
+CAPTUREDSOUL_STOREITEM_1_NAME,CAPTUREDSOUL_STOREITEM_1_DESC,50000829,Captured Soul,3,None,666,1,Captured Soul,sl_icon_rare_soul_eventE,1,27,True,True,3
+STRATEGO_EDDIE_SOUL_NAME,STRATEGO_EDDIE_SOUL_DESC,50000830,Stratego Eddie Soul,5,Void,666,1,Stratego Eddie Soul,sl_icon_mythic_clan_assassin_soul,3,43,True,True,3
+REPRISALSOUL_STOREITEM_1_NAME,REPRISALSOUL_STOREITEM_1_DESC,50000831,Reprisal Soul,3,None,666,1,Reprisal Soul,sl_icon_rare_soul_eventF,1,34,True,True,3
+SILVER_GENERAL_OF_BLACK_SOUL_NAME,SILVER_GENERAL_OF_BLACK_SOUL_DESC,50000832,Silver General Of Black Soul,5,Space,666,1,Silver General Of Black Soul,sl_icon_mythic_gunner_soul,3,3,True,True,3
+TAKESHI_SOUL_NAME,TAKESHI_SOUL_DESC,50000833,King Of Black Takeshi Soul,5,Void,666,1,King Of Black Takeshi Soul,sl_icon_assassin_soul,1,22,True,True,3
+ANNIVERSARY2022SOUL_STOREITEM_1_NAME,ANNIVERSARY2022SOUL_STOREITEM_1_DESC,50000834,Anniversary 6 Soul,3,None,666,1,Anniversary 6 Soul,sl_icon_rare_soul_event,1,8,True,True,3
+ANNIVERSARY2022MYTHICSOUL_NAME,ANNIVERSARY2022MYTHICSOUL_DESC,50000835,Anniversary 6 Mythic Soul,5,None,666,1,Anniversary 6 Mythic Soul,sl_icon_aqua_mythic_soul,3,31,True,True,3
+ABYSSSOUL_STOREITEM_1_NAME,ABYSSSOUL_STOREITEM_1_DESC,50000836,Abyss Soul,3,None,666,1,Abyss Soul,sl_icon_rare_soul_eventH,1,36,True,True,3
+DEMON_PRINCE_ASMODEUS_SOUL_NAME,DEMON_PRINCE_ASMODEUS_SOUL_DESC,50000837,Demon Prince Asmodeus Soul,5,Future,666,1,Demon Prince Asmodeus Soul,sl_icon_mythic_magus_soul,3,0,True,True,3
+ANARCHY_SOUL_NAME,ANARCHY_SOUL_DESC,50000838,Anarchy Soul,4,None,666,1,Anarchy Soul,sl_icon_4star_holy_soul,4,17,True,True,3
+INEVITABLESOUL_STOREITEM_1_NAME,INEVITABLESOUL_STOREITEM_1_DESC,50000839,Inevitable Soul,3,None,666,1,Inevitable Soul,sl_icon_rare_soul_eventJ,1,38,True,True,3
+PAWN_OF_BLACK_SOUL_NAME,PAWN_OF_BLACK_SOUL_DESC,50000840,Pawn Of Black Soul,5,Present,666,1,Pawn Of Black Soul,sl_icon_mythic_warrior_soul,3,2,True,True,3
+HEAVENLYSOUL_STOREITEM_1_NAME,HEAVENLYSOUL_STOREITEM_1_DESC,50000841,Heavenly Soul,3,None,666,1,Heavenly Soul,sl_icon_rare_soul_eventC,1,25,True,True,3
+YUFEI_SOUL_NAME,YUFEI_SOUL_DESC,50000842,Yufei Soul,5,Void,666,1,Yufei Soul,sl_icon_mythic_clan_assassin_soul,3,43,True,True,3
+STRIGIDAESOUL_STOREITEM_1_NAME,STRIGIDAESOUL_STOREITEM_1_DESC,50000843,Strigidae Soul,3,None,666,1,Strigidae Soul,sl_icon_rare_soul_eventI,1,37,True,True,3
+OWL_KING_SOUL_NAME,OWL_KING_SOUL_DESC,50000844,Owl King Soul,5,Future,666,1,Owl King Soul,sl_icon_mythic_magus_soul,3,0,True,True,3
+STORMINGSOUL_STOREITEM_1_NAME,STORMINGSOUL_STOREITEM_1_DESC,50000845,Storming Soul,3,None,666,1,Storming Soul,sl_icon_rare_soul_eventD,1,26,True,True,3
+STORM_RIDER_SHAMAN_EDDIE_SOUL_NAME,STORM_RIDER_SHAMAN_EDDIE_SOUL_DESC,50000846,Storm Rider Shaman Eddie Soul,5,Present,666,1,Storm Rider Shaman Eddie Soul,sl_icon_mythic_warrior_soul,3,2,True,True,3
+WARPATHSOUL_STOREITEM_1_NAME,WARPATHSOUL_STOREITEM_1_DESC,50000847,Warpath Soul,3,None,666,1,Warpath Soul,sl_icon_rare_soul_eventB,1,24,True,True,3
+PAN_ELDER_CARETAKER_SOUL_NAME,PAN_ELDER_CARETAKER_SOUL_DESC,50000848,Pan Elder Caretaker Soul,5,Past,666,1,Pan Elder Caretaker Soul,sl_icon_mythic_sentinel_soul,3,1,True,True,3
+LOCKEDANDLOADEDSOUL_STOREITEM_1_NAME,LOCKEDANDLOADEDSOUL_STOREITEM_1_DESC,50000849,Locked And Loaded Soul,3,None,666,1,Locked And Loaded Soul,sl_icon_rare_soul_eventG,1,35,True,True,3
+DIFFERENT_WORLD_ASSASSIN_SOUL_NAME,DIFFERENT_WORLD_ASSASSIN_SOUL_DESC,50000850,Different World Assassin Soul,5,Past,666,1,Different World Assassin Soul,sl_icon_mythic_sentinel_soul,3,1,True,True,3
+PARADIDDLESOUL_STOREITEM_1_NAME,PARADIDDLESOUL_STOREITEM_1_DESC,50000851,Paradiddle Soul,3,None,666,1,Paradiddle Soul,sl_icon_rare_soul_eventF,1,34,True,True,3
+RHYTHM_OF_THE_BEAST_EDDIE_SOUL_NAME,RHYTHM_OF_THE_BEAST_EDDIE_SOUL_DESC,50000852,Rhythm Of The Beast Eddie Soul,5,Space,666,1,Rhythm Of The Beast Eddie Soul,sl_icon_mythic_gunner_soul,3,3,True,True,3
+DISCORDANCESOUL_STOREITEM_1_NAME,DISCORDANCESOUL_STOREITEM_1_DESC,50000853,Discordance Soul,3,None,666,1,Discordance Soul,sl_icon_rare_soul_eventH,1,36,True,True,3
+DIFFERENT_WORLD_EDDIE_SOUL_NAME,DIFFERENT_WORLD_EDDIE_SOUL_DESC,50000854,Different World Eddie Soul,5,Future,666,1,Different World Eddie Soul,sl_icon_mythic_magus_soul,3,0,True,True,3
+RISENSOUL_STOREITEM_1_NAME,RISENSOUL_STOREITEM_1_DESC,50000855,Risen Soul,3,None,666,1,Risen Soul,sl_icon_rare_soul_eventJ,1,38,True,True,3
+NO_PRAYER_FOR_THE_DYING_EDDIE_SOUL_NAME,NO_PRAYER_FOR_THE_DYING_EDDIE_SOUL_DESC,50000856,No Prayer For The Dying Eddie Soul,5,Past,666,1,No Prayer For The Dying Eddie Soul,sl_icon_mythic_sentinel_soul,3,1,True,True,3
+EXTRAVAGANZASOUL_STOREITEM_1_NAME,EXTRAVAGANZASOUL_STOREITEM_1_DESC,50000857,Extravaganza Soul,3,None,666,1,Extravaganza Soul,sl_icon_rare_soul_eventE,1,27,True,True,3
+RINGMASTER_EDDIE_SOUL_NAME,RINGMASTER_EDDIE_SOUL_DESC,50000858,Ringmaster Eddie Soul,5,Past,666,1,Ringmaster Eddie Soul,sl_icon_mythic_sentinel_soul,3,1,True,True,3
+LUCIFER_SOUL_STOREITEM_NAME,LUCIFER_SOUL_STOREITEM_DESC,50000859,Lucifer Gauntlet Soul,5,Present,666,1,Lucifer Soul,sl_icon_rare_soul_warrior,1,2,True,True,3
+HALLOWEEN2022SOUL_STOREITEM_1_NAME,HALLOWEEN2022SOUL_STOREITEM_1_DESC,50000860,Halloween 2022 Soul,3,None,666,1,Halloween 2022 Soul,sl_icon_hallow_soul,1,12,True,True,3
+HALLOWEEN2022MYTHICALSOUL_NAME,HALLOWEEN2022MYTHICALSOUL_DESC,50000861,Halloween 2022 Mythical Soul,5,None,666,1,Halloween 2022 Mythical Soul,sl_icon_mythic_hallow_soul,3,12,True,True,3
+THE_HAUNTED_BONEYARD_KEY_SOUL_NAME,THE_HAUNTED_BONEYARD_KEY_SOUL_DESC,50000862,The Haunted Boneyard Key Soul,4,None,666,1,The Haunted Boneyard Key Soul,KeyDungeonK_HallowPumpkin,5,15,False,False,12
+TRICKORTREAT2022SOUL_STOREITEM_1_NAME,TRICKORTREAT2022SOUL_STOREITEM_1_DESC,50000863,Trick Or Treat 2022 Soul,2,None,666,1,Trick Or Treat 2022 Soul,sl_icon_common_soul_bronze,0,19,True,True,3
+CELESTIALCLAWSOUL_STOREITEM_1_NAME,CELESTIALCLAWSOUL_STOREITEM_1_DESC,50000864,Guotin Soul HR,3,Present,666,1,Guotin Soul HR,sl_icon_rare_soul_eventB,1,24,True,True,0
+ROYALBLADESOUL_STOREITEM_1_NAME,ROYALBLADESOUL_STOREITEM_1_DESC,50000865,Shogun Prince Koreyasu Soul HR,3,Present,666,1,Shogun Prince Koreyasu Soul HR,sl_icon_rare_soul_eventB,1,24,True,True,0
+BLEEDINGHEARTSOUL_STOREITEM_1_NAME,BLEEDINGHEARTSOUL_STOREITEM_1_DESC,50000866,Storm Rider Shaman Eddie Soul HR,3,Present,666,1,Storm Rider Shaman Eddie Soul HR,sl_icon_rare_soul_eventB,1,24,True,True,0
+QUICKSTUDYSOUL_STOREITEM_1_NAME,QUICKSTUDYSOUL_STOREITEM_1_DESC,50000867,Steward Of Asmodeus Soul HR,3,Present,666,1,Steward Of Asmodeus Soul HR,sl_icon_rare_soul_eventB,1,24,True,True,0
+OCEANOFBLOODSOUL_STOREITEM_1_NAME,OCEANOFBLOODSOUL_STOREITEM_1_DESC,50000868,Supreme Commander Arakhan Soul HR,3,Present,666,1,Supreme Commander Arakhan Soul HR,sl_icon_rare_soul_eventB,1,24,True,True,0
+COSMOGIANBRUTESOUL_STOREITEM_1_NAME,COSMOGIANBRUTESOUL_STOREITEM_1_DESC,50000869,Rogar A Stranger In Time Soul HR,3,Present,666,1,Rogar A Stranger In Time Soul HR,sl_icon_rare_soul_eventB,1,24,True,True,0
+HAILOFBULLETSSOUL_STOREITEM_1_NAME,HAILOFBULLETSSOUL_STOREITEM_1_DESC,50000870,Warrior Mercenary Vanguard Soul HR,3,Present,666,1,Warrior Mercenary Vanguard Soul HR,sl_icon_rare_soul_eventB,1,24,True,True,0
+SPIRITDEVOURERSOUL_STOREITEM_1_NAME,SPIRITDEVOURERSOUL_STOREITEM_1_DESC,50000871,Oni Mongol Warrior Soul HR,3,Present,666,1,Oni Mongol Warrior Soul HR,sl_icon_rare_soul_eventB,1,24,True,True,0
+FORFREEDOMSOUL_STOREITEM_1_NAME,FORFREEDOMSOUL_STOREITEM_1_DESC,50000872,Hogmanay Eddie Soul HR,3,Present,666,1,Hogmanay Eddie Soul HR,sl_icon_rare_soul_eventB,1,24,True,True,0
+FIRSTLINESOUL_STOREITEM_1_NAME,FIRSTLINESOUL_STOREITEM_1_DESC,50000873,Pawn Of White Soul HR,3,Present,666,1,Pawn Of White Soul HR,sl_icon_rare_soul_eventB,1,24,True,True,0
+FIRSTDEFENSESOUL_STOREITEM_1_NAME,FIRSTDEFENSESOUL_STOREITEM_1_DESC,50000874,Pawn Of Black Soul HR,3,Present,666,1,Pawn Of Black Soul HR,sl_icon_rare_soul_eventB,1,24,True,True,0
+HARBINGEROFSTORMSSOUL_STOREITEM_1_NAME,HARBINGEROFSTORMSSOUL_STOREITEM_1_DESC,50000875,The Storm Herald Soul HR,3,Future,666,1,The Storm Herald Soul HR,sl_icon_rare_soul_event,1,8,True,True,0
+DIVINEBLOOMSOUL_STOREITEM_1_NAME,DIVINEBLOOMSOUL_STOREITEM_1_DESC,50000876,Eostre Springs Angel Soul HR,3,Future,666,1,Eostre Springs Angel Soul HR,sl_icon_rare_soul_event,1,8,True,True,0
+DEATHSDOORSOUL_STOREITEM_1_NAME,DEATHSDOORSOUL_STOREITEM_1_DESC,50000877,Storm Rider Reaper Eddie Soul HR,3,Future,666,1,Storm Rider Reaper Eddie Soul HR,sl_icon_rare_soul_event,1,8,True,True,0
+SINNERSTHRONESOUL_STOREITEM_1_NAME,SINNERSTHRONESOUL_STOREITEM_1_DESC,50000878,Belshazzar Soul HR,3,Future,666,1,Belshazzar Soul HR,sl_icon_rare_soul_event,1,8,True,True,0
+HIVECOMPLIANCESOUL_STOREITEM_1_NAME,HIVECOMPLIANCESOUL_STOREITEM_1_DESC,50000879,Crittex Overseer Soul HR,3,Future,666,1,Crittex Overseer Soul HR,sl_icon_rare_soul_event,1,8,True,True,0
+BURNINGMEMORYSOUL_STOREITEM_1_NAME,BURNINGMEMORYSOUL_STOREITEM_1_DESC,50000880,Catrina Infierno Soul HR,3,Future,666,1,Catrina Infierno Soul HR,sl_icon_rare_soul_event,1,8,True,True,0
+FORBIDDENLORESOUL_STOREITEM_1_NAME,FORBIDDENLORESOUL_STOREITEM_1_DESC,50000881,Demon Prince Asmodeus Soul HR,3,Future,666,1,Demon Prince Asmodeus Soul HR,sl_icon_rare_soul_event,1,8,True,True,0
+DANCEUNDYINGSOUL_STOREITEM_1_NAME,DANCEUNDYINGSOUL_STOREITEM_1_DESC,50000882,Dancer Of Death Soul HR,3,Future,666,1,Dancer Of Death Soul HR,sl_icon_rare_soul_event,1,8,True,True,0
+JOYSANDSORROWSSOUL_STOREITEM_1_NAME,JOYSANDSORROWSSOUL_STOREITEM_1_DESC,50000883,Himno De Los Muertos Eddie Soul HR,3,Past,666,1,Himno De Los Muertos Eddie Soul HR,sl_icon_rare_soul_eventC,1,25,True,True,0
+LOCUSTSWARMSOUL_STOREITEM_1_NAME,LOCUSTSWARMSOUL_STOREITEM_1_DESC,50000884,Storm Rider Pharaoh Eddie Soul HR,3,Past,666,1,Storm Rider Pharaoh Eddie Soul HR,sl_icon_rare_soul_eventC,1,25,True,True,0
+UNLEASHEDPOWERSOUL_STOREITEM_1_NAME,UNLEASHEDPOWERSOUL_STOREITEM_1_DESC,50000885,No Prayer For The Dying Eddie Soul HR,3,Past,666,1,No Prayer For The Dying Eddie Soul HR,sl_icon_rare_soul_eventC,1,25,True,True,0
+RENDINGCLAWSSOUL_STOREITEM_1_NAME,RENDINGCLAWSSOUL_STOREITEM_1_DESC,50000886,Grayclaw Beast Guardian Soul HR,3,Past,666,1,Grayclaw Beast Guardian Soul HR,sl_icon_rare_soul_eventC,1,25,True,True,0
+RETURNINGFIRESOUL_STOREITEM_1_NAME,RETURNINGFIRESOUL_STOREITEM_1_DESC,50000887,Sentinel Mercenary Vanguard Soul HR,3,Past,666,1,Sentinel Mercenary Vanguard Soul HR,sl_icon_rare_soul_eventC,1,25,True,True,0
+EXPOSEWEAKNESSSOUL_STOREITEM_1_NAME,EXPOSEWEAKNESSSOUL_STOREITEM_1_DESC,50000888,Ronin Yurei Soul HR,3,Past,666,1,Ronin Yurei Soul HR,sl_icon_rare_soul_eventC,1,25,True,True,0
+DANCEMACABRESOUL_STOREITEM_1_NAME,DANCEMACABRESOUL_STOREITEM_1_DESC,50000889,Sentinel Plague Dancer Soul HR,3,Past,666,1,Sentinel Plague Dancer Soul HR,sl_icon_rare_soul_eventC,1,25,True,True,0
+STRATEGICADVANCEMENTSOUL_STOREITEM_1_NAME,STRATEGICADVANCEMENTSOUL_STOREITEM_1_DESC,50000890,Knight Of White Soul HR,3,Past,666,1,Knight Of White Soul HR,sl_icon_rare_soul_eventC,1,25,True,True,0
+SHARPSHOOTERSOUL_STOREITEM_1_NAME,SHARPSHOOTERSOUL_STOREITEM_1_DESC,50000891,Storm Rider Cyborg Eddie Soul HR,3,Space,666,1,Storm Rider Cyborg Eddie Soul HR,sl_icon_rare_soul_eventD,1,26,True,True,0
+SCANLINKSSOUL_STOREITEM_1_NAME,SCANLINKSSOUL_STOREITEM_1_DESC,50000892,Brian Kek CEO Soul HR,3,Space,666,1,Brian Kek CEO Soul HR,sl_icon_rare_soul_eventD,1,26,True,True,0
+CIRCUITBREAKERSOUL_STOREITEM_1_NAME,CIRCUITBREAKERSOUL_STOREITEM_1_DESC,50000893,A Real Live Dead One Eddie Soul HR,3,Space,666,1,A Real Live Dead One Eddie Soul HR,sl_icon_rare_soul_eventD,1,26,True,True,0
+SWEEPINGADVANCEMENTSOUL_STOREITEM_1_NAME,SWEEPINGADVANCEMENTSOUL_STOREITEM_1_DESC,50000894,Silver General Of White Soul HR,3,Space,666,1,Silver General Of White Soul HR,sl_icon_rare_soul_eventD,1,26,True,True,0
+DARKSYNTHSOUNDSCAPESOUL_STOREITEM_1_NAME,DARKSYNTHSOUNDSCAPESOUL_STOREITEM_1_DESC,50000895,DJ Ester Vile Soul HR,3,Space,666,1,DJ Ester Vile Soul HR,sl_icon_rare_soul_eventD,1,26,True,True,0
+FINALMOMENTSOUL_STOREITEM_1_NAME,FINALMOMENTSOUL_STOREITEM_1_DESC,50000896,Fear To Eternity Eddie Soul HR,3,Void,666,1,Fear To Eternity Eddie Soul HR,sl_icon_rare_soul_eventE,1,27,True,True,0
+SWIFTDECAPITATIONSOUL_STOREITEM_1_NAME,SWIFTDECAPITATIONSOUL_STOREITEM_1_DESC,50000897,Storm Rider Killers Eddie Soul HR,3,Void,666,1,Storm Rider Killers Eddie Soul HR,sl_icon_rare_soul_eventE,1,27,True,True,0
+VOIDCALLERSOUL_STOREITEM_1_NAME,VOIDCALLERSOUL_STOREITEM_1_DESC,50000898,Dark Unmaker Gabriel Soul HR,3,Void,666,1,Dark Unmaker Gabriel Soul HR,sl_icon_rare_soul_eventE,1,27,True,True,0
+PRECISIONSHOTSOUL_STOREITEM_1_NAME,PRECISIONSHOTSOUL_STOREITEM_1_DESC,50000899,Korskal A Stranger In Time Soul HR,3,Void,666,1,Korskal A Stranger In Time Soul HR,sl_icon_rare_soul_eventE,1,27,True,True,0
+GAINEDMOMENTUMSOUL_STOREITEM_1_NAME,GAINEDMOMENTUMSOUL_STOREITEM_1_DESC,50000900,Rook Of Black Soul HR,3,Void,666,1,Rook Of Black Soul HR,sl_icon_rare_soul_eventE,1,27,True,True,0
+TRUEDEVOTIONSOUL_STOREITEM_1_NAME,TRUEDEVOTIONSOUL_STOREITEM_1_DESC,50000901,Heart Piercer Angel Soul HR,3,Void,666,1,Heart Piercer Angel Soul HR,sl_icon_rare_soul_eventE,1,27,True,True,0
+FULLOFEMPTINESSSOUL_STOREITEM_1_NAME,FULLOFEMPTINESSSOUL_STOREITEM_1_DESC,50000902,Wasted Love Soul HR,3,Void,666,1,Wasted Love Soul HR,sl_icon_rare_soul_eventE,1,27,True,True,0
+DANCEFATALESOUL_STOREITEM_1_NAME,DANCEFATALESOUL_STOREITEM_1_DESC,50000903,Assassin Plague Dancer Soul HR,3,Void,666,1,Assassin Plague Dancer Soul HR,sl_icon_rare_soul_eventE,1,27,True,True,0
+WEEPINGSOUL_STOREITEM_1_NAME,WEEPINGSOUL_STOREITEM_1_DESC,50000904,Weeping Soul,3,None,666,1,Weeping Soul,sl_icon_rare_soul_eventI,1,37,True,True,3
+LA_LLORONA_SOUL_NAME,LA_LLORONA_SOUL_DESC,50000905,La Llorona Soul,5,Void,666,1,La Llorona Soul,sl_icon_mythic_assassin_soul,3,22,True,True,3
+INTERSTELLARSOUL_STOREITEM_1_NAME,INTERSTELLARSOUL_STOREITEM_1_DESC,50000906,Interstellar Soul,3,None,666,1,Interstellar Soul,sl_icon_rare_soul_eventC,1,25,True,True,3
+THE_PALENQUE_ASTRONAUT_SOUL_NAME,THE_PALENQUE_ASTRONAUT_SOUL_DESC,50000907,The Palenque Astronaut Soul,5,Present,666,1,The Palenque Astronaut Soul,sl_icon_mythic_warrior_soul,3,2,True,True,3
+ELEGANTSOUL_STOREITEM_1_NAME,ELEGANTSOUL_STOREITEM_1_DESC,50000908,Elegant Soul,3,None,666,1,Elegant Soul,sl_icon_rare_soul_eventG,1,35,True,True,3
+CATRINA_ROSA_SOUL_NAME,CATRINA_ROSA_SOUL_DESC,50000909,Catrina Rosa Soul,5,Future,666,1,Catrina Rosa Soul,sl_icon_mythic_magus_soul,3,0,True,True,3
+COSMIC_CYBORG_EDDIE_SOUL_NAME,COSMIC_CYBORG_EDDIE_SOUL_DESC,50000910,Cosmic Cyborg Eddie Soul,5,Space,666,1,Cosmic Cyborg Eddie Soul,sl_icon_gun_soul,1,3,True,True,1
+DECEITFULDEITYSOUL_STOREITEM_1_NAME,DECEITFULDEITYSOUL_STOREITEM_1_DESC,50000911,Deceitful Deity Soul,3,None,666,1,Deceitful Deity Soul,sl_icon_rare_soul_eventD,1,26,True,True,3
+FROZEN_FALSE_GODS_EDDIE_SOUL_NAME,FROZEN_FALSE_GODS_EDDIE_SOUL_DESC,50000912,Frozen False Gods Eddie Soul,5,Future,666,1,Frozen False Gods Eddie Soul,sl_icon_mythic_magus_soul,3,0,True,True,3
+COLDSNAPSOUL_STOREITEM_1_NAME,COLDSNAPSOUL_STOREITEM_1_DESC,50000913,Cold Snap Soul,3,None,666,1,Cold Snap Soul,sl_icon_rare_soul_eventB,1,24,True,True,3
+ICE_QUEEN_SOUL_NAME,ICE_QUEEN_SOUL_DESC,50000914,Ice Queen Soul,5,Future,666,1,Ice Queen Soul,sl_icon_mythic_magus_soul,3,0,True,True,3
+MENACINGSOUL_STOREITEM_1_NAME,MENACINGSOUL_STOREITEM_1_DESC,50000915,Menacing Soul,3,None,666,1,Menacing Soul,sl_icon_rare_soul_eventF,1,34,True,True,3
+SENTINEL_KRAMPUS_SOUL_NAME,SENTINEL_KRAMPUS_SOUL_DESC,50000916,Sentinel Krampus Soul,5,Past,666,1,Sentinel Krampus Soul,sl_icon_mythic_sentinel_soul,3,1,True,True,3
+CHRISTMAS_2022_SOUL_STOREITEM_1_NAME,CHRISTMAS_2022_SOUL_STOREITEM_1_DESC,50000917,Christmas 2022 Soul,3,None,666,1,Christmas 2022 Soul,sl_icon_xmas_soul,1,14,True,True,3
+CHRISTMAS_2022_MYTHICAL_SOUL_NAME,CHRISTMAS_2022_MYTHICAL_SOUL_DESC,50000918,Christmas 2022 Mythical Soul,5,None,666,1,Christmas 2022 Mythical Soul,sl_icon_mythic_xmas_soul,3,14,True,True,3
+FROST_GIANT_SOUL_NAME,FROST_GIANT_SOUL_DESC,50000919,Frost Giant Soul,5,Present,666,1,Frost Giant Soul,sl_icon_mythic_warrior_soul,3,2,True,True,3
+NETWORKSOUL_STOREITEM_1_NAME,NETWORKSOUL_STOREITEM_1_DESC,50000920,Network Soul,3,None,666,1,Network Soul,sl_icon_rare_soul_eventH,1,36,True,True,3
+PVTE0_ROBO_SCOUT_SOUL_NAME,PVTE0_ROBO_SCOUT_SOUL_DESC,50000921,PVTE0 Robo Scout Soul,5,Space,666,1,PVTE0 Robo Scout Soul,sl_icon_mythic_gunner_soul,3,3,True,True,3
+ONES_AND_ZEROS_SOUL_NAME,ONES_AND_ZEROS_SOUL_DESC,50000922,Ones And Zeros Soul,3,None,666,1,Ones And Zeros Soul,sl_icon_holy_soul,1,17,True,True,3
+COMPRESSEDBYTESSOUL_STOREITEM_1_NAME,COMPRESSEDBYTESSOUL_STOREITEM_1_DESC,50000923,Compressed Bytes Soul,3,None,666,1,Compressed Bytes Soul,sl_icon_rare_soul_eventI,1,37,True,True,3
+SERVER_LORD_SOUL_NAME,SERVER_LORD_SOUL_DESC,50000924,Server Lord Soul,5,Present,666,1,Server Lord Soul,sl_icon_mythic_warrior_soul,3,2,True,True,3
+CODEBREAKERSOUL_STOREITEM_1_NAME,CODEBREAKERSOUL_STOREITEM_1_DESC,50000925,Codebreaker Soul,3,None,666,1,Codebreaker Soul,sl_icon_rare_soul_eventE,1,27,True,True,3
+CYBERGEDDON_EDDIE_SOUL_NAME,CYBERGEDDON_EDDIE_SOUL_DESC,50000926,Cybergeddon Eddie Soul,5,Void,666,1,Cybergeddon Eddie Soul,sl_icon_mythic_assassin_soul,3,22,True,True,3
+THE_CYBERNETIC_MARINER_SOUL_NAME,THE_CYBERNETIC_MARINER_SOUL_DESC,50000927,The Cybernetic Mariner Soul,5,Future,666,1,The Cybernetic Mariner Soul,sl_icon_rare_soul_magus,1,0,True,True,3
+EDDIES_SAGA_KEY_SOUL_NAME,EDDIES_SAGA_KEY_SOUL_DESC,50000928,Eddies Saga Key Soul,5,None,666,1,Eddies Saga Key Soul,KeyDungeonK_EddieFace,6,45,False,False,12
+ACCURSEDSOUL_STOREITEM_1_NAME,ACCURSEDSOUL_STOREITEM_1_DESC,50000929,Accursed Soul,3,None,666,1,Accursed Soul,sl_icon_rare_soul_event,1,8,True,True,3
+HADES_SOUL_NAME,HADES_SOUL_DESC,50000930,Hades Soul,5,Void,666,1,Hades Soul,sl_icon_mythic_assassin_soul,3,22,True,True,3
+WILDERNESSSOUL_STOREITEM_1_NAME,WILDERNESSSOUL_STOREITEM_1_DESC,50000931,Wilderness Soul,3,None,666,1,Wilderness Soul,sl_icon_rare_soul_eventF,1,34,True,True,3
+ARTEMIS_SOUL_NAME,ARTEMIS_SOUL_DESC,50000932,Artemis Soul,5,Space,666,1,Artemis Soul,sl_icon_mythic_gunner_soul,3,3,True,True,3
+CHARREDSOUL_STOREITEM_1_NAME,CHARREDSOUL_STOREITEM_1_DESC,50000933,Charred Soul,3,None,666,1,Charred Soul,sl_icon_rare_soul_eventC,1,25,True,True,3
+FALLING_ICARUS_SOUL_NAME,FALLING_ICARUS_SOUL_DESC,50000934,Falling Icarus Soul,5,Past,666,1,Falling Icarus Soul,sl_icon_mythic_sentinel_soul,3,1,True,True,3
+FORSAKENSOUL_STOREITEM_1_NAME,FORSAKENSOUL_STOREITEM_1_DESC,50000935,Forsaken Soul,3,None,666,1,Forsaken Soul,sl_icon_rare_soul_eventD,1,26,True,True,3
+FALLEN_ANGEL_BEELZEBUB_SOUL_NAME,FALLEN_ANGEL_BEELZEBUB_SOUL_DESC,50000936,Fallen Angel Beelzebub Soul,5,Past,666,1,Fallen Angel Beelzebub Soul,sl_icon_mythic_sentinel_soul,3,1,True,True,3
+GREATVOIDSOUL_STOREITEM_1_NAME,GREATVOIDSOUL_STOREITEM_1_DESC,50000937,Great Void Soul,3,None,666,1,Great Void Soul,sl_icon_rare_soul_eventB,1,24,True,True,3
+GRAVITY_COLLAPSE_EDDIE_SOUL_NAME,GRAVITY_COLLAPSE_EDDIE_SOUL_DESC,50000938,Gravity Collapse Eddie Soul,5,Past,666,1,Gravity Collapse Eddie Soul,sl_icon_mythic_sentinel_soul,3,1,True,True,3
+TARGETACQUIREDSOUL_STOREITEM_1_NAME,TARGETACQUIREDSOUL_STOREITEM_1_DESC,50000939,Target Acquired Soul,3,None,666,1,Target Acquired Soul,sl_icon_rare_soul_eventJ,1,38,True,True,3
+S15_BRUISER_SOUL_NAME,S15_BRUISER_SOUL_DESC,50000940,S15 Bruiser Soul,5,Void,666,1,S15 Bruiser Soul,sl_icon_mythic_assassin_soul,3,22,True,True,3
+IRONFISTSOUL_STOREITEM_1_NAME,IRONFISTSOUL_STOREITEM_1_DESC,50000941,Iron Fist Soul,3,None,666,1,Iron Fist Soul,sl_icon_rare_soul_eventG,1,35,True,True,3
+JEANNE_WOMAN_IN_UNIFORM_SOUL_NAME,JEANNE_WOMAN_IN_UNIFORM_SOUL_DESC,50000942,Jeanne Woman In Uniform Soul,5,Future,666,1,Jeanne Woman In Uniform Soul,sl_icon_mythic_clan_magus_soul,3,41,True,True,3
+THE_GATHERING_STORM_KEY_SOUL_NAME,THE_GATHERING_STORM_KEY_SOUL_DESC,50000943,The Gathering Storm Key Soul,5,None,666,1,The Gathering Storm Key Soul,KeyDungeonK_WOTW,6,37,False,False,12
+DEATHSEMBRACESOUL_STOREITEM_1_NAME,DEATHSEMBRACESOUL_STOREITEM_1_DESC,50000944,Deaths Embrace Soul,3,None,666,1,Deaths Embrace Soul,sl_icon_rare_soul_eventH,1,36,True,True,3
+STARBLIND_WANDERER_SOUL_NAME,STARBLIND_WANDERER_SOUL_DESC,50000945,Starblind Wanderer Soul,5,Space,666,1,Starblind Wanderer Soul,sl_icon_mythic_gunner_soul,3,3,True,True,3
+UNLEASHEDPOTENTIALSOUL_STOREITEM_1_NAME,UNLEASHEDPOTENTIALSOUL_STOREITEM_1_DESC,50000946,Unleashed Potential Soul,3,None,666,1,Unleashed Potential Soul,sl_icon_rare_soul_eventE,1,27,True,True,3
+BOLD_HAROLD_SOUL_NAME,BOLD_HAROLD_SOUL_DESC,50000947,Bold Harold Soul,5,Void,666,1,Bold Harold Soul,sl_icon_mythic_assassin_soul,3,22,True,True,3
+DAMNEDDEMONSSOUL_STOREITEM_1_NAME,DAMNEDDEMONSSOUL_STOREITEM_1_DESC,50000948,Damned Demons Soul,3,None,666,1,Damned Demons Soul,sl_icon_rare_soul_eventH,1,36,True,True,3
+CONTRACT_DEMON_PRINCE_SOUL_NAME,CONTRACT_DEMON_PRINCE_SOUL_DESC,50000949,Contract Demon Prince Soul,5,Present,666,1,Contract Demon Prince Soul,sl_icon_mythic_warrior_soul,3,2,True,True,3
+TORMENTEDSOUL_STOREITEM_1_NAME,TORMENTEDSOUL_STOREITEM_1_DESC,50000950,Tormented Soul,3,None,666,1,Tormented Soul,sl_icon_rare_soul_eventI,1,37,True,True,3
+A_REAL_LIVE_DEAD_ONE_EDDIE_SOUL_NAME,A_REAL_LIVE_DEAD_ONE_EDDIE_SOUL_DESC,50000951,A Real Live Dead One Eddie Soul,5,Space,666,1,A Real Live Dead One Eddie Soul,sl_icon_mythic_gunner_soul,3,3,True,True,3
+THE_SOOTHSAYER_SOUL_NAME,THE_SOOTHSAYER_SOUL_DESC,50000952,The Soothsayer Soul,5,Past,666,1,The Soothsayer Soul,sl_icon_rare_soul_sentinel,1,1,True,True,3
+SINNERSSOUL_STOREITEM_1_NAME,SINNERSSOUL_STOREITEM_1_DESC,50000953,Sinners Soul,3,None,666,1,Sinners Soul,sl_icon_rare_soul_event,1,8,True,True,3
+DUELING_DEMONS_SOUL_NAME,DUELING_DEMONS_SOUL_DESC,50000954,Dueling Demons Soul,3,None,666,1,Dueling Demons Soul,sl_icon_mythic_awaken_soul,3,16,True,True,3
+ICEBOUNDSOUL_STOREITEM_1_NAME,ICEBOUNDSOUL_STOREITEM_1_DESC,50000955,Icebound Soul,3,None,666,1,Icebound Soul,sl_icon_rare_soul_eventF,1,34,True,True,3
+SPECIAL_OPERATIONS_RANGER_SOUL_NAME,SPECIAL_OPERATIONS_RANGER_SOUL_DESC,50000956,Special Operations Ranger Soul,5,Void,666,1,Special Operations Ranger Soul,sl_icon_mythic_assassin_soul,3,22,True,True,3
+SALVATIONSOUL_STOREITEM_1_NAME,SALVATIONSOUL_STOREITEM_1_DESC,50000957,Salvation Soul,3,None,666,1,Salvation Soul,sl_icon_rare_soul_eventG,1,35,True,True,3
+DAEDALUS_DEFIER_OF_FATE_SOUL_NAME,DAEDALUS_DEFIER_OF_FATE_SOUL_DESC,50000958,Daedalus Defier Of Fate Soul,5,Present,666,1,Daedalus Defier Of Fate Soul,sl_icon_mythic_warrior_soul,3,2,True,True,3
+ABERRATIONSOUL_STOREITEM_1_NAME,ABERRATIONSOUL_STOREITEM_1_DESC,50000959,Aberration Soul,3,None,666,1,Aberration Soul,sl_icon_rare_soul_eventC,1,25,True,True,3
+ASYLUM_DOCTOR_SOUL_NAME,ASYLUM_DOCTOR_SOUL_DESC,50000960,Asylum Doctor Soul,5,Future,666,1,Asylum Doctor Soul,sl_icon_mythic_magus_soul,3,0,True,True,3
+LEADANDBLOODSOUL_STOREITEM_1_NAME,LEADANDBLOODSOUL_STOREITEM_1_DESC,50000961,Lead And Blood Soul,3,None,666,1,Lead And Blood Soul,sl_icon_rare_soul_eventB,1,24,True,True,3
+PASCHENDALE_EDDIE_SOUL_NAME,PASCHENDALE_EDDIE_SOUL_DESC,50000962,Paschendale Eddie Soul,5,Space,666,1,Paschendale Eddie Soul,sl_icon_mythic_gunner_soul,3,3,True,True,3
+IMMORTAL2023SOUL_STOREITEM_1_NAME,IMMORTAL2023SOUL_STOREITEM_1_DESC,50000963,Immortal 2023 Soul,3,None,666,1,Immortal 2023 Soul,sl_icon_immortal_soul,1,10,True,True,3
+MYTHICALIMMORTAL2023_SOUL_NAME,MYTHICALIMMORTAL2023_SOUL_DESC,50000964,Mythical Immortal 2023 Soul,5,None,666,1,Mythical Immortal 2023 Soul,sl_icon_mythic_immortal_soul,3,10,True,True,3
+STOUTSOUL_STOREITEM_1_NAME,STOUTSOUL_STOREITEM_1_DESC,50000965,Stout Soul,3,None,666,1,Stout Soul,sl_icon_rare_soul_eventE,1,27,True,True,3
+ASSAIKI_SUMO_YOKOZUNA_SOUL_NAME,ASSAIKI_SUMO_YOKOZUNA_SOUL_DESC,50000966,Assaiki Sumo Yokozuna Soul,5,Past,666,1,Assaiki Sumo Yokozuna Soul,sl_icon_mythic_sentinel_soul,3,1,True,True,3
+OPULENCESOUL_STOREITEM_1_NAME,OPULENCESOUL_STOREITEM_1_DESC,50000967,Opulence Soul,3,None,666,1,Opulence Soul,sl_icon_rare_soul_eventH,1,36,True,True,3
+HANABI_FAN_MASTER_SOUL_NAME,ASSAIKI_SUMO_YOKOZUNA_SOUL_DESC,50000968,Hanabi Fan Master Soul,5,Past,666,1,Hanabi Fan Master Soul,sl_icon_mythic_sentinel_soul,3,1,True,True,3
+SNOWDRIFTSOUL_STOREITEM_1_NAME,SNOWDRIFTSOUL_STOREITEM_1_DESC,50000969,Snowdrift Soul,3,None,666,1,Snowdrift Soul,sl_icon_rare_soul_eventI,1,37,True,True,3
+YUKI_ONNA_SOUL_NAME,YUKI_ONNA_SOUL_DESC,50000970,Yuki Onna Soul,5,Void,666,1,Yuki Onna Soul,sl_icon_mythic_assassin_soul,3,22,True,True,3
+UNBREAKABLECHAINSSOUL_STOREITEM_1_NAME,UNBREAKABLECHAINSSOUL_STOREITEM_1_DESC,50000971,Unbreakable Chains Soul,3,None,666,1,Unbreakable Chains Soul,sl_icon_rare_soul_eventB,1,24,True,True,3
+GALACTIC_TERROR_EDDIE_SOUL_NAME,GALACTIC_TERROR_EDDIE_SOUL_DESC,50000972,Galactic Terror Eddie Soul,5,Void,666,1,Galactic Terror Eddie Soul,sl_icon_mythic_assassin_soul,3,22,True,True,3
+FIENDISHSOUL_STOREITEM_1_NAME,FIENDISHSOUL_STOREITEM_1_DESC,50000973,Fiendish Soul,3,None,666,1,Fiendish Soul,sl_icon_rare_soul_eventB,1,24,True,True,3
+DEMON_PRINCE_ASTAROTH_SOUL_NAME,DEMON_PRINCE_ASTAROTH_SOUL_DESC,50000974,Demon Prince Astaroth Soul,5,Future,666,1,Demon Prince Astaroth Soul,sl_icon_mythic_magus_soul,3,0,True,True,3
+LOSTLIFESOUL_STOREITEM_1_NAME,LOSTLIFESOUL_STOREITEM_1_DESC,50000975,Lost Life Soul,3,None,666,1,Lost Life Soul,sl_icon_rare_soul_eventD,1,26,True,True,3
+QUEEN_OF_DECEPTION_SOUL_NAME,QUEEN_OF_DECEPTION_SOUL_DESC,50000976,Queen Of Deception Soul,5,Void,666,1,Queen Of Deception Soul,sl_icon_mythic_assassin_soul,3,22,True,True,3
+ANNIVERSARY2023SOUL_STOREITEM_1_NAME,ANNIVERSARY2023SOUL_STOREITEM_1_DESC,50000977,Anniversary 7 Soul,3,None,666,1,Anniversary 7 Soul,sl_icon_rare_soul_event,1,8,True,True,3
+ANNIVERSARY2023MYTHICSOUL_NAME,ANNIVERSARY2023MYTHICSOUL_DESC,50000978,Anniversary 7 Mythic Soul,5,None,666,1,Anniversary 7 Mythic Soul,sl_icon_aqua_mythic_soul,3,31,True,True,3
+ANNIVERSARY2023WARRIORMYTHICSOUL_NAME,ANNIVERSARY2023WARRIORMYTHICSOUL_DESC,50000979,Anniversary 7 Warrior Mythic Soul,5,Present,666,1,Anniversary 7 Warrior Mythic Soul,sl_icon_mythic_warrior_soul,3,2,True,True,3
+ANNIVERSARY2023MAGUSMYTHICSOUL_NAME,ANNIVERSARY2023MAGUSMYTHICSOUL_DESC,50000980,Anniversary 7 Magus Mythic Soul,5,Future,666,1,Anniversary 7 Magus Mythic Soul,sl_icon_mythic_magus_soul,3,0,True,True,3
+ANNIVERSARY2023SENTINELMYTHICSOUL_NAME,ANNIVERSARY2023SENTINELMYTHICSOUL_DESC,50000981,Anniversary 7 Sentinel Mythic Soul,5,Past,666,1,Anniversary 7 Sentinel Mythic Soul,sl_icon_mythic_sentinel_soul,3,1,True,True,3
+ANNIVERSARY2023GUNNERMYTHICSOUL_NAME,ANNIVERSARY2023GUNNERMYTHICSOUL_DESC,50000982,Anniversary 7 Gunner Mythic Soul,5,Space,666,1,Anniversary 7 Gunner Mythic Soul,sl_icon_mythic_gunner_soul,3,3,True,True,3
+ANNIVERSARY2023ASSASSINMYTHICSOUL_NAME,ANNIVERSARY2023ASSASSINMYTHICSOUL_DESC,50000983,Anniversary 7 Assassin Mythic Soul,5,Void,666,1,Anniversary 7 Assassin Mythic Soul,sl_icon_mythic_assassin_soul,3,22,True,True,3
+MIDNIGHT_SHAMAN_EDDIE_SOUL_NAME,MIDNIGHT_SHAMAN_EDDIE_SOUL_NAME,50000984,Midnight Shaman Eddie Soul,5,Space,666,1,Midnight Shaman Eddie Soul,sl_icon_mythic_gunner_soul,3,3,True,True,3
+EERIEENIGMASOUL_STOREITEM_1_NAME,EERIEENIGMASOUL_STOREITEM_1_DESC,50000985,Eerie Enigma Soul,3,None,666,1,Eerie Enigma Soul,sl_icon_rare_soul_eventC,1,25,True,True,3
+SHATTERED_MIND_EDDIE_SOUL_NAME,SHATTERED_MIND_EDDIE_SOUL_DESC,50000986,Shattered Mind Eddie Soul,5,Space,666,1,Shattered Mind Eddie Soul,sl_icon_mythic_gunner_soul,3,3,True,True,3
+JAILBREAKSOUL_STOREITEM_1_NAME,JAILBREAKSOUL_STOREITEM_1_DESC,50000987,Jailbreak Soul,3,None,666,1,Jailbreak Soul,sl_icon_rare_soul_eventF,1,34,True,True,3
+FUGITIVE_NUMBER_6_SOUL_NAME,FUGITIVE_NUMBER_6_SOUL_DESC,50000988,Fugitive Number 6 Soul,5,Space,666,1,Fugitive Number 6 Soul,sl_icon_mythic_gunner_soul,3,3,True,True,3
+THOUSAND_SUNS_SOUL_NAME,THOUSAND_SUNS_SOUL_DESC,50000989,Thousand Suns Soul,5,Space,666,1,Thousand Suns Soul,sl_icon_gun_soul,1,3,True,True,3
+TERMINATEDSOUL_STOREITEM_1_NAME,TERMINATEDSOUL_STOREITEM_1_DESC,50000990,Terminated Soul,3,None,666,1,Terminated Soul,sl_icon_rare_soul_eventJ,1,38,True,True,3
+SILENT_ASSASSIN_SOUL_NAME,SILENT_ASSASSIN_SOUL_DESC,50000991,Silent Assassin Soul,5,Void,666,1,Silent Assassin Soul,sl_icon_mythic_assassin_soul,3,22,True,True,3
+QUIETLYKILLEDSOUL_STOREITEM_1_NAME,QUIETLYKILLEDSOUL_STOREITEM_1_DESC,50000992,Quietly Killed Soul,3,None,666,1,Quietly Killed Soul,sl_icon_rare_soul_eventE,1,27,True,True,3
+MARIA_LA_MEURTRIERE_SOUL_NAME,MARIA_LA_MEURTRIERE_SOUL_DESC,50000993,Maria La Meurtriere Soul,5,Future,666,1,Maria La Meurtriere Soul,sl_icon_mythic_magus_soul,3,0,True,True,3
+TROPICALGETAWAYSOUL_STOREITEM_1_NAME,TROPICALGETAWAYSOUL_STOREITEM_1_DESC,50000994,Tropical Getaway Soul,3,None,666,1,Tropical Getaway Soul,sl_icon_rare_soul_eventH,1,36,True,True,3
+LONG_BEACH_EDDIE_SOUL_NAME,LONG_BEACH_EDDIE_SOUL_DESC,50000995,Long Beach Eddie Soul,5,Present,666,1,Long Beach Eddie Soul,sl_icon_mythic_warrior_soul,3,2,True,True,3
+DARKESTCORNERSSOUL_STOREITEM_1_NAME,DARKESTCORNERSSOUL_STOREITEM_1_DESC,50000996,Darkest Corners Soul,3,None,666,1,Darkest Corners Soul,sl_icon_rare_soul_eventG,1,35,True,True,3
+TWISTED_REFLECTION_EDDIE_SOUL_NAME,TWISTED_REFLECTION_EDDIE_SOUL_DESC,50000997,Twisted Reflection Eddie Soul,5,Future,666,1,Twisted Reflection Eddie Soul,sl_icon_mythic_magus_soul,3,0,True,True,3
+AUGUST_2023_GIVEAWAY_SOUL_NAME,AUGUST_2023_GIVEAWAY_SOUL_DESC,50000998,August 2023 Giveaway Soul,5,Present,666,1,August 2023 Giveaway Soul,sl_icon_mythic_warrior_soul,3,2,True,True,0
+BREAKAWAYSOUL_STOREITEM_1_NAME,BREAKAWAYSOUL_STOREITEM_1_DESC,50000999,Breakaway Soul,3,None,666,1,Breakaway Soul,sl_icon_rare_soul_eventI,1,37,True,True,3
+VARLA_CRUZ_SOUL_NAME,VARLA_CRUZ_SOUL_DESC,50001000,Varla Cruz Soul,5,Space,666,1,Varla Cruz Soul,sl_icon_mythic_gunner_soul,3,3,True,True,3
+DESOLATIONSOUL_STOREITEM_1_NAME,DESOLATIONSOUL_STOREITEM_1_DESC,50001001,Desolation Soul,3,None,666,1,Desolation Soul,sl_icon_rare_soul_eventB,1,24,True,True,3
+JOURUNEYMAN_SOUL_NAME,JOURUNEYMAN_SOUL_DESC,50001002,Journeyman Soul,5,Present,666,1,Journeyman Soul,sl_icon_mythic_warrior_soul,3,2,True,True,3
+ANGUISHEDSOUL_STOREITEM_1_NAME,ANGUISHEDSOUL_STOREITEM_1_DESC,50001003,Anguished Soul,3,None,666,1,Anguished Soul,sl_icon_rare_soul_eventD,1,26,True,True,3
+HELL_ON_EARTH_EDDIE_SOUL_NAME,HELL_ON_EARTH_EDDIE_SOUL_DESC,50001004,Hell On Earth Eddie Soul,5,Past,666,1,Hell On Earth Eddie Soul,sl_icon_mythic_sentinel_soul,3,1,True,True,3
+ART_OF_WAR_KEY_SOUL_NAME,ART_OF_WAR_KEY_SOUL_DESC,50001005,Art Of War Key Soul,5,None,666,1,Art Of War Key Soul,KeyDungeonK_Stratego,6,16,False,False,12
+SEPTEMBER_2023_GIVEAWAY_SOUL_NAME,SEPTEMBER_2023_GIVEAWAY_SOUL_DESC,50001006,September 2023 Giveaway Soul,5,Past,666,1,September 2023 Giveaway Soul,sl_icon_mythic_sentinel_soul,3,1,True,True,0
+6_STAR_ASSASSIN_MATERIALS_SOUL_NAME,6_STAR_ASSASSIN_MATERIALS_SOUL_DESC,50001007,6 Star Assassin Materials Soul,5,None,666,1,6 Star Assassin Materials Soul,sl_icon_void_soul,1,18,True,True,2
+7_STAR_ASSASSIN_MATERIALS_SOUL_NAME,7_STAR_ASSASSIN_MATERIALS_SOUL_DESC,50001008,7 Star Assassin Materials Soul,5,None,666,1,7 Star Assassin Materials Soul,sl_icon_void_soul,1,18,True,True,2
+8_STAR_ASSASSIN_MATERIALS_SOUL_NAME,8_STAR_ASSASSIN_MATERIALS_SOUL_DESC,50001009,8 Star Assassin Materials Soul,5,None,666,1,8 Star Assassin Materials Soul,sl_icon_void_soul,1,18,True,True,2
+9_STAR_ASSASSIN_MATERIALS_SOUL_NAME,9_STAR_ASSASSIN_MATERIALS_SOUL_DESC,50001010,9 Star Assassin Materials Soul,5,None,666,1,9 Star Assassin Materials Soul,sl_icon_void_soul,1,18,True,True,2
+10_STAR_ASSASSIN_MATERIALS_SOUL_NAME,10_STAR_ASSASSIN_MATERIALS_SOUL_DESC,50001011,10 Star Assassin Materials Soul,5,None,666,1,10 Star Assassin Materials Soul,sl_icon_void_soul,1,18,True,True,2
+11_STAR_ASSASSIN_MATERIALS_SOUL_NAME,11_STAR_ASSASSIN_MATERIALS_SOUL_DESC,50001012,11 Star Assassin Materials Soul,5,None,666,1,11 Star Assassin Materials Soul,sl_icon_void_soul,1,18,True,True,2
+ROOK_OF_BLACK_SOUL_NAME,ROOK_OF_BLACK_SOUL_DESC,50001013,Rook Of Black Soul AOW,5,Void,666,1,Rook Of Black Soul AOW,sl_icon_mythic_assassin_soul,3,22,True,True,2
+TEMPORALTRAVELLERSOUL_STOREITEM_1_NAME,TEMPORALTRAVELLERSOUL_STOREITEM_1_DESC,50001014,Temporal Traveller Soul,5,None,666,1,Temporal Traveller Soul,sl_icon_rare_soul_eventC,1,25,True,True,3
+FUTURE_PAST_EDDIE_SOUL_NAME,FUTURE_PAST_EDDIE_SOUL_DESC,50001015,Future Past Eddie Soul,5,Present,666,1,Future Past Eddie Soul,sl_icon_mythic_warrior_soul,3,2,True,True,3
+DEADANDBURIEDSOUL_STOREITEM_1_NAME,DEADANDBURIEDSOUL_STOREITEM_1_DESC,50001016,Dead And Buried Soul,3,None,666,1,Dead And Buried Soul,sl_icon_rare_soul_eventJ,1,38,True,True,3
+TELL_NO_TALES_EDDIE_SOUL_NAME,TELL_NO_TALES_EDDIE_SOUL_DESC,50001017,Tell No Tales Eddie Soul,5,Past,666,1,Tell No Tales Eddie Soul,sl_icon_mythic_sentinel_soul,3,1,True,True,3
+NIGHTMAREUNLEASHEDSOUL_STOREITEM_1_NAME,NIGHTMAREUNLEASHEDSOUL_STOREITEM_1_DESC,50001018,Nightmare Unleashed Soul,3,None,666,1,Nightmare Unleashed Soul,sl_icon_rare_soul_eventF,1,34,True,True,3
+JESTER_OF_CHAOS_SOUL_NAME,JESTER_OF_CHAOS_SOUL_DESC,50001019,Jester Of Chaos Soul,5,Void,666,1,Jester Of Chaos Soul,sl_icon_mythic_assassin_soul,3,22,True,True,3
+HAUNTINGRITUALSOUL_STOREITEM_1_NAME,HAUNTINGRITUALSOUL_STOREITEM_1_DESC,50001020,Haunting Ritual Soul,3,None,666,1,Haunting Ritual Soul,sl_icon_rare_soul_eventH,1,36,True,True,3
+SENTINEL_PLAGUE_DANCER_SOUL_NAME,SENTINEL_PLAGUE_DANCER_SOUL_DESC,50001021,Sentinel Plague Dancer Soul,5,Past,666,1,Sentinel Plague Dancer Soul,sl_icon_mythic_sentinel_soul,3,1,True,True,3
+HALLOWEEN2023SOUL_STOREITEM_1_NAME,HALLOWEEN2023SOUL_STOREITEM_1_DESC,50001022,Halloween 2023 Soul,3,None,666,1,Halloween 2023 Soul,sl_icon_hallow_soul,1,12,True,True,3
+HALLOWEEN2023MYTHICALSOUL_NAME,HALLOWEEN2023MYTHICALSOUL_DESC,50001023,Halloween 2023 Mythical Soul,5,None,666,1,Halloween 2023 Mythical Soul,sl_icon_mythic_hallow_soul,3,12,True,True,3
+FRANKEDSTEIN_SOUL_NAME,FRANKEDSTEIN_SOUL_DESC,50001024,Frankedstein Soul,5,Past,666,1,Frankedstein Soul,sl_icon_mythic_sentinel_soul,3,1,True,True,3
+FATEDFUSIONSOUL_STOREITEM_1_NAME,FATEDFUSIONSOUL_STOREITEM_1_DESC,50001025,Fated Fusion Soul,3,None,666,1,Fated Fusion Soul,sl_icon_rare_soul_eventE,1,27,True,True,3
+LIFE_AND_POWER_EDDIE_SOUL_NAME,LIFE_AND_POWER_EDDIE_SOUL_DESC,50001026,Life And Power Eddie Soul,5,Past,666,1,Life And Power Eddie Soul,sl_icon_mythic_sentinel_soul,3,1,True,True,3
+TRICKORTREAT2023SOUL_STOREITEM_1_NAME,TRICKORTREAT2023SOUL_STOREITEM_1_DESC,50001027,Trick Or Treat 2023 Soul,2,None,666,1,Trick Or Treat 2023 Soul,sl_icon_common_soul_sentinel,0,1,True,True,3
+MELROYSSERENITYSOUL_STOREITEM_1_NAME,MELROYSSERENITYSOUL_STOREITEM_1_DESC,50001028,Melroys Serenity Soul,3,None,666,1,Melroys Serenity Soul,sl_icon_rare_soul_eventG,1,35,True,True,3
+NEPHTHYS_SOUL_NAME,NEPHTHYS_SOUL_DESC,50001029,Nephthys Soul,5,Void,666,1,Nephthys Soul,sl_icon_mythic_assassin_soul,3,22,True,True,3
+VENGEFUL_FENCER_SOUL_NAME,VENGEFUL_FENCER_SOUL_DESC,50001030,Vengeful Fencer Soul,5,Void,666,1,Vengeful Fencer Soul,sl_icon_assassin_soul,1,22,True,True,3
+TACTICALADVANCEMENTSOUL_STOREITEM_1_NAME,TACTICALADVANCEMENTSOUL_STOREITEM_1_DESC,50001031,Tactical Advancement Soul,3,None,666,1,Tactical Advancement Soul,sl_icon_rare_soul_eventB,1,24,True,True,3
+TANK_COMMANDER_EDDIE_SOUL_NAME,TANK_COMMANDER_EDDIE_SOUL_DESC,50001032,Tank Commander Eddie Soul,5,Past,666,1,Tank Commander Eddie Soul,sl_icon_mythic_sentinel_soul,3,1,True,True,3
+SOULFUL_SPIRITS_KEY_SOUL_NAME,SOULFUL_SPIRITS_KEY_SOUL_DESC,50001033,Soulful Spirits Key Soul,5,None,666,1,Soulful Spirits Key Soul,KeyDungeonK_DayOfTheDead,6,34,False,False,12
+ROCKNROLLSOUL_STOREITEM_1_NAME,ROCKNROLLSOUL_STOREITEM_1_DESC,50001034,Rock N Roll Soul,3,None,666,1,Rock N Roll Soul,sl_icon_rare_soul_eventI,1,37,True,True,3
+GLACIALSOUL_STOREITEM_1_NAME,GLACIALSOUL_STOREITEM_1_DESC,50001035,Glacial Soul,3,None,666,1,Glacial Soul,sl_icon_rare_soul_eventD,1,26,True,True,3
+GRYLA_WINTER_HEXCASTER_SOUL_NAME,GRYLA_WINTER_HEXCASTER_SOUL_DESC,50001036,Gryla Winter Hexcaster Soul,5,Space,666,1,Gryla Winter Hexcaster Soul,sl_icon_mythic_gunner_soul,3,3,True,True,3
+CUTTHROATSOUL_STOREITEM_1_NAME,CUTTHROATSOUL_STOREITEM_1_DESC,50001037,Cutthroat Soul,3,None,666,1,Cutthroat Soul,sl_icon_rare_soul_eventJ,1,38,True,True,3
+MACEDON_KING_EDDIE_SOUL_NAME,MACEDON_KING_EDDIE_SOUL_DESC,50001038,Macedon King Eddie Soul,5,Void,666,1,Macedon King Eddie Soul,sl_icon_mythic_assassin_soul,3,22,True,True,3
+DARKDISRUPTIONSOUL_STOREITEM_1_NAME,DARKDISRUPTIONSOUL_STOREITEM_1_DESC,50001039,Dark Disruption Soul,3,None,666,1,Dark Disruption Soul,sl_icon_rare_soul_eventC,1,25,True,True,3
+DREADBONE_WITCH_SOUL_NAME,DREADBONE_WITCH_SOUL_DESC,50001040,Dreadbone Witch Soul,5,Future,666,1,Dreadbone Witch Soul,sl_icon_mythic_magus_soul,3,0,True,True,3
+THE_LEGACY_KEY_SOUL_NAME,THE_LEGACY_KEY_SOUL_DESC,50001041,The Legacy Key Soul,5,None,666,1,The Legacy Key Soul,KeyDungeonK_FuturePast,6,43,False,False,12
+CHRISTMAS_2023_SOUL_STOREITEM_1_NAME,CHRISTMAS_2023_SOUL_STOREITEM_1_DESC,50001042,Christmas 2023 Soul,3,None,666,1,Christmas 2023 Soul,sl_icon_xmas_soul,1,14,True,True,3
+CHRISTMAS_2023_MYTHICAL_SOUL_NAME,CHRISTMAS_2023_MYTHICAL_SOUL_DESC,50001043,Christmas 2023 Mythical Soul,5,None,666,1,Christmas 2023 Mythical Soul,sl_icon_mythic_xmas_soul,3,14,True,True,3
+KRAMPUS_EDDIE_SOUL_NAME,KRAMPUS_EDDIE_SOUL_DESC,50001044,Krampus Eddie Soul,5,Void,666,1,Krampus Eddie Soul,sl_icon_mythic_clan_assassin_soul,3,43,True,True,3
+DARK_ADVENT_ANGEL_SOUL_NAME,DARK_ADVENT_ANGEL_SOUL_DESC,50001045,Dark Advent Angel Soul,5,Future,666,1,Dark Advent Angel Soul,sl_icon_mythic_magus_soul,3,0,True,True,3
+CHRISTMAS_2023_EPIC_SOUL_NAME,CHRISTMAS_2023_EPIC_SOUL_DESC,50001046,Christmas 2023 Epic Soul,4,None,666,1,Christmas 2023 Epic Soul,sl_icon_4star_xmas_soul,4,14,True,True,3
+CHRISTMAS_2023_MYTHICAL_WMS_SOUL_NAME,CHRISTMAS_2023_MYTHICAL_WMS_SOUL_DESC,50001047,Christmas 2023 WMS Mythical Soul,5,None,666,1,Christmas 2023 WMS Mythical Soul,sl_icon_mythic_warriormagus_soul,3,46,True,True,3
+CHRISTMAS_2023_MYTHICAL_GA_SOUL_NAME,CHRISTMAS_2023_MYTHICAL_GA_SOUL_DESC,50001048,Christmas 2023 GS Mythical Soul,5,None,666,1,Christmas 2023 GS Mythical Soul,sl_icon_mythic_gunassassin_soul,3,4,True,True,3
+REPENTANCESOUL_STOREITEM_1_NAME,REPENTANCESOUL_STOREITEM_1_DESC,50001049,Repentance Soul,3,None,666,1,Repentance Soul,sl_icon_rare_soul_eventF,1,34,True,True,3
+ELEVENTH_SAINT_SOUL_NAME,ELEVENTH_SAINT_SOUL_DESC,50001050,Eleventh Saint Soul,5,Past,666,1,Eleventh Saint Soul,sl_icon_mythic_clan_sentinel_soul,3,40,True,True,3
+SAINTANDSINNERSSOUL_STOREITEM_1_NAME,SAINTANDSINNERSSOUL_STOREITEM_1_DESC,50001051,Saint And Sinners Soul,5,None,666,1,Saint And Sinners Soul,sl_icon_rare_soul_eventH,1,36,True,True,3
+SIGN_OF_THE_CROSS_EDDIE_SOUL_NAME,SIGN_OF_THE_CROSS_EDDIE_SOUL_DESC,50001052,Sign Of The Cross Eddie Soul,5,Present,666,1,Sign Of The Cross Eddie Soul,sl_icon_mythic_warrior_soul,3,2,True,True,3
+METAL_MANIA_KEY_SOUL_NAME,METAL_MANIA_KEY_SOUL_DESC,50001053,Metal Mania Key Soul,5,None,100,1,Metal Mania Key Soul,KeyDungeonK_HellGate,5,42,False,False,12
+TALESUNTOLDSOUL_STOREITEM_1_NAME,TALESUNTOLDSOUL_STOREITEM_1_DESC,50001054,Tales Untold Soul,3,None,666,1,Tales Untold Soul,sl_icon_rare_soul_eventE,1,27,True,True,3
+LOSFER_WORDS_EDDIE_SOUL_NAME,LOSFER_WORDS_EDDIE_SOUL_DESC,50001055,Losfer Words Eddie Soul,5,Present,666,1,Losfer Words Eddie Soul,sl_icon_mythic_warrior_soul,3,2,True,True,3
+PHANTASMAL_FEASTER_SOUL_NAME,PHANTASMAL_FEASTER_SOUL_DESC,50001056,Phantasmal Feaster Soul,5,Present,666,1,Phantasmal Feaster Soul,sl_icon_rare_soul_warrior,1,2,True,True,3
+TIMEBREAKSOUL_STOREITEM_1_NAME,TIMEBREAKSOUL_STOREITEM_1_DESC,50001057,Time Break Soul,3,None,666,1,Time Break Soul,sl_icon_rare_soul_eventG,1,35,True,True,3
+SASQUATCH_EDDIE_SOUL_NAME,SASQUATCH_EDDIE_SOUL_DESC,50001058,Sasquatch Eddie Soul,5,Space,666,1,Sasquatch Eddie Soul,sl_icon_mythic_gunner_soul,3,3,True,True,3
+SHATTERED_SOUL_NAME,SHATTERED_SOUL_DESC,50001059,Shattered Soul,5,None,666,1,Shattered Soul,sl_icon_mythic_snow_soul,3,29,True,True,3
+INNERTURMOILSOUL_STOREITEM_1_NAME,INNERTURMOILSOUL_STOREITEM_1_DESC,50001060,Inner Turmoil Soul,3,None,666,1,Inner Turmoil Soul,sl_icon_rare_soul_eventB,1,24,True,True,3
+DIMENSIONAL_CUTTER_EDDIE_SOUL_NAME,DIMENSIONAL_CUTTER_EDDIE_SOUL_DESC,50001061,Dimensional Cutter Eddie Soul,5,Future,666,1,Dimensional Cutter Eddie Soul,sl_icon_mythic_magus_soul,3,0,True,True,3
+GOLDKEY(COMMON)SOUL_25_STOREITEM_1_NAME,GOLDKEY(COMMON)SOUL_STOREITEM_1_DESC,50001062,Gold Key 25 Soul (Common),1,Space,666,1,Gold Key 25 Soul (Common),KeyDungeonK_MatGold1,5,3,False,False,12
+GOLDKEY(RARE)SOUL_25_STOREITEM_1_NAME,GOLDKEY(RARE)SOUL_STOREITEM_1_DESC,50001063,Gold Key 25 Soul (Rare),2,Space,666,1,Gold Key 25 Soul (Rare),KeyDungeonK_MatGold3,6,3,False,False,12
+MASTERLESSSOUL_STOREITEM_1_NAME,MASTERLESSSOUL_STOREITEM_1_DESC,50001064,Masterless Soul,3,None,666,1,Masterless Soul,sl_icon_rare_soul_eventI,1,37,True,True,3
+RONIN_EDDIE_SOUL_NAME,RONIN_EDDIE_SOUL_DESC,50001065,Ronin Eddie Soul,5,Space,666,1,Ronin Eddie Soul,sl_icon_mythic_sentinel_soul,3,1,True,True,3
+INVADERSSOUL_STOREITEM_1_NAME,INVADERSSOUL_STOREITEM_1_DESC,50001066,Invaders Soul,3,None,666,1,Invaders Soul,sl_icon_rare_soul_eventD,1,26,True,True,3
+THE_BEAST_SOUL_NAME,THE_BEAST_SOUL_DESC,50001067,The Beast Soul,5,Void,666,1,The Beast Soul,sl_icon_mythic_assassin_soul,3,1,True,True,3
+EXPLORERSSOUL_STOREITEM_1_NAME,EXPLORERSSOUL_STOREITEM_1_DESC,50001068,Explorers Soul,3,None,666,1,Explorers Soul,sl_icon_rare_soul_eventJ,1,38,True,True,3
+BUSHIDA_RYO_SOUL_NAME,BUSHIDA_RYO_SOUL_DESC,50001069,Bushida Ryo Soul,5,Past,666,1,Bushida Ryo Soul,sl_icon_mythic_clan_sentinel_soul,3,40,True,True,3
+SATANICSOUL_STOREITEM_1_NAME,SATANICSOUL_STOREITEM_1_DESC,50001070,Satanic Soul,3,None,666,1,Satanic Soul,sl_icon_rare_soul_eventC,1,25,True,True,3
+SPECTRE_SOUL_NAME,SPECTRE_SOUL_DESC,50001071,Spectre Soul,5,Void,666,1,Spectre Soul,sl_icon_mythic_assassin_soul,3,22,True,True,3
+ENERGETICSOUL_STOREITEM_1_NAME,ENERGETICSOUL_STOREITEM_1_DESC,50001072,Energetic Soul,3,None,666,1,Energetic Soul,sl_icon_rare_soul_eventH,1,36,True,True,3
+DJ_MEOWDEN_SOUL_NAME,DJ_MEOWDEN_SOUL_DESC,50001073,DJ Meowden Soul,5,Void,666,1,DJ Meowden Soul,sl_icon_mythic_clan_assassin_soul,3,43,True,True,3
+REVERIESOUL_STOREITEM_1_NAME,REVERIESOUL_STOREITEM_1_DESC,50001074,Reverie Soul,3,None,666,1,Reverie Soul,sl_icon_rare_soul_eventF,1,34,True,True,3
+PURGATORY_EDDIE_SOUL_NAME,PURGATORY_EDDIE_SOUL_DESC,50001075,Purgatory Eddie Soul,5,Space,666,1,Purgatory Eddie Soul,sl_icon_mythic_gunner_soul,3,3,True,True,3
+DICHOTOMYSOUL_STOREITEM_1_NAME,DICHOTOMYSOUL_STOREITEM_1_DESC,50001076,Dichotomy Soul,3,None,666,1,Dichotomy Soul,sl_icon_rare_soul_eventE,1,27,True,True,3
+APOPHIS_EDDIE_SOUL_NAME,APOPHIS_EDDIE_SOUL_DESC,50001077,Apophis Eddie Soul,5,Future,666,1,Apophis Eddie Soul,sl_icon_mythic_magus_soul,3,0,True,True,3
+SALVAGEDSOUL_STOREITEM_1_NAME,SALVAGEDSOUL_STOREITEM_1_DESC,50001078,Salvaged Soul,3,None,666,1,Salvaged Soul,sl_icon_rare_soul_eventG,1,35,True,True,3
+ASSASSIN_TRASH_CAN_MIMIC_SOUL_NAME,ASSASSIN_TRASH_CAN_MIMIC_SOUL_DESC,50001079,Assassin Trash Can Mimic Soul,5,Void,666,1,Assassin Trash Can Mimic Soul,sl_icon_mythic_assassin_soul,3,22,True,True,3
+DARK_UNAWAKENED_BOLD_HAROLD_SOUL_NAME,DARK_UNAWAKENED_BOLD_HAROLD_SOUL_DESC,50001080,DU Bold Harold Soul,5,Void,666,1,DU Bold Harold Soul,sl_icon_mythic_clan_assassin_soul,3,43,True,True,3
+CROSSEDCUTLASSSOUL_STOREITEM_1_NAME,CROSSEDCUTLASSSOUL_STOREITEM_1_DESC,50001081,Crossed Cutlass Soul,3,None,666,1,Crossed Cutlass Soul,sl_icon_rare_soul_eventB,1,24,True,True,3
+AGLAONOE_SIREN_CORSAIR_SOUL_NAME,AGLAONOE_SIREN_CORSAIR_SOUL_DESC,50001082,Aglaonoe Siren Corsair Soul,4,Space,666,1,Aglaonoe Siren Corsair Soul,sl_icon_4star_soul_gunner,4,3,True,True,3
+RIDEORDIESOUL_STOREITEM_1_NAME,RIDEORDIESOUL_STOREITEM_1_DESC,50001083,Ride Or Die Soul,3,None,666,1,Ride Or Die Soul,sl_icon_rare_soul_eventI,1,37,True,True,3
+NEON_CYBERMETAL_EDDIE_SOUL_NAME,NEON_CYBERMETAL_EDDIE_SOUL_DESC,50001084,Neon Cybermetal Eddie Soul,5,Present,666,1,Neon Cybermetal Eddie Soul,sl_icon_mythic_warrior_soul,3,2,True,True,3
+COSMIC_BANSHEE_SOUL_NAME,COSMIC_BANSHEE_SOUL_DESC,50001085,Cosmic Banshee Soul,5,Present,666,1,Cosmic Banshee Soul,sl_icon_mythic_clan_warrior_soul,3,39,True,True,3
+IMMORTAL2024SOUL_STOREITEM_1_NAME,IMMORTAL2024SOUL_STOREITEM_1_DESC,50001086,Immortal 2024 Soul,3,None,666,1,Immortal 2024 Soul,sl_icon_immortal_soul,1,10,True,True,3
+MYTHICALIMMORTAL2024_SOUL_NAME,MYTHICALIMMORTAL2024_SOUL_DESC,50001087,Mythical Immortal 2024 Soul,5,None,666,1,Mythical Immortal 2024 Soul,sl_icon_mythic_immortal_soul,3,10,True,True,3
+TROOPER_BOTTLE_SOUL_NAME,TROOPER_BOTTLE_SOUL_DESC,50001088,Trooper Bottle Soul,5,Future,666,1,Trooper Bottle Soul,sl_icon_rare_soul_magus,1,0,True,True,3
+FORESEENSOUL_STOREITEM_1_NAME,FORESEENSOUL_STOREITEM_1_DESC,50001089,Foreseen Soul,3,None,666,1,Foreseen Soul,sl_icon_rare_soul_eventD,1,26,True,True,3
+SENTINEL_MYSTIC_SOUL_NAME,SENTINEL_MYSTIC_SOUL_DESC,50001090,Sentinel Mystic Soul,5,Past,666,1,Sentinel Mystic Soul,sl_icon_mythic_sentinel_soul,3,1,True,True,3
+FINALDESTINYSOUL_STOREITEM_1_NAME,FINALDESTINYSOUL_STOREITEM_1_DESC,50001091,Final Destiny Soul,3,None,666,1,Final Destiny Soul,sl_icon_rare_soul_eventJ,1,38,True,True,3
+RAGNAROK_EDDIE_SOUL_NAME,RAGNAROK_EDDIE_SOUL_DESC,50001092,Ragnarok Eddie Soul,5,Space,666,1,Ragnarok Eddie Soul,sl_icon_mythic_gunner_soul,3,3,True,True,3
+FLOATINGISLESOUL_STOREITEM_1_NAME,FLOATINGISLESOUL_STOREITEM_1_DESC,50001093,Floating Isle Soul,3,None,666,1,Floating Isle Soul,sl_icon_rare_soul_eventC,1,25,True,True,3
+WARRIOR_FOMORIAN_SOUL_NAME,WARRIOR_FOMORIAN_SOUL_DESC,50001094,Warrior Fomorian Soul,5,Present,666,1,Warrior Fomorian Soul,sl_icon_mythic_warrior_soul,3,2,True,True,3
+KING_OF_ARTHUR_EDDIE_SOUL_NAME,KING_OF_ARTHUR_EDDIE_SOUL_DESC,50001095,King Arthur Eddie Soul,5,Past,666,1,King Arthur Eddie Soul,sl_icon_mythic_sentinel_soul,3,1,True,True,3
+SINFULSANCTITYSOUL_STOREITEM_1_NAME,SINFULSANCTITYSOUL_STOREITEM_1_DESC,50001096,Sinful Sanctity Soul,3,None,666,1,Sinful Sanctity Soul,sl_icon_rare_soul_eventH,1,36,True,True,3
+COSMIC_ANGEL_SOUL_NAME,COSMIC_ANGEL_SOUL_DESC,50001097,Cosmic Angel Soul,5,Space,666,1,Cosmic Angel Soul,sl_icon_mythic_clan_gunner_soul,3,42,True,True,3
+COSMIC_DARK_ANGEL_SOUL_NAME,COSMIC_DARK_ANGEL_SOUL_DESC,50001098,Cosmic Dark Angel Soul,5,Void,666,1,Cosmic Dark Angel Soul,sl_icon_mythic_clan_assassin_soul,3,43,True,True,3
+IMMUTABLESOUL_STOREITEM_1_NAME,IMMUTABLESOUL_STOREITEM_1_DESC,50001099,Immutable Soul,3,None,666,1,Immutable Soul,sl_icon_rare_soul_eventF,1,34,True,True,3
+HEAVENS_ARBITER_URIEL_SOUL_NAME,HEAVENS_ARBITER_URIEL_SOUL_DESC,50001100,Heavens Arbiter Uriel Soul,5,Future,666,1,Heavens Arbiter Uriel Soul,sl_icon_mythic_magus_soul,3,0,True,True,3
+DEVOUTFEALTYSOUL_STOREITEM_1_NAME,DEVOUTFEALTYSOUL_STOREITEM_1_DESC,50001101,Devout Fealty Soul,3,None,666,1,Devout Fealty Soul,sl_icon_rare_soul_eventE,1,27,True,True,3
+NOVA_REAPER_BOSS_SOUL_NAME,NOVA_REAPER_BOSS_SOUL_DESC,50001102,Nova Reaper Boss Soul,5,Present,666,1,Nova Reaper Boss Soul,sl_icon_mythic_warrior_soul,3,2,True,True,3
+ANNIVERSARY2024SOUL_STOREITEM_1_NAME,ANNIVERSARY2024SOUL_STOREITEM_1_DESC,50001103,Anniversary 8 Soul,3,None,666,1,Anniversary 8 Soul,sl_icon_rare_soul_event,1,8,True,True,3
+ANNIVERSARY2024MYTHICSOUL_NAME,ANNIVERSARY2024MYTHICSOUL_DESC,50001104,Anniversary 8 Mythic Soul,5,None,666,1,Anniversary 8 Mythic Soul,sl_icon_aqua_mythic_soul,3,31,True,True,3
+ANNIVERSARY2024WARRIORMYTHICSOUL_NAME,ANNIVERSARY2024WARRIORMYTHICSOUL_DESC,50001105,Anniversary 8 Warrior Mythic Soul,5,Present,666,1,Anniversary 8 Warrior Mythic Soul,sl_icon_mythic_warrior_soul,3,2,True,True,3
+ANNIVERSARY2024MAGUSMYTHICSOUL_NAME,ANNIVERSARY2024MAGUSMYTHICSOUL_DESC,50001106,Anniversary 8 Magus Mythic Soul,5,Future,666,1,Anniversary 8 Magus Mythic Soul,sl_icon_mythic_magus_soul,3,0,True,True,3
+ANNIVERSARY2024SENTINELMYTHICSOUL_NAME,ANNIVERSARY2024SENTINELMYTHICSOUL_DESC,50001107,Anniversary 8 Sentinel Mythic Soul,5,Past,666,1,Anniversary 8 Sentinel Mythic Soul,sl_icon_mythic_sentinel_soul,3,1,True,True,3
+ANNIVERSARY2024GUNNERMYTHICSOUL_NAME,ANNIVERSARY2024GUNNERMYTHICSOUL_DESC,50001108,Anniversary 8 Gunner Mythic Soul,5,Space,666,1,Anniversary 8 Gunner Mythic Soul,sl_icon_mythic_gunner_soul,3,3,True,True,3
+ANNIVERSARY2024ASSASSINMYTHICSOUL_NAME,ANNIVERSARY2024ASSASSINMYTHICSOUL_DESC,50001109,Anniversary 8 Assassin Mythic Soul,5,Void,666,1,Anniversary 8 Assassin Mythic Soul,sl_icon_mythic_assassin_soul,3,22,True,True,3
+FELISSOUL_STOREITEM_1_NAME,FELISSOUL_STOREITEM_1_DESC,50001110,Felis Soul,3,None,666,1,Felis Soul,sl_icon_rare_soul_eventG,1,35,True,True,3
+IRIOMOTE_COSMIC_LEOPARD_SOUL_NAME,IRIOMOTE_COSMIC_LEOPARD_SOUL_DESC,50001111,Iriomote Cosmic Leopard Soul,5,Space,666,1,Iriomote Cosmic Leopard Soul,sl_icon_mythic_gunner_soul,3,3,True,True,3
+NATURESPROTECTORSOUL_STOREITEM_1_NAME,NATURESPROTECTORSOUL_STOREITEM_1_DESC,50001112,Natures Protector Soul,3,None,666,1,Natures Protector Soul,sl_icon_rare_soul_eventB,1,24,True,True,3
+WOODROW_FOREST_GUARDIAN_SOUL_NAME,WOODROW_FOREST_GUARDIAN_SOUL_DESC,50001113,Woodrow Forest Guardian Soul,5,Past,666,1,Woodrow Forest Guardian Soul,sl_icon_mythic_sentinel_soul,3,1,True,True,3
+SATIATEDSOUL_STOREITEM_1_NAME,SATIATEDSOUL_STOREITEM_1_DESC,50001114,Satiated Soul,3,None,666,1,Satiated Soul,sl_icon_rare_soul_eventI,1,37,True,True,3
+PRISON_BAKER_SOUL_NAME,PRISON_BAKER_SOUL_DESC,50001115,Prison Baker Soul,3,Past,666,1,Prison Baker Soul,sl_icon_rare_soul_sentinel,1,1,True,True,3
+UNFURLEDWINGSSOUL_STOREITEM_1_NAME,UNFURLEDWINGSSOUL_STOREITEM_1_DESC,50001116,Unfurled Wings Soul,3,None,666,1,Unfurled Wings Soul,sl_icon_rare_soul_eventD,1,26,True,True,3
+ZEPHYRA_SOUL_NAME,ZEPHYRA_SOUL_DESC,50001117,Zephyra Soul,4,Present,666,1,Zephyra Soul,sl_icon_4star_soul_warrior,4,2,True,True,3
+DIAGNOSISSOUL_STOREITEM_1_NAME,DIAGNOSISSOUL_STOREITEM_1_DESC,50001118,Diagnosis Soul,3,None,666,1,Diagnosis Soul,sl_icon_rare_soul_eventJ,1,38,True,True,3
+ARCANE_ARTS_EDDIE_SOUL_NAME,ARCANE_ARTS_EDDIE_SOUL_DESC,50001119,Arcane Arts Eddie Soul,5,Future,666,1,Arcane Arts Eddie Soul,sl_icon_mythic_magus_soul,3,0,True,True,3
+BLOODBATH_CHARLOTTE_SOUL_NAME,BLOODBATH_CHARLOTTE_SOUL_DESC,50001120,Bloodbath Charlotte Soul,5,Past,666,1,Bloodbath Charlotte Soul,sl_icon_rare_soul_sentinel,1,1,True,True,3
+DAYS_OF_FUTURE_PAST_KEY_SOUL_NAME,DAYS_OF_FUTURE_PAST_KEY_SOUL_DESC,50001121,Days Of Future Past Key Soul,3,None,666,1,Days Of Future Past Key Soul,KeyDungeonK_FutrePast,5,20,False,False,12
+GUNPOWDERSOUL_STOREITEM_1_NAME,GUNPOWDERSOUL_STOREITEM_1_DESC,50001122,Gunpowder Soul,3,None,666,1,Gunpowder Soul,sl_icon_rare_soul_eventC,1,25,True,True,3
+HAUNTED_CANNON_SOUL_NAME,HAUNTED_CANNON_SOUL_DESC,50001123,Haunted Cannon Soul,5,Past,666,1,Haunted Cannon Soul,sl_icon_mythic_sentinel_soul,3,1,True,True,3
+FEARNOSOUL_STOREITEM_1_NAME,FEARNOSOUL_STOREITEM_1_DESC,50001124,Fear No Soul,3,None,666,1,Fear No Soul,sl_icon_rare_soul_eventH,1,36,True,True,3
+ELEMENTAL_EDDIE_SOUL_NAME,ELEMENTAL_EDDIE_SOUL_DESC,50001125,Elemental Eddie Soul,5,None,666,1,Elemental Eddie Soul,sl_icon_mythic_awaken_soul,3,16,True,True,3
+ASKEWSOUL_STOREITEM_1_NAME,ASKEWSOUL_STOREITEM_1_DESC,50001126,Askew Soul,3,None,666,1,Askew Soul,sl_icon_rare_soul_eventF,1,34,True,True,3
+DECEPTIVE_VISIONS_EDDIE_SOUL_NAME,DECEPTIVE_VISIONS_EDDIE_SOUL_DESC,50001127,Deceptive Visions Eddie Soul,2,Void,666,1,Deceptive Visions Eddie Soul,sl_icon_common_soul_bronze,0,19,True,True,3
+HALLOWEEN2024SOUL_STOREITEM_1_NAME,HALLOWEEN2024SOUL_STOREITEM_1_DESC,50001128,Halloween 2024 Soul,3,None,666,1,Halloween 2024 Soul,sl_icon_hallow_soul,1,12,True,True,3
+HALLOWEEN2024MYTHICALSOUL_NAME,HALLOWEEN2024MYTHICALSOUL_DESC,50001129,Halloween 2024 Mythical Soul,5,None,666,1,Halloween 2024 Mythical Soul,sl_icon_mythic_hallow_soul,3,12,True,True,3
+MISPLACEDSOUL_STOREITEM_1_NAME,MISPLACEDSOUL_STOREITEM_1_DESC,50001130,Misplaced Soul,3,None,666,1,Misplaced Soul,sl_icon_rare_soul_eventE,1,27,True,True,3
+GAL01_SOUL_NAME,GAL01_SOUL_DESC,50001131,GAL01 Soul,4,Void,666,1,GAL01 Soul,sl_icon_4star_soul_assassin,4,22,True,True,3
+MERCIFULSOUL_STOREITEM_1_NAME,MERCIFULSOUL_STOREITEM_1_DESC,50001132,Merciful Soul,3,None,666,1,Merciful Soul,sl_icon_rare_soul_eventG,1,35,True,True,3
+VALHALLA_MAIDEN_ASSASSIN_SOUL_NAME,VALHALLA_MAIDEN_ASSASSIN_SOUL_DESC,50001133,Assassin Valhalla Maiden Soul,3,Void,666,1,Assassin Valhalla Maiden Soul,sl_icon_assassin_soul,1,22,True,True,3
+TRICKORTREAT2024SOUL_STOREITEM_1_NAME,TRICKORTREAT2024SOUL_STOREITEM_1_DESC,50001134,Trick Or Treat 2024 Soul,2,None,666,1,Trick Or Treat 2024 Soul,sl_icon_common_soul_aqua,0,31,True,True,3
+TWINARROWSSOUL_STOREITEM_1_NAME,TWINARROWSSOUL_STOREITEM_1_DESC,50001135,Twin Arrows Soul,3,None,666,1,Twin Arrows Soul,sl_icon_rare_soul_eventD,1,26,True,True,3
+MONGOLIAN_ARCHER_DUO_SOUL_NAME,MONGOLIAN_ARCHER_DUO_SOUL_DESC,50001136,Mongolian Archer Duo Soul,5,Space,666,1,Mongolian Archer Duo Soul,sl_icon_mythic_gunassassin_soul,3,4,True,True,3
+FULLMOONSOUL_STOREITEM_1_NAME,FULLMOONSOUL_STOREITEM_1_DESC,50001137,Full Moon Soul,3,None,666,1,Full Moon Soul,sl_icon_rare_soul_eventI,1,37,True,True,3
+ATUK_COSMIC_WOLF_SOUL_NAME,ATUK_COSMIC_WOLF_SOUL_DESC,50001138,Atuk Cosmic Wolf Soul,3,Present,666,1,Atuk Cosmic Wolf Soul,sl_icon_rare_soul_warrior,1,2,True,True,3
+ANCESTRALSOUL_STOREITEM_1_NAME,ANCESTRALSOUL_STOREITEM_1_DESC,50001139,Ancestral Soul,3,None,666,1,Ancestral Soul,sl_icon_rare_soul_eventB,1,24,True,True,3
+MICTECACIHUATL_SOUL_NAME,MICTECACIHUATL_SOUL_DESC,50001140,Mictecacihuatl Soul,5,Present,666,1,Mictecacihuatl Soul,sl_icon_mythic_warrior_soul,3,2,True,True,3
+CLOAKEDSOUL_STOREITEM_1_NAME,CLOAKEDSOUL_STOREITEM_1_DESC,50001141,Cloaked Soul,3,None,666,1,Cloaked Soul,sl_icon_rare_soul_eventJ,1,38,True,True,3
+WARRIOR_MYSTIC_SOUL_NAME,WARRIOR_MYSTIC_SOUL_DESC,50001142,Warrior Mystic Soul,5,Present,666,1,Warrior Mystic Soul,sl_icon_mythic_warrior_soul,3,2,True,True,3
+STRANDED_SPACESHIP_KEY_SOUL_NAME,STRANDED_SPACESHIP_KEY_SOUL_DESC,50001143,Stranded Spaceship Key Soul,4,None,666,1,Stranded Spaceship Key Soul,KeyDungeonK_DarkTri_Purple,6,6,False,False,12
+MONGOL_ARCHER_GUNNER_SOUL_NAME,MONGOL_ARCHER_GUNNER_SOUL_DESC,50001144,Gunner Mongol Archer Soul,5,Space,666,1,Gunner Mongol Archer Soul,sl_icon_mythic_gunner_soul,3,3,True,True,3
+MONGOL_ARCHER_ASSASSIN_SOUL_NAME,MONGOL_ARCHER_ASSASSIN_SOUL_DESC,50001145,Assassin Mongol Archer Soul,5,Void,666,1,Assassin Mongol Archer Soul,sl_icon_mythic_assassin_soul,3,22,True,True,3
+DARK_ADVENT_KING_ARTHUR_SOUL_NAME,DARK_ADVENT_KING_ARTHUR_SOUL_DESC,50001146,Dark Advent King Arthur Soul,5,Space,666,1,Dark Advent King Arthur Soul,sl_icon_gun_soul,1,3,True,True,3
+EXPEDITIONSOUL_STOREITEM_1_NAME,EXPEDITIONSOUL_STOREITEM_1_DESC,50001147,Expedition Soul,3,None,666,1,Expedition Soul,sl_icon_rare_soul_eventC,1,25,True,True,3
+SENTINEL_SANCTIFIED_TEMPLAR_KNIGHT_SOUL_NAME,SENTINEL_SANCTIFIED_TEMPLAR_KNIGHT_SOUL_DESC,50001148,Sentinel STK Soul,4,Past,666,1,Sentinel STK Soul,sl_icon_4star_soul_sentinel,4,1,True,True,3
+CHRISTMAS_2024_SOUL_STOREITEM_1_NAME,CHRISTMAS_2024_SOUL_STOREITEM_1_DESC,50001149,Christmas 2024 Soul,3,None,666,1,Christmas 2024 Soul,sl_icon_xmas_soul,1,14,True,True,3
+CHRISTMAS_2024_EPIC_SOUL_NAME,CHRISTMAS_2024_EPIC_SOUL_DESC,50001150,Christmas 2024 Epic Soul,5,None,666,1,Christmas 2024 Epic Soul,sl_icon_4star_xmas_soul,4,14,True,True,3
+CHRISTMAS_2024_MYTHICAL_SOUL_NAME,CHRISTMAS_2024_MYTHICAL_SOUL_DESC,50001151,Christmas 2024 Mythic Soul,5,None,666,1,Christmas 2024 Mythic Soul,sl_icon_mythic_xmas_soul,3,14,True,True,3
+CHRISTMAS_2024_WARRIOR_MYTHIC_SOUL_NAME,CHRISTMAS_2024_WARRIOR_MYTHIC_SOUL_DESC,50001152,Christmas 2024 Warrior Mythic Soul,5,Present,666,1,Christmas 2024 Warrior Mythic Soul,sl_icon_mythic_warrior_soul,3,2,True,True,3
+CHRISTMAS_2024_MAGUS_MYTHIC_SOUL_NAME,CHRISTMAS_2024_MAGUS_MYTHIC_SOUL_DESC,50001153,Christmas 2024 Magus Mythic Soul,5,Future,666,1,Christmas 2024 Magus Mythic Soul,sl_icon_mythic_magus_soul,3,0,True,True,3
+CHRISTMAS_2024_SENTINEL_MYTHIC_SOUL_NAME,CHRISTMAS_2024_SENTINEL_MYTHIC_SOUL_DESC,50001154,Christmas 2024 Sentinel Mythic Soul,5,Past,666,1,Christmas 2024 Sentinel Mythic Soul,sl_icon_mythic_sentinel_soul,3,1,True,True,3
+CHRISTMAS_2024_GUNNER_MYTHIC_SOUL_NAME,CHRISTMAS_2024_GUNNER_MYTHIC_SOUL_DESC,50001155,Christmas 2024 Gunner Mythic Soul,5,Space,666,1,Christmas 2024 Gunner Mythic Soul,sl_icon_mythic_gunner_soul,3,3,True,True,3
+CHRISTMAS_2024_ASSASSIN_MYTHIC_SOUL_NAME,CHRISTMAS_2024_ASSASSIN_MYTHIC_SOUL_DESC,50001156,Christmas 2024 Assassin Mythic Soul,5,Void,666,1,Christmas 2024 Assassin Mythic Soul,sl_icon_mythic_assassin_soul,3,22,True,True,3
+DEMON_PRINCE_BELSNICKEL_SOUL_NAME,DEMON_PRINCE_BELSNICKEL_SOUL_DESC,50001157,Demon Prince Belsnickel Soul,5,Void,666,1,Demon Prince Belsnickel Soul,sl_icon_mythic_clan_assassin_soul,3,43,True,True,3
+DEADLYAIMSOUL_STOREITEM_1_NAME,DEADLYAIMSOUL_STOREITEM_1_DESC,50001158,Deadly Aim Soul,3,None,666,1,Deadly Aim Soul,sl_icon_rare_soul_eventH,1,36,True,True,3
+CIPHERA_WOMAN_IN_UNIFORM_SOUL_NAME,CIPHERA_WOMAN_IN_UNIFORM_SOUL_DESC,50001159,Ciphera Woman In Uniform Soul,3,Present,666,1,Ciphera Woman In Uniform Soul,sl_icon_rare_soul_warrior,1,2,True,True,3
+SUNSET_SOUL_NAME,SUNSET_SOUL_DESC,50001160,Sunset Soul,3,None,666,1,Sunset Soul,sl_icon_holy_soul,1,17,True,True,3

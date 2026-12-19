@@ -1,0 +1,98 @@
+locName;locDescription;id;name;starLevel;affinity;lootValue;goldRatio;useTable;sellTable;icon;isEvolutionMaterial;locNameDrop;locDescriptionDrop
+red_rune_I_name;red_rune_I_desc;40000001;Red Rune I;1;Present;50;3;Rune Table;Sell Table;rune_xp_red;False;EVORUNE_TITLE;LOL_EVO_2STAR_OVERRIDE_DESC
+red_rune_II_name;red_rune_II_desc;40000002;Red Rune II;2;Present;175;3;Rune Table;Sell Table;rune_xp_red;False;EVORUNE_TITLE;LOL_EVO_2STAR_OVERRIDE_DESC
+red_rune_III_name;red_rune_III_desc;40000003;Red Rune III;3;Present;1000;3;Rune Table;Sell Table;rune_xp_red;False;EVORUNE_TITLE;LOL_EVO_2STAR_OVERRIDE_DESC
+red_rune_IV_name;red_rune_IV_desc;40000004;Red Rune IV;4;Present;2000;3;Rune Table;Sell Table;rune_xp_red;False;EVORUNE_TITLE;LOL_EVO_2STAR_OVERRIDE_DESC
+red_rune_V_name;red_rune_V_desc;40000005;Red Rune V;5;Present;4800;3;Rune Table;Sell Table;rune_xp_red;False;EVORUNE_TITLE;LOL_EVO_2STAR_OVERRIDE_DESC
+blue_rune_I_name;blue_rune_I_desc;40000006;Blue Rune I;1;Future;50;3;Rune Table;Sell Table;rune_xp_blue;False;EVORUNE_TITLE;LOL_EVO_2STAR_OVERRIDE_DESC
+blue_rune_II_name;blue_rune_II_desc;40000007;Blue Rune II;2;Future;175;3;Rune Table;Sell Table;rune_xp_blue;False;EVORUNE_TITLE;LOL_EVO_2STAR_OVERRIDE_DESC
+blue_rune_III_name;blue_rune_III_desc;40000008;Blue Rune III;3;Future;1000;3;Rune Table;Sell Table;rune_xp_blue;False;EVORUNE_TITLE;LOL_EVO_2STAR_OVERRIDE_DESC
+blue_rune_IV_name;blue_rune_IV_desc;40000009;Blue Rune IV;4;Future;2000;3;Rune Table;Sell Table;rune_xp_blue;False;EVORUNE_TITLE;LOL_EVO_2STAR_OVERRIDE_DESC
+blue_rune_V_name;blue_rune_V_desc;40000010;Blue Rune V;5;Future;4800;3;Rune Table;Sell Table;rune_xp_blue;False;EVORUNE_TITLE;LOL_EVO_2STAR_OVERRIDE_DESC
+green_rune_I_name;green_rune_I_desc;40000011;Green Rune I;1;Past;50;3;Rune Table;Sell Table;rune_xp_green;False;EVORUNE_TITLE;LOL_EVO_2STAR_OVERRIDE_DESC
+green_rune_II_name;green_rune_II_desc;40000012;Green Rune II;2;Past;175;3;Rune Table;Sell Table;rune_xp_green;False;EVORUNE_TITLE;LOL_EVO_2STAR_OVERRIDE_DESC
+green_rune_III_name;green_rune_III_desc;40000013;Green Rune III;3;Past;1000;3;Rune Table;Sell Table;rune_xp_green;False;EVORUNE_TITLE;LOL_EVO_2STAR_OVERRIDE_DESC
+green_rune_IV_name;green_rune_IV_desc;40000014;Green Rune IV;4;Past;2000;3;Rune Table;Sell Table;rune_xp_green;False;EVORUNE_TITLE;LOL_EVO_2STAR_OVERRIDE_DESC
+green_rune_V_name;green_rune_V_desc;40000015;Green Rune V;5;Past;4800;3;Rune Table;Sell Table;rune_xp_green;False;EVORUNE_TITLE;LOL_EVO_2STAR_OVERRIDE_DESC
+gold_rune_I_name;gold_rune_I_desc;40000016;Gold Rune I;1;Space;50;3;Rune Table;Sell Table;rune_xp_gold;False;EVORUNE_TITLE;LOL_EVO_2STAR_OVERRIDE_DESC
+gold_rune_II_name;gold_rune_II_desc;40000017;Gold Rune II;2;Space;175;3;Rune Table;Sell Table;rune_xp_gold;False;EVORUNE_TITLE;LOL_EVO_2STAR_OVERRIDE_DESC
+gold_rune_III_name;gold_rune_III_desc;40000018;Gold Rune III;3;Space;1000;3;Rune Table;Sell Table;rune_xp_gold;False;EVORUNE_TITLE;LOL_EVO_2STAR_OVERRIDE_DESC
+gold_rune_IV_name;gold_rune_IV_desc;40000019;Gold Rune IV;4;Space;2000;3;Rune Table;Sell Table;rune_xp_gold;False;EVORUNE_TITLE;LOL_EVO_2STAR_OVERRIDE_DESC
+gold_rune_V_name;gold_rune_V_desc;40000020;Gold Rune V;5;Space;4800;3;Rune Table;Sell Table;rune_xp_gold;False;EVORUNE_TITLE;LOL_EVO_2STAR_OVERRIDE_DESC
+purple_rune_I_name;purple_rune_I_desc;40000021;Purple Rune I;1;Void;50;3;Rune Table;Sell Table;rune_xp_purple;False;EVORUNE_TITLE;LOL_EVO_2STAR_OVERRIDE_DESC
+purple_rune_II_name;purple_rune_II_desc;40000022;Purple Rune II;2;Void;175;3;Rune Table;Sell Table;rune_xp_purple;False;EVORUNE_TITLE;LOL_EVO_2STAR_OVERRIDE_DESC
+purple_rune_III_name;purple_rune_III_desc;40000023;Purple Rune III;3;Void;1000;3;Rune Table;Sell Table;rune_xp_purple;False;EVORUNE_TITLE;LOL_EVO_2STAR_OVERRIDE_DESC
+purple_rune_IV_name;purple_rune_IV_desc;40000024;Purple Rune IV;4;Void;2000;3;Rune Table;Sell Table;rune_xp_purple;False;EVORUNE_TITLE;LOL_EVO_2STAR_OVERRIDE_DESC
+purple_rune_V_name;purple_rune_V_desc;40000025;Purple Rune V;5;Void;4800;3;Rune Table;Sell Table;rune_xp_purple;False;EVORUNE_TITLE;LOL_EVO_2STAR_OVERRIDE_DESC
+red_evo_rune_I_name;red_evo_rune_I_desc;40000026;Red Evo Rune I;1;Present;250;3;Rune Table EVO;Sell Table;rune_evo_red1;True;EVORUNE_TITLE;EVORUNE_1STAR_RED_DROPDESC
+red_evo_rune_II_name;red_evo_rune_II_desc;40000027;Red Evo Rune II;2;Present;875;3;Rune Table EVO;Sell Table;rune_evo_red2;True;EVORUNE_TITLE;EVORUNE_2STAR_RED_DROPDESC
+red_evo_rune_III_name;red_evo_rune_III_desc;40000028;Red Evo Rune III;3;Present;1615;3;Rune Table EVO;Sell Table;rune_evo_red3;True;EVORUNE_TITLE;EVORUNE_3STAR_RED_DROPDESC
+red_evo_rune_IV_name;red_evo_rune_IV_desc;40000029;Red Evo Rune IV;4;Present;1;3;Rune Table EVO;Sell Table;rune_evo_red;True;EVORUNE_TITLE;LOL_EVO_2STAR_OVERRIDE_DESC
+red_evo_rune_V_name;red_evo_rune_V_desc;40000030;Red Evo Rune V;5;Present;1;3;Rune Table EVO;Sell Table;rune_evo_red;True;EVORUNE_TITLE;LOL_EVO_2STAR_OVERRIDE_DESC
+blue_evo_rune_I_name;blue_evo_rune_I_desc;40000031;Blue Evo Rune I;1;Future;250;3;Rune Table EVO;Sell Table;rune_evo_blue1;True;EVORUNE_TITLE;EVORUNE_1STAR_BLUE_DROPDESC
+blue_evo_rune_II_name;blue_evo_rune_II_desc;40000032;Blue Evo Rune II;2;Future;875;3;Rune Table EVO;Sell Table;rune_evo_blue2;True;EVORUNE_TITLE;EVORUNE_2STAR_BLUE_DROPDESC
+blue_evo_rune_III_name;blue_evo_rune_III_desc;40000033;Blue Evo Rune III;3;Future;1615;3;Rune Table EVO;Sell Table;rune_evo_blue3;True;EVORUNE_TITLE;EVORUNE_3STAR_BLUE_DROPDESC
+blue_evo_rune_IV_name;blue_evo_rune_IV_desc;40000034;Blue Evo Rune IV;4;Future;1;3;Rune Table EVO;Sell Table;rune_evo_blue;True;EVORUNE_TITLE;LOL_EVO_2STAR_OVERRIDE_DESC
+blue_evo_rune_V_name;blue_evo_rune_V_desc;40000035;Blue Evo Rune V;5;Future;1;3;Rune Table EVO;Sell Table;rune_evo_blue;True;EVORUNE_TITLE;LOL_EVO_2STAR_OVERRIDE_DESC
+green_evo_rune_I_name;green_evo_rune_I_desc;40000036;Green Evo Rune I;1;Past;250;3;Rune Table EVO;Sell Table;rune_evo_green1;True;EVORUNE_TITLE;EVORUNE_1STAR_GREEN_DROPDESC
+green_evo_rune_II_name;green_evo_rune_II_desc;40000037;Green Evo Rune II;2;Past;875;3;Rune Table EVO;Sell Table;rune_evo_green2;True;EVORUNE_TITLE;EVORUNE_2STAR_GREEN_DROPDESC
+green_evo_rune_III_name;green_evo_rune_III_desc;40000038;Green Evo Rune III;3;Past;1615;3;Rune Table EVO;Sell Table;rune_evo_green3;True;EVORUNE_TITLE;EVORUNE_3STAR_GREEN_DROPDESC
+green_evo_rune_IV_name;green_evo_rune_IV_desc;40000039;Green Evo Rune IV;4;Past;1;3;Rune Table EVO;Sell Table;rune_evo_green;True;EVORUNE_TITLE;LOL_EVO_2STAR_OVERRIDE_DESC
+green_evo_rune_IV_name;green_evo_rune_IV_desc;40000040;Green Evo Rune V;5;Past;1;3;Rune Table EVO;Sell Table;rune_evo_green;True;EVORUNE_TITLE;LOL_EVO_2STAR_OVERRIDE_DESC
+gold_evo_rune_I_name;gold_evo_rune_I_desc;40000041;Gold Evo Rune I;1;Space;250;3;Rune Table EVO;Sell Table;rune_evo_gold1;True;EVORUNE_TITLE;EVORUNE_1STAR_YELLOW_DROPDESC
+gold_evo_rune_II_name;gold_evo_rune_II_desc;40000042;Gold Evo Rune II;2;Space;875;3;Rune Table EVO;Sell Table;rune_evo_gold2;True;EVORUNE_TITLE;EVORUNE_2STAR_YELLOW_DROPDESC
+gold_evo_rune_III_name;gold_evo_rune_III_desc;40000043;Gold Evo Rune III;3;Space;1615;3;Rune Table EVO;Sell Table;rune_evo_gold3;True;EVORUNE_TITLE;EVORUNE_3STAR_YELLOW_DROPDESC
+gold_evo_rune_IV_name;gold_evo_rune_IV_desc;40000044;Gold Evo Rune IV;4;Space;1;3;Rune Table EVO;Sell Table;rune_evo_gold;True;EVORUNE_TITLE;LOL_EVO_2STAR_OVERRIDE_DESC
+gold_evo_rune_V_name;gold_evo_rune_V_desc;40000045;Gold Evo Rune V;5;Space;1;3;Rune Table EVO;Sell Table;rune_evo_gold;True;EVORUNE_TITLE;LOL_EVO_2STAR_OVERRIDE_DESC
+purple_evo_rune_I_name;purple_evo_rune_I_desc;40000046;Purple Evo Rune I;1;Void;250;3;Rune Table EVO;Sell Table;rune_evo_purple1;True;EVORUNE_TITLE;EVORUNE_1STAR_PURPLE_DROPDESC
+purple_evo_rune_II_name;purple_evo_rune_II_desc;40000047;Purple Evo Rune II;2;Void;875;3;Rune Table EVO;Sell Table;rune_evo_purple2;True;EVORUNE_TITLE;EVORUNE_2STAR_PURPLE_DROPDESC
+purple_evo_rune_III_name;purple_evo_rune_III_desc;40000048;Purple Evo Rune III;3;Void;1615;3;Rune Table EVO;Sell Table;rune_evo_purple3;True;EVORUNE_TITLE;EVORUNE_3STAR_PURPLE_DROPDESC
+purple_evo_rune_IV_name;purple_evo_rune_IV_desc;40000049;Purple Evo Rune IV;4;Void;1;3;Rune Table EVO;Sell Table;rune_evo_purple;True;EVORUNE_TITLE;LOL_EVO_2STAR_OVERRIDE_DESC
+purple_evo_rune_V_name;purple_evo_rune_V_desc;40000050;Purple Evo Rune V;5;Void;1;3;Rune Table EVO;Sell Table;rune_evo_purple;True;EVORUNE_TITLE;LOL_EVO_2STAR_OVERRIDE_DESC
+red_rune_I_name;red_rune_I_desc;40000051;HP+ Rune;5;None;5000;3;Rune Table;Sell Table;defaultRune;False;EVORUNE_TITLE;LOL_EVO_2STAR_OVERRIDE_DESC
+red_rune_I_name;red_rune_I_desc;40000052;ATK+ Rune;5;None;5000;3;Rune Table;Sell Table;defaultRune;False;EVORUNE_TITLE;LOL_EVO_2STAR_OVERRIDE_DESC
+red_rune_I_name;red_rune_I_desc;40000053;AP+ Rune;5;None;5000;3;Rune Table;Sell Table;defaultRune;False;EVORUNE_TITLE;LOL_EVO_2STAR_OVERRIDE_DESC
+red_rune_I_name;red_rune_I_desc;40000054;DEF+ Rune;5;None;5000;3;Rune Table;Sell Table;defaultRune;False;EVORUNE_TITLE;LOL_EVO_2STAR_OVERRIDE_DESC
+red_rune_I_name;red_rune_I_desc;40000055;MR+ Rune;5;None;5000;3;Rune Table;Sell Table;defaultRune;False;EVORUNE_TITLE;LOL_EVO_2STAR_OVERRIDE_DESC
+red_rune_I_name;red_rune_I_desc;40000056;SP+ Rune;5;None;5000;3;Rune Table;Sell Table;defaultRune;False;EVORUNE_TITLE;LOL_EVO_2STAR_OVERRIDE_DESC
+colourless_evo_rune_I_name;colourless_evo_rune_I_desc;40000057;Colourless EVO Rune I;1;None;250;3;Rune Table EVO;Sell Table;cosmic-rune2;True;EVORUNE_TITLE;EVORUNE_1STAR_COLOURLESS_DROPDESC
+colourless_evo_rune_II_name;colourless_evo_rune_II_desc;40000058;Colourless EVO Rune II;2;None;435;3;Rune Table EVO;Sell Table;cosmic-rune3;True;EVORUNE_TITLE;EVORUNE_2STAR_COLOURLESS_DROPDESC
+colourless_evo_rune_III_name;colourless_evo_rune_III_desc;40000059;Colourless EVO Rune III;3;None;1075;3;Rune Table EVO;Sell Table;cosmic-rune4;True;EVORUNE_TITLE;EVORUNE_3STAR_COLOURLESS_DROPDESC
+colourless_evo_rune_IV_name;colourless_evo_rune_IV_desc;40000060;Colourless EVO Rune IV;4;None;10000;3;Rune Table EVO;Sell Table;cosmic-rune3;True;EVORUNE_TITLE;LOL_EVO_2STAR_OVERRIDE_DESC
+colourless_evo_rune_V_name;colourless_evo_rune_V_desc;40000061;Colourless EVO Rune V;5;None;20000;3;Rune Table EVO;Sell Table;cosmic-rune3;True;EVORUNE_TITLE;LOL_EVO_2STAR_OVERRIDE_DESC
+red_rune_I_name;red_rune_I_desc;40000062;Red Rune NoStar;0;Present;50;3;Rune Table;Sell Table;rune_xp_red;False;EVORUNE_TITLE;LOL_EVO_2STAR_OVERRIDE_DESC
+blue_rune_I_name;blue_rune_I_desc;40000063;Blue Rune NoStar;0;Future;50;3;Rune Table;Sell Table;rune_xp_blue;False;EVORUNE_TITLE;LOL_EVO_2STAR_OVERRIDE_DESC
+green_rune_I_name;green_rune_I_desc;40000064;Green Rune NoStar;0;Past;50;3;Rune Table;Sell Table;rune_xp_green;False;EVORUNE_TITLE;LOL_EVO_2STAR_OVERRIDE_DESC
+gold_rune_I_name;gold_rune_I_desc;40000065;Gold Rune NoStar;0;Space;50;3;Rune Table;Sell Table;rune_xp_gold;False;EVORUNE_TITLE;LOL_EVO_2STAR_OVERRIDE_DESC
+purple_rune_I_name;purple_rune_I_desc;40000066;Purple Rune NoStar;0;Void;50;3;Rune Table;Sell Table;rune_xp_purple;False;EVORUNE_TITLE;LOL_EVO_2STAR_OVERRIDE_DESC
+colourless_evo_rune_I_name;colourless_evo_rune_I_desc;40000067;Colourless EVO Rune No Star;0;None;50;3;Rune Table EVO;Sell Table;cosmic-rune3;True;EVORUNE_TITLE;EVORUNE_1STAR_COLOURLESS_DROPDESC
+red_rune_I_name;red_rune_I_desc;40000068;Colourless Rune I;1;None;100;0.25;Rune Table;Sell Table;rune_xp_cosmic;False;EVORUNE_TITLE;T1_COSMIC_EVO_COLOURLESS_DROPDESC
+red_rune_I_name;red_rune_I_desc;40000069;Colourless Rune II;2;None;300;0.25;Rune Table;Sell Table;rune_xp_cosmic;False;EVORUNE_TITLE;T1_COSMIC_EVO_COLOURLESS_DROPDESC
+red_rune_I_name;red_rune_I_desc;40000070;Colourless Rune III;3;None;2000;0.25;Rune Table;Sell Table;rune_xp_cosmic;False;EVORUNE_TITLE;T1_COSMIC_EVO_COLOURLESS_DROPDESC
+red_rune_I_name;red_rune_I_desc;40000071;Colourless Rune IV;4;None;4000;0.25;Rune Table;Sell Table;rune_xp_cosmic;False;EVORUNE_TITLE;T1_COSMIC_EVO_COLOURLESS_DROPDESC
+red_rune_I_name;red_rune_I_desc;40000072;Colourless Rune V;5;None;9600;0.25;Rune Table;Sell Table;rune_xp_cosmic;False;EVORUNE_TITLE;T1_COSMIC_EVO_COLOURLESS_DROPDESC
+T1_COSMIC_EVO_NAME;COSMIC_EVO_DESC;40000073;T1 Evo Rune I;1;None;10000;1;Rune Table EVO;Sell Table;rune_cosmic_evo_T1;True;T1_COSMIC_EVO_NAME;T1_COSMIC_EVO_COLOURLESS_DROPDESC
+T1_COSMIC_EVO_NAME;COSMIC_EVO_DESC;40000074;T1 Evo Rune II;2;None;20000;1;Rune Table EVO;Sell Table;rune_cosmic_evo_T1;True;T1_COSMIC_EVO_NAME;T1_COSMIC_EVO_COLOURLESS_DROPDESC
+T1_COSMIC_EVO_NAME;COSMIC_EVO_DESC;40000075;T1 Evo Rune III;3;None;30000;1;Rune Table EVO;Sell Table;rune_cosmic_evo_T1;True;T1_COSMIC_EVO_NAME;T1_COSMIC_EVO_COLOURLESS_DROPDESC
+T2_COSMIC_EVO_NAME;COSMIC_EVO_DESC;40000076;T2 Evo Rune I;1;None;10000;1;Rune Table EVO;Sell Table;rune_cosmic_evo_T2;True;T2_COSMIC_EVO_NAME;T1_COSMIC_EVO_COLOURLESS_DROPDESC
+T2_COSMIC_EVO_NAME;COSMIC_EVO_DESC;40000077;T2 Evo Rune II;2;None;20000;1;Rune Table EVO;Sell Table;rune_cosmic_evo_T2;True;T2_COSMIC_EVO_NAME;T1_COSMIC_EVO_COLOURLESS_DROPDESC
+T2_COSMIC_EVO_NAME;COSMIC_EVO_DESC;40000078;T2 Evo Rune III;3;None;30000;1;Rune Table EVO;Sell Table;rune_cosmic_evo_T2;True;T2_COSMIC_EVO_NAME;T1_COSMIC_EVO_COLOURLESS_DROPDESC
+T3_COSMIC_EVO_NAME;COSMIC_EVO_DESC;40000079;T3 Evo Rune I;1;None;10000;1;Rune Table EVO;Sell Table;rune_cosmic_evo_T3;True;T3_COSMIC_EVO_NAME;T1_COSMIC_EVO_COLOURLESS_DROPDESC
+T3_COSMIC_EVO_NAME;COSMIC_EVO_DESC;40000080;T3 Evo Rune II;2;None;20000;1;Rune Table EVO;Sell Table;rune_cosmic_evo_T3;True;T3_COSMIC_EVO_NAME;T1_COSMIC_EVO_COLOURLESS_DROPDESC
+T3_COSMIC_EVO_NAME;COSMIC_EVO_DESC;40000081;T3 Evo Rune III;3;None;30000;1;Rune Table EVO;Sell Table;rune_cosmic_evo_T3;True;T3_COSMIC_EVO_NAME;T1_COSMIC_EVO_COLOURLESS_DROPDESC
+T1_COSMIC_UNIQUE_1_NAME;COSMIC_EVO_DESC;40000082;T1 Evo Unique I;3;None;100000;1;Rune Table EVO;Sell Table;rune_cosmic_unique_T1_OnyxOfRuin;True;T1_COSMIC_UNIQUE_1_NAME;Catalyst_Soul_Desc
+T1_COSMIC_UNIQUE_2_NAME;COSMIC_EVO_DESC;40000083;T1 Evo Unique II;3;None;200000;1;Rune Table EVO;Sell Table;rune_cosmic_unique_T1_DemonSeed;True;T1_COSMIC_UNIQUE_2_NAME;Catalyst_Soul_Desc
+T1_COSMIC_UNIQUE_3_NAME;COSMIC_EVO_DESC;40000084;T1 Evo Unique III;3;None;300000;1;Rune Table EVO;Sell Table;rune_cosmic_unique_T1_AshesOfIce;True;T1_COSMIC_UNIQUE_3_NAME;Catalyst_Soul_Desc
+T2_COSMIC_UNIQUE_1_NAME;COSMIC_EVO_DESC;40000085;T2 Evo Unique I;3;None;100000;1;Rune Table EVO;Sell Table;rune_cosmic_unique_T2_SacredCrown;True;T2_COSMIC_UNIQUE_1_NAME;Catalyst_Soul_Desc
+T2_COSMIC_UNIQUE_2_NAME;COSMIC_EVO_DESC;40000086;T2 Evo Unique II;3;None;200000;1;Rune Table EVO;Sell Table;rune_cosmic_unique_T2_BookOfLife;True;T2_COSMIC_UNIQUE_2_NAME;Catalyst_Soul_Desc
+T2_COSMIC_UNIQUE_3_NAME;COSMIC_EVO_DESC;40000087;T2 Evo Unique III;3;None;300000;1;Rune Table EVO;Sell Table;rune_cosmic_unique_T2_TarotCards;True;T2_COSMIC_UNIQUE_3_NAME;Catalyst_Soul_Desc
+T3_COSMIC_UNIQUE_1_NAME;COSMIC_EVO_DESC;40000088;T3 Evo Unique I;3;None;100000;1;Rune Table EVO;Sell Table;rune_cosmic_unique_T3_GamblingDice;True;T3_COSMIC_UNIQUE_1_NAME;Catalyst_Soul_Desc
+T3_COSMIC_UNIQUE_2_NAME;COSMIC_EVO_DESC;40000089;T3 Evo Unique II;3;None;200000;1;Rune Table EVO;Sell Table;rune_cosmic_unique_T3_Starlight;True;T3_COSMIC_UNIQUE_2_NAME;Catalyst_Soul_Desc
+T3_COSMIC_UNIQUE_3_NAME;COSMIC_EVO_DESC;40000090;T3 Evo Unique III;3;None;300000;1;Rune Table EVO;Sell Table;rune_cosmic_unique_T3_BlackRain;True;T3_COSMIC_UNIQUE_3_NAME;Catalyst_Soul_Desc
+T1_COSMIC_UNIQUE_4_NAME;COSMIC_EVO_DESC;40000091;T1 Evo Unique IV;3;None;400000;1;Rune Table EVO;Sell Table;rune_cosmic_unique_T1_FalseMask;True;T1_COSMIC_UNIQUE_4_NAME;Catalyst_Soul_Desc
+T2_COSMIC_UNIQUE_4_NAME;COSMIC_EVO_DESC;40000092;T2 Evo Unique IV;3;None;400000;1;Rune Table EVO;Sell Table;rune_cosmic_unique_T2_CursedGrail;True;T2_COSMIC_UNIQUE_4_NAME;Catalyst_Soul_Desc
+T3_COSMIC_UNIQUE_4_NAME;COSMIC_EVO_DESC;40000093;T3 Evo Unique IV;3;None;400000;1;Rune Table EVO;Sell Table;rune_cosmic_unique_T3_CatsEye;True;T3_COSMIC_UNIQUE_4_NAME;Catalyst_Soul_Desc
+T2_COSMIC_UNIQUE_5_NAME;COSMIC_EVO_DESC;40000094;T2 Evo Unique V;3;None;500000;1;Rune Table EVO;Sell Table;rune_cosmic_unique_T2_FoldedSail;True;T2_COSMIC_UNIQUE_5_NAME;Events_Desc
+T2_COSMIC_UNIQUE_6_NAME;COSMIC_EVO_DESC;40000095;T2 Evo Unique VI;3;None;500000;1;Rune Table EVO;Sell Table;rune_cosmic_unique_T2_RavenFeather;True;T2_COSMIC_UNIQUE_6_NAME;Events_Desc
+T3_COSMIC_UNIQUE_5_NAME;COSMIC_EVO_DESC;40000096;T3 Evo Unique V;3;None;500000;1;Rune Table EVO;Sell Table;rune_cosmic_unique_T3_AngelWing;True;T3_COSMIC_UNIQUE_5_NAME;Events_Desc
+T3_COSMIC_UNIQUE_6_NAME;COSMIC_EVO_DESC;40000097;T3 Evo Unique VI;3;None;500000;1;Rune Table EVO;Sell Table;rune_cosmic_unique_T3_WarDrums;True;T3_COSMIC_UNIQUE_6_NAME;Events_Desc

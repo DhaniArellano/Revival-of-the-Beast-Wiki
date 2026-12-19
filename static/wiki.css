@@ -1,0 +1,23 @@
+.wiki-status, .wiki-pages { margin-block: 1rem; }
+.wiki-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 13rem), 1fr)); gap: .75rem; }
+.wiki-card { text-align: left; display: flex; gap: .65rem; align-items: center; overflow-wrap: anywhere; }
+.wiki-card img, .wiki-detail-heading img { flex: none; object-fit: contain; }
+.wiki-card small { display: block; }
+#wiki-detail { width: min(45rem, calc(100% - 2rem)); max-height: 85vh; color: var(--text); }
+#wiki-detail::backdrop { background: rgb(0 0 0 / .65); }
+#wiki-detail h2 { margin-block: 1rem; overflow-wrap: anywhere; }
+.wiki-detail-fields { display: grid; grid-template-columns: minmax(6rem, 1fr) 2fr; gap: .5rem 1rem; }
+.wiki-detail-fields :is(dt, dd) { margin: 0; overflow-wrap: anywhere; }
+.wiki-detail-fields dt { color: var(--muted); }
+.wiki-detail-actions, .wiki-detail-heading { display: flex; align-items: center; gap: .75rem; }
+#wiki-detail [hidden] { display: none; }
+.wiki-detail-heading span:empty { display: none; }
+.wiki-ability-description { white-space: pre-wrap; overflow-wrap: anywhere; line-height: 1.55; }
+.wiki-detail-section { margin-block: 1.25rem; }
+.wiki-detail-section > button { margin-top: .75rem; }
+.wiki-range { gap: .35rem; margin-block: .6rem .25rem; }
+.wiki-range input { width: 100%; accent-color: var(--accent); }
+#wiki-filters [hidden] { display: none; }
+
+.wiki-filter { display: grid; align-content: start; gap: .3rem; min-width: 0; }
+.wiki-filter select { width: 100%; }

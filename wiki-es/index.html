@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self'; connect-src 'self'; form-action 'self'; base-uri 'none'">
+  <title>Wiki · Revival of the Beast</title>
+  <link rel="stylesheet" href="../static/portal.css">
+  <link rel="stylesheet" href="../static/wiki.css">
+<script defer src="../static/wiki.js?v=5"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="../">Revival <span>of the Beast</span></a>
+      <nav aria-label="Navegación">
+        <a id="site-language" href="../wiki-en/" lang="en"
+           hreflang="en">English</a>
+      </nav>
+    </div>
+  </header>
+  <main class="shell">
+
+<div class="page-heading"><h1>Wiki del juego</h1></div>
+
+<section class="panel section-panel" id="wiki" data-asset-root="../data" data-local-root="../data" data-soul-pool="published">
+  <form class="form-grid" id="wiki-filters">
+    <div class="wiki-filter">
+      <label for="wiki-category">Categoría</label>
+      <select id="wiki-category">
+        <option value="character" data-file="Characters.csv">Personajes</option><option value="talisman" data-file="Talisman.csv">Talismanes</option><option value="soul" data-file="Souls.csv" selected>Almas</option><option value="fragment" data-file="Fragments.csv">Fragmentos</option><option value="rune" data-file="Runes.csv">Runas</option><option value="echo" data-file="Echoes.csv">Ecos</option><option value="key" data-file="Keys.csv">Llaves</option><option value="currency" data-file="DynamicCurrencies.csv">Monedas de evento</option><option value="location" data-file="Wiki-location.json">Ubicaciones</option><option value="ability" data-file="Abilities.json">Habilidades</option><option value="effect" data-file="Wiki-effect.json">Efectos de combate</option><option value="variable" data-file="GlobalVariables.csv">Variables</option><option value="arena" data-file="AsyncPVPVariables.csv">Variables de Arena</option>
+      </select>
+    </div>
+    <div class="wiki-filter"><label for="wiki-query">Buscar</label><input id="wiki-query" type="search" placeholder="Nombre, ID o ubicación"></div>
+    <div class="wiki-filter"><label for="wiki-class">Clase o afinidad</label><select id="wiki-class"></select></div>
+    <div class="wiki-filter"><label for="wiki-stars">Estrellas</label><select id="wiki-stars"></select></div>
+  </form>
+  <p id="wiki-status" class="muted wiki-status" role="status"></p>
+  <div id="wiki-results" class="wiki-grid"></div>
+  <nav class="pagination wiki-pages" aria-label="Páginas de resultados">
+    <button type="button" id="wiki-prev">Anterior</button>
+    <button type="button" id="wiki-next">Siguiente</button>
+  </nav>
+  <dialog id="wiki-detail" class="panel" aria-labelledby="wiki-detail-title">
+    <div class="wiki-detail-actions">
+      <form method="dialog"><button>Cerrar</button></form>
+      <button type="button" id="wiki-detail-back" hidden>Volver</button>
+    </div>
+    <div class="wiki-detail-heading">
+      <span id="wiki-detail-icon"></span>
+      <h2 id="wiki-detail-title"></h2>
+    </div>
+    <div id="wiki-detail-variant"></div>
+    <div id="wiki-detail-body"></div>
+  </dialog>
+</section>
+
+</main>
+</body>
+</html>
