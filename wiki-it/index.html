@@ -1,13 +1,13 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-static-wiki>
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self'; connect-src 'self'; form-action 'self'; base-uri 'none'">
   <title>Wiki · Revival of the Beast</title>
   <link rel="stylesheet" href="../static/portal.css">
-  <link rel="stylesheet" href="../static/wiki.css">
-<script defer src="../static/wiki.js?v=5"></script>
+  <link rel="stylesheet" href="../static/wiki.css?v=7">
+<script defer src="../static/wiki.js?v=7"></script>
 </head>
 <body>
   <header class="site-header">
@@ -28,7 +28,7 @@
     <div class="wiki-filter">
       <label for="wiki-category">Category</label>
       <select id="wiki-category">
-        <option value="character" data-file="Characters.csv">Characters</option><option value="talisman" data-file="Talisman.csv">Talismans</option><option value="soul" data-file="Souls.csv" selected>Souls</option><option value="fragment" data-file="Fragments.csv">Fragments</option><option value="rune" data-file="Runes.csv">Runes</option><option value="echo" data-file="Echoes.csv">Shards</option><option value="key" data-file="Keys.csv">Keys</option><option value="currency" data-file="DynamicCurrencies.csv">Event currencies</option><option value="location" data-file="Wiki-location.json">Locations</option><option value="ability" data-file="Abilities.json">Abilities</option><option value="effect" data-file="Wiki-effect.json">Combat effects</option><option value="variable" data-file="GlobalVariables.csv">Variables</option><option value="arena" data-file="AsyncPVPVariables.csv">Arena variables</option>
+        <option value="item" data-file="Wiki-item.json">All items</option><option value="character" data-file="Characters.csv">Characters</option><option value="talisman" data-file="Talisman.csv">Talismans</option><option value="soul" data-file="Souls.csv" selected>Souls</option><option value="fragment" data-file="Fragments.csv">Fragments</option><option value="rune" data-file="Runes.csv">Runes</option><option value="echo" data-file="Echoes.csv">Shards</option><option value="key" data-file="Keys.csv">Keys</option><option value="currency" data-file="DynamicCurrencies.csv">Event currencies</option><option value="location" data-file="Wiki-location.json">Locations</option><option value="ability" data-file="Abilities.json">Abilities</option><option value="effect" data-file="Wiki-effect.json">Combat effects</option><option value="variable" data-file="GlobalVariables.csv">Variables</option><option value="arena" data-file="AsyncPVPVariables.csv">Arena variables</option>
       </select>
     </div>
     <div class="wiki-filter"><label for="wiki-query">Search</label><input id="wiki-query" type="search" placeholder="Name, ID or location"></div>
@@ -48,8 +48,9 @@
     </div>
     <div class="wiki-detail-heading">
       <span id="wiki-detail-icon"></span>
-      <h2 id="wiki-detail-title"></h2>
+      <div class="wiki-detail-name"><h2 id="wiki-detail-title"></h2><p id="wiki-detail-role" class="muted" hidden></p></div>
     </div>
+    <div id="wiki-detail-facts"></div>
     <div id="wiki-detail-variant"></div>
     <div id="wiki-detail-body"></div>
   </dialog>

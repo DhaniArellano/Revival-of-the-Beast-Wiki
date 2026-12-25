@@ -13,6 +13,8 @@ const next = get("next");
 const detail = get("detail");
 const detailTitle = get("detail-title");
 const detailIcon = get("detail-icon");
+const detailRole = get("detail-role");
+const detailFacts = get("detail-facts");
 const detailBack = get("detail-back");
 const detailVariant = get("detail-variant");
 const detailBody = get("detail-body");
@@ -28,10 +30,24 @@ const abilitySlots = [
     ["passiveEffect", "Passive"],
 ];
 const itemTypes = new Set(["talisman", "soul", "fragment", "rune", "echo", "key", "currency"]);
+const itemLabels = lang === "en" ? {
+    Eddie: "Eddie", Ally: "Ally", Character: "Character", Talisman: "Talisman", Rune: "Rune",
+    Soul: "Soul", Costume: "Costume", Currency: "Currency", Generators: "Generator", Echo: "Shard",
+    Key: "Key", Modifier: "Modifier", Expansions: "Slot expansion", "Flag Item": "Internal flag",
+    "Starter Pack Flag Item": "Starter pack flag", Fragment: "Fragment", Upgrade: "Upgrade",
+    "Drip Pack": "Reward pack", "Key Ingredient": "Key ingredient",
+} : {
+    Eddie: "Eddie", Ally: "Aliado", Character: "Personaje", Talisman: "Talismán", Rune: "Runa",
+    Soul: "Alma", Costume: "Disfraz", Currency: "Moneda", Generators: "Generador", Echo: "Esquirla",
+    Key: "Llave", Modifier: "Modificador", Expansions: "Ampliación de espacios", "Flag Item": "Indicador interno",
+    "Starter Pack Flag Item": "Indicador de paquete inicial", Fragment: "Fragmento", Upgrade: "Mejora",
+    "Drip Pack": "Paquete de recompensas", "Key Ingredient": "Ingrediente de llave",
+};
 const labels = lang === "en" ? {
     Primary: "Basic", Secondary: "Power", Special: "Fury", Passive: "Passive", Past: "Past", Present: "Present", Future: "Future",
     warrior: "Warrior", sentinel: "Sentinel", Mage: "Magus", Assassin: "Assassin", Gunner: "Gunner", Cosmic: "Cosmic",
     Easy: "Normal", Medium: "Hard", Hard: "Madness", Insanity: "Insanity",
+    itemType: "Item type", stackable: "Stackable", hidden: "Hidden", maxQuantity: "Maximum stack", yes: "Yes", no: "No", None: "None",
     all: "All", loading: "Loading…", unavailable: "This category is unavailable. Try reloading the page.",
     noResults: "No results.", results: "results", page: "Page", of: "of", unnamed: "Name unavailable",
     noDescription: "Original description unavailable.", abilities: "Abilities", usedBy: "Characters with this ability",
@@ -62,6 +78,7 @@ const labels = lang === "en" ? {
     Primary: "Básica", Secondary: "Energía", Special: "Furia", Passive: "Pasivo", Past: "Pasado", Present: "Presente", Future: "Futuro",
     warrior: "Guerrero", sentinel: "Centinela", Mage: "Mago", Assassin: "Asesino", Gunner: "Artillero", Cosmic: "Cósmico",
     Easy: "Normal", Medium: "Difícil", Hard: "Locura", Insanity: "Demencial",
+    itemType: "Tipo de objeto", stackable: "Apilable", hidden: "Oculto", maxQuantity: "Cantidad máxima", yes: "Sí", no: "No", None: "Ninguna",
     all: "Todas", loading: "Cargando…", unavailable: "Esta categoría no está disponible. Intenta recargar la página.",
     noResults: "Sin resultados.", results: "resultados", page: "Página", of: "de", unnamed: "Nombre no disponible",
     noDescription: "Descripción original no disponible.", abilities: "Habilidades", usedBy: "Personajes con esta habilidad",
@@ -92,7 +109,8 @@ const labels = lang === "en" ? {
 const cache = new Map();
 const catalogues = new Map();
 const pageSize = 36;
-let page = 0, loadVersion = 0, detailVersion = 0;
+let page = 0, loadVersion = 0, detailVersion = 0, renderVersion = 0;
+const searchCache = new WeakMap();
 let current = {rows: [], texts: {}};
 let trail = [];
 
@@ -160,6 +178,10 @@ function catalogue(type) {
 
 async function loadCatalogue(type) {
     if (type === "ability") return {rows: Object.values(await abilities())};
+    if (type === "item") {
+        const data = await indexFor(type);
+        return {...data, groups: data.rows.map(row => [row]), rowsById: new Map(data.rows.map(row => [row.id, row]))};
+    }
     if (type === "location" || type === "effect") return indexFor(type);
     const file = category.querySelector(`option[value="${type}"]`).dataset.file;
     const [csv, index] = await Promise.all([
@@ -257,6 +279,7 @@ function textFor(index, key) {
 }
 
 function nameFor(row, type, index) {
+    if (type === "item") return {text: gameText(lang === "es" && row.nameEs ? row.nameEs : row.name), locale: lang === "es" && row.nameEs ? "es" : "en"};
     const name = localized(type === "ability" ? row.name
         : {...index.texts?.[row.locName], ...index.names?.[row.id]});
     if (name.text) return name;
@@ -288,7 +311,7 @@ function iconFor(row, type, index, klass) {
     }
     if (type === "effect") return [row.icon, row.iconFolder || "effect-icons"];
     const override = index.portraits?.[row.id];
-    return [override?.spriteName ?? (row.spriteName || row.icon), override?.folder || "icons"];
+    return [override?.spriteName ?? (row.spriteName || row.icon), override?.folder || row.iconFolder || "icons"];
 }
 
 function image([icon, folder], size) {
@@ -310,9 +333,10 @@ function image([icon, folder], size) {
 }
 
 function metadata(row, type, index, period) {
-    if (type === "ability") return [labels[row.kind], labels[period], row.cost && row.cost + " " + labels.Secondary.toLowerCase()];
+    if (type === "ability") return [row.id, labels[row.kind], labels[period], row.cost && row.cost + " " + labels.Secondary.toLowerCase()];
     if (type === "location") return [textFor(index, row.world), label(row.difficulty), (row.story ? labels.story : labels.quest) + " " + row.id];
-    if (type === "effect") return [labels[row.kind]];
+    if (type === "effect") return [row.id, labels[row.kind]];
+    if (type === "item") return [row.id, (row.tags || []).map(tag => itemLabels[tag] || tag).join(" / "), label(affinity(row)), row.starLevel && row.starLevel + " ★"];
     return [row.id, label(affinity(row)), row.starLevel && row.starLevel + " ★"];
 }
 
@@ -328,7 +352,7 @@ function card(row, type, index, {character, period, note, activate} = {}) {
     const meta = element("small", [...metadata(row, type, index, period), note].filter(Boolean).join(" · "));
     wrapper.append(title, meta);
     button.append(wrapper);
-    button.addEventListener("click", activate || (() => openDetails(row, type, index, {character, period})));
+    button.addEventListener("click", activate || (() => type === "item" ? openCatalogueItem(row, index) : openDetails(row, type, index, {character, period})));
     return button;
 }
 
@@ -361,18 +385,32 @@ function showCards(block, entries, build = entry => entry) {
     }
 }
 
-function facts(row, type, index) {
-    const entries = type === "location"
-        ? [["ID", row.id], [labels.difficulty, label(row.difficulty)], [labels.location, textFor(index, row.location)]]
-        : [["ID", row.id], [labels.class, label(affinity(row))], [labels.stars, row.starLevel], [labels.level, row.level]];
+function facts(row, type, index, context) {
+    const entries = [["ID", row.id]];
+    if (row.ids?.length > 1) entries.push(["IDs", row.ids.filter(id => id !== row.id).join(", ")]);
+    if (type === "location") {
+        entries.push([labels.difficulty, label(row.difficulty)], [labels.location, textFor(index, row.location)]);
+    } else if (type === "ability") {
+        entries.push([labels.abilityType, label(row.kind)], [labels.Secondary, row.cost], [labels.class, label(context.character?.classType || "")]);
+    } else if (type === "effect") {
+        entries.push([labels.effectType, label(row.kind)]);
+    } else {
+        entries.push([labels.class, label(affinity(row))], [labels.stars, row.starLevel], [labels.level, row.level]);
+    }
+    if (type === "item") {
+        entries.push([labels.itemType, (row.tags || []).map(tag => itemLabels[tag] || tag).join(", ")]);
+        if (typeof row.stackable === "boolean") entries.push([labels.stackable, row.stackable ? labels.yes : labels.no]);
+        if (row.hidden) entries.push([labels.hidden, labels.yes]);
+        if (row.stackable && row.maxQuantity != null) entries.push([labels.maxQuantity, row.maxQuantity]);
+    }
     if (type === "variable" || type === "arena") {
         entries.push(...Object.entries(row).filter(([key]) => !["id", "name"].includes(key)));
     }
     const list = element("dl", "", "wiki-detail-fields");
     for (const [key, value] of entries) {
-        if (value !== "" && value != null) list.append(element("dt", key), element("dd", value));
+        if (value !== "" && value != null) list.append(element("dt", key), element("dd", String(value)));
     }
-    detailBody.append(list);
+    detailFacts.replaceChildren(list);
 }
 
 function showStats(row, index) {
@@ -657,6 +695,24 @@ function showSources(row, index) {
     });
 }
 
+async function openCatalogueItem(row, index) {
+    openDetails(row, "item", index);
+    const entry = trail.at(-1);
+    const version = detailVersion;
+    if (!row.target || !category.querySelector(`option[value="${row.target}"]`)) return;
+    try {
+        const data = await catalogue(row.target);
+        if (version !== detailVersion || trail.at(-1) !== entry || !detail.open) return;
+        const rich = data.rows.find(candidate => candidate.id === row.id);
+        if (rich) {
+            Object.assign(entry, {row: rich, type: row.target, index: data});
+            renderDetails();
+        }
+    } catch {
+        // The generic definition is still usable if its richer category is unavailable.
+    }
+}
+
 function openDetails(row, type, index, context = {}) {
     trail.push({row, type, index, context});
     if (!detail.open) detail.showModal();
@@ -673,6 +729,18 @@ function renderDetails(keepVariant = false) {
     detailTitle.lang = title.locale;
     detailIcon.replaceChildren();
     detailBody.replaceChildren();
+    detailRole.hidden = true;
+    detailRole.textContent = "";
+    if (type === "character") {
+        const unknown = row.locDescription === "???_story_name" || row.baseCharacterId === "30001220";
+        const role = localized(unknown ? null : index.texts?.[row.locDescription]);
+        if (role.text) {
+            detailRole.textContent = role.text;
+            detailRole.lang = role.locale;
+            detailRole.hidden = false;
+        }
+    }
+    facts(row, type, index, context);
     if (!keepVariant) {
         detailVariant.replaceChildren();
         const group = index.groupForId?.get(row.id);
@@ -688,8 +756,12 @@ function renderDetails(keepVariant = false) {
     }
     const icon = image(iconFor(row, type, index, context.character?.classType), 64);
     if (icon) detailIcon.append(icon);
+    if (type === "item") {
+        if (row.description) description(detailBody, {text: row.description, locale: "en"});
+        return;
+    }
     if (type === "ability") {
-        detailBody.append(element("p", metadata(row, type, index, context.period).filter(Boolean).join(" · "), "muted"));
+        if (context.period) detailBody.append(element("p", label(context.period), "muted"));
         description(detailBody, localized(row.description), true);
         showAbilityUpgrades(row);
         showAppliedEffects("abilities", row.id);
@@ -697,7 +769,6 @@ function renderDetails(keepVariant = false) {
         return;
     }
     if (type === "effect") {
-        detailBody.append(element("p", labels[row.kind], "muted"));
         description(detailBody, localized(index.texts[row.locDescription]), true);
         showEffectSources(row, index);
         return;
@@ -707,19 +778,12 @@ function renderDetails(keepVariant = false) {
         showQuestRewards(row);
     }
     const hasStats = type === "character" || type === "talisman";
-    if (hasStats) {
-        const [id, klass, stars] = metadata(row, type, index);
-        detailBody.append(element("p", ["ID " + id, klass, stars].filter(Boolean).join(" · "), "muted"));
-        showStats(row, index);
-    }
+    if (hasStats) showStats(row, index);
     if (type === "character") {
         showCharacterAbilities(row);
         showSummons(row, index);
     }
-    if (index.texts) {
-        const unknown = row.locDescription === "???_story_name" || row.baseCharacterId === "30001220";
-        description(detailBody, localized(unknown ? null : index.texts[row.locDescription]), true);
-    }
+    if (index.texts && type !== "character") description(detailBody, localized(index.texts[row.locDescription]), true);
     if (type === "talisman") {
         const set = index.sets?.[row.setEffectId];
         if (set) {
@@ -732,7 +796,6 @@ function renderDetails(keepVariant = false) {
     }
     if (type === "soul") showSoulPool(row);
     if (itemTypes.has(type)) showSources(row, index);
-    if (!hasStats) facts(row, type, index);
 }
 
 function options(select, values, title, format = value => value) {
@@ -765,21 +828,33 @@ async function loadCategory() {
 }
 
 function render() {
+    const version = ++renderVersion;
     const type = category.value;
     const terms = norm(query.value).trim().split(/\s+/).filter(Boolean);
     const exactId = terms.length === 1 && /^\d+$/.test(terms[0]) ? terms[0] : "";
     const matching = row => {
-        const names = type === "ability" ? Object.values(row.name) : Object.values(current.texts?.[row.locName] || {});
-        const world = current.texts?.[row.world] || {};
-        const alternate = Object.values(current.names?.[row.id] || {});
-        const index = norm([...names, ...alternate, ...Object.values(world), typeof row.name === "string" && row.name, row.id, ...(row.ids || [])].join(" "));
-        const exact = exactId && (row.id === exactId || row.ids?.includes(exactId));
-        return exact || (terms.every(term => index.includes(term))
-            && (!classFilter.value || affinity(row) === classFilter.value)
-            && (!starsFilter.value || row.starLevel === starsFilter.value));
+        if (exactId && (row.id === exactId || row.ids?.includes(exactId))) return true;
+        if ((classFilter.value && affinity(row) !== classFilter.value) || (starsFilter.value && row.starLevel !== starsFilter.value)) return false;
+        if (!terms.length) return true;
+        if (!searchCache.has(row)) {
+            const names = type === "ability" ? Object.values(row.name) : Object.values(current.texts?.[row.locName] || {});
+            const world = current.texts?.[row.world] || {};
+            const alternate = Object.values(current.names?.[row.id] || {});
+            searchCache.set(row, norm([...names, ...alternate, ...Object.values(world), typeof row.name === "string" && row.name,
+                row.nameEs, row.alias, row.id, ...(row.ids || []), ...(row.tags || []).flatMap(tag => [tag, itemLabels[tag]])].join(" ")));
+        }
+        return terms.every(term => searchCache.get(row).includes(term));
     };
     const groups = current.groups || current.rows.map(row => [row]);
     const exact = exactId && groups.find(group => group.some(row => row.id === exactId || row.ids?.includes(exactId)));
+    if (!exact && exactId.length >= 4 && type !== "item" && category.querySelector('option[value="item"]')) {
+        catalogue("item").then(data => {
+            if (version !== renderVersion || type !== category.value || !data.rowsById.has(exactId)) return;
+            results.replaceChildren(card(data.rowsById.get(exactId), "item", data));
+            previous.disabled = next.disabled = true;
+            statusText.textContent = `1 ${labels.results} · ${labels.page} 1 ${labels.of} 1`;
+        }).catch(() => {});
+    }
     const visible = exact ? [exact] : groups.filter(group => group.some(matching));
     const pages = Math.max(1, Math.ceil(visible.length / pageSize));
     page = Math.min(page, pages - 1);
@@ -791,18 +866,50 @@ function render() {
         const selected = matches.find(row => exactId && row.id === exactId) || (matches.includes(normal) ? normal : matches[0]);
         return card(selected, type, current);
     }));
+    if (!visible.length && terms.length && type !== "item" && category.querySelector('option[value="item"]')) {
+        const searchAll = element("button", lang === "en" ? "Search all items" : "Buscar en todos los objetos");
+        searchAll.type = "button";
+        searchAll.addEventListener("click", () => {
+            category.value = "item";
+            loadCategory();
+        });
+        results.append(searchAll);
+    }
     statusText.textContent = visible.length
         ? `${visible.length.toLocaleString(lang)} ${labels.results} · ${labels.page} ${page + 1} ${labels.of} ${pages}`
         : labels.noResults;
 }
 
 const params = new URLSearchParams(location.search);
+const staticWiki = document.documentElement.hasAttribute("data-static-wiki");
+const languageLink = document.querySelector("a#site-language");
+let languageRedirect = false;
+if (staticWiki && document.documentElement.hasAttribute("data-default-language-page") && !params.has("lang")) {
+    try {
+        if (localStorage.getItem("rotb.wiki.language") === "en") {
+            const nextPage = new URL(languageLink.href);
+            nextPage.search = location.search;
+            nextPage.hash = location.hash;
+            location.replace(nextPage);
+            languageRedirect = true;
+        }
+    } catch {
+        // The wiki works in WebViews with browser storage disabled.
+    }
+}
 if ([...category.options].some(option => option.value === params.get("category"))) category.value = params.get("category");
 query.value = params.get("q") || "";
-document.querySelector("a#site-language")?.addEventListener("click", event => {
+languageLink?.addEventListener("click", event => {
     const link = new URL(event.currentTarget.href);
     link.searchParams.set("category", category.value);
     if (query.value) link.searchParams.set("q", query.value);
+    if (staticWiki) {
+        try {
+            localStorage.setItem("rotb.wiki.language", event.currentTarget.hreflang);
+        } catch {
+            // The translated URL works without browser storage.
+        }
+    }
     event.currentTarget.href = link.href;
 });
 category.addEventListener("change", loadCategory);
@@ -813,4 +920,4 @@ previous.addEventListener("click", () => { page--; render(); });
 next.addEventListener("click", () => { page++; render(); });
 detailBack.addEventListener("click", () => { trail.pop(); renderDetails(); });
 detail.addEventListener("close", () => { trail = []; detailVersion++; });
-loadCategory();
+if (!languageRedirect) loadCategory();

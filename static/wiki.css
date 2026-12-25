@@ -21,3 +21,9 @@
 
 .wiki-filter { display: grid; align-content: start; gap: .3rem; min-width: 0; }
 .wiki-filter select { width: 100%; }
+.wiki-detail-name { min-width: 0; }
+#wiki-detail .wiki-detail-name h2 { margin-block: .5rem .15rem; }
+#wiki-detail-role { margin: 0 0 .5rem; overflow-wrap: anywhere; line-height: 1.4; }
+#wiki-detail-facts { margin-block: .8rem 1rem; }
+#wiki-detail-facts .wiki-detail-fields { margin: 0; padding: .85rem 0; border-block: 1px solid var(--border, #424957); }
+#wiki-detail-facts dd:first-of-type { font-weight: 700; font-variant-numeric: tabular-nums; user-select: text; }

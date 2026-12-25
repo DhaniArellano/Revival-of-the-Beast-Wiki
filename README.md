@@ -1,7 +1,7 @@
 # Revival of the Beast · Wiki
 
 Sitio estático en español e inglés. Busca objetos, personajes y ubicaciones
-por nombre o ID. Las fichas de almas muestran las probabilidades base del
+por nombre o ID, en la categoría Todos los objetos (incluidos los IDs internos). Las fichas de almas muestran las probabilidades base del
 catálogo publicado. Los eventos activos se consultan en el servidor de juego.
 
 ## Publicar en GitHub Pages
